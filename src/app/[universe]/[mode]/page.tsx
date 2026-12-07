@@ -1,0 +1,64 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { PageSkeleton } from "@/components/PageSkeleton";
+import { getMode, type ModeId } from "@/modes";
+import { ClassicGame } from "@/modes/classic/ClassicGame";
+import { getUniverse, UNIVERSES } from "@/universes";
+
+type Params = PageProps<"/[universe]/[mode]">["params"];
+
+export async function generateStaticParams() {
+  return UNIVERSES.flatMap((u) => (Object.keys(u.modes) as ModeId[]).map((mode) => ({ universe: u.id, mode })));
+}
+
+async function resolve(params: Params) {
+  const { universe: universeId, mode: modeId } = await params;
+  const universe = getUniverse(universeId);
+  const mode = getMode(modeId);
+  if (!universe || !mode || !universe.modes[mode.id]) return null;
+  return { universe, mode };
+}
+
+export async function generateMetadata({ params }: PageProps<"/[universe]/[mode]">): Promise<Metadata> {
+  const found = await resolve(params);
+  return found ? { title: `${found.universe.name} · ${found.mode.name}`, description: found.mode.description } : {};
+}
+
+export default function ModePage({ params }: PageProps<"/[universe]/[mode]">) {
+  // Le contenu dépend de l'URL : il est lu dans un Suspense pour que la navigation reste instantanée.
+  return (
+    <main className="flex flex-1 flex-col">
+      <Suspense fallback={<PageSkeleton width="max-w-3xl" />}>
+        <ModeContent params={params} />
+      </Suspense>
+    </main>
+  );
+}
+
+async function ModeContent({ params }: { params: Params }) {
+  const found = await resolve(params);
+  if (!found) notFound();
+  const { universe, mode } = found;
+
+  let game: React.ReactNode = null;
+  if (mode.id === "classique" && universe.classique) {
+    game = <ClassicGame universeId={universe.id} universeName={universe.name} config={universe.classique} />;
+  }
+  if (!game) notFound();
+
+  return (
+    <div style={{ "--accent": universe.accent } as React.CSSProperties} className="accent-glow flex-1">
+      <div className="mx-auto w-full max-w-3xl px-4 py-8 sm:py-12">
+        <Link href={`/${universe.id}`} className="text-sm text-muted hover:text-fg">
+          ← {universe.name}
+        </Link>
+        <h1 className="mt-6 mb-8 text-center font-display text-3xl font-bold tracking-tight text-fg sm:text-4xl">
+          {universe.name} <span className="text-accent">· {mode.name}</span>
+        </h1>
+        {game}
+      </div>
+    </div>
+  );
+}

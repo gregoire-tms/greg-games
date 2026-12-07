@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* Couleurs du site. Chaque univers remplace --accent par sa propre couleur. */
+:root {
+  --page: #0b0d13;
+  --card: #141822;
+  --card-2: #1b2030;
+  --line: #2a3144;
+  --fg: #e9ecf3;
+  --muted: #98a1b5;
+  --accent: #8fb4ff;
+  --correct: #2e9b63;
+  --partial: #e09b2d;
+  --wrong: #b7404b;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-card-2: var(--card-2);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-correct: var(--correct);
+  --color-partial: var(--partial);
+  --color-wrong: var(--wrong);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-bricolage);
+}
+
+body {
+  background: var(--page);
+  color: var(--fg);
+}
+
+/* Halo de couleur en haut des pages d'univers. */
+.accent-glow {
+  background-image: radial-gradient(
+    ellipse 80% 50% at 50% -10%,
+    color-mix(in oklab, var(--accent) 22%, transparent),
+    transparent 70%
+  );
+}
+
+/* Apparition des cases quand on propose un nom. */
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: perspective(400px) rotateX(-70deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.cell-reveal {
+  animation: reveal 0.45s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cell-reveal {
+    animation: none;
+  }
+}

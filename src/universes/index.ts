@@ -1,0 +1,101 @@
+import type { ModeId } from "@/modes";
+import type { ClassicConfig } from "@/modes/classic/types";
+import { hollowKnightClassic } from "./hollow-knight/classique";
+
+export interface Universe {
+  /** Utilisé dans l'URL : /hollow-knight */
+  id: string;
+  name: string;
+  kind: string;
+  tagline: string;
+  /** Couleur d'accent de l'univers (boutons, liens, bordures). */
+  accent: string;
+  /** Ayants droit, pour la mention « site de fan ». */
+  owner: string;
+  /** Modes jouables. Les autres modes de `planned` s'affichent en « bientôt ». */
+  modes: Partial<Record<ModeId, true>>;
+  planned: readonly ModeId[];
+  classique?: ClassicConfig;
+}
+
+export const UNIVERSES: readonly Universe[] = [
+  {
+    id: "hollow-knight",
+    name: "Hollow Knight",
+    kind: "Jeu vidéo",
+    tagline: "Personnages et boss d'Hallownest.",
+    accent: "#a9c4e8",
+    owner: "Team Cherry",
+    modes: { classique: true },
+    planned: ["classique", "image", "citation", "carte", "quiz"],
+    classique: hollowKnightClassic,
+  },
+  {
+    id: "clash-royale",
+    name: "Clash Royale",
+    kind: "Jeu mobile",
+    tagline: "Toutes les cartes de l'arène.",
+    accent: "#f6c443",
+    owner: "Supercell",
+    modes: {},
+    planned: ["classique", "image", "quiz"],
+  },
+  {
+    id: "outer-wilds",
+    name: "Outer Wilds",
+    kind: "Jeu vidéo",
+    tagline: "Le système solaire en boucle de 22 minutes.",
+    accent: "#f0884a",
+    owner: "Mobius Digital",
+    modes: {},
+    planned: ["classique", "carte", "quiz"],
+  },
+  {
+    id: "clair-obscur",
+    name: "Clair Obscur : Expedition 33",
+    kind: "Jeu vidéo",
+    tagline: "Expéditionnaires, Nevrons et Pictos.",
+    accent: "#d9b77e",
+    owner: "Sandfall Interactive",
+    modes: {},
+    planned: ["classique", "image", "citation", "quiz"],
+  },
+  {
+    id: "mcu",
+    name: "Marvel Cinematic Universe",
+    kind: "Films & séries",
+    tagline: "Héros, vilains et films du MCU.",
+    accent: "#ec4b4b",
+    owner: "Marvel Studios",
+    modes: {},
+    planned: ["classique", "image", "citation", "quiz"],
+  },
+  {
+    id: "game-of-thrones",
+    name: "Game of Thrones",
+    kind: "Série",
+    tagline: "Les maisons et les personnages de Westeros.",
+    accent: "#9fb3bd",
+    owner: "HBO",
+    modes: {},
+    planned: ["classique", "citation", "carte", "quiz"],
+  },
+  {
+    id: "harry-potter",
+    name: "Harry Potter",
+    kind: "Livres & films",
+    tagline: "Sorciers, sortilèges et maisons de Poudlard.",
+    accent: "#b18cf0",
+    owner: "J.K. Rowling / Warner Bros.",
+    modes: {},
+    planned: ["classique", "image", "citation", "quiz"],
+  },
+];
+
+export function getUniverse(id: string): Universe | undefined {
+  return UNIVERSES.find((u) => u.id === id);
+}
+
+export function isPlayable(universe: Universe): boolean {
+  return Object.keys(universe.modes).length > 0;
+}
