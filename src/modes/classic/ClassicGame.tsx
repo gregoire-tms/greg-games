@@ -21,6 +21,7 @@ export function ClassicGame({
       universeName={universeName}
       mode={{ id: "classique", name: "Classique" }}
       entityLabel={config.entityLabel}
+      entityFeminine={config.entityFeminine}
       entities={config.entities}
       renderBottom={({ target, guesses }) => (
         <>

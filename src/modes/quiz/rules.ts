@@ -7,7 +7,10 @@ export const QUESTIONS = 10;
 
 /** Les choix dans l'ordre affiché : mélangés, mais toujours dans le même ordre pour une question. */
 export function choicesOf(q: QuizQuestion): string[] {
-  return seededShuffle([q.answer, ...q.wrong], hashString(`choix:${q.id}`));
+  const all = [q.answer, ...q.wrong];
+  // Des nombres (élixir, année…) : dans l'ordre, c'est plus lisible et ça ne dévoile rien.
+  if (all.every((c) => /^\d+$/.test(c))) return all.sort((a, b) => Number(a) - Number(b));
+  return seededShuffle(all, hashString(`choix:${q.id}`));
 }
 
 export function isRight(q: QuizQuestion, choice: string): boolean {

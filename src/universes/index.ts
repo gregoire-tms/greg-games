@@ -4,11 +4,17 @@ import type { CitationConfig } from "@/modes/citation/types";
 import type { QuizConfig } from "@/modes/quiz/types";
 import type { ClassicConfig } from "@/modes/classic/types";
 import type { ZoomConfig } from "@/modes/zoom/types";
+import { clashRoyaleClassic } from "./clash-royale/classique";
+import { clashRoyaleQuiz } from "./clash-royale/quiz";
+import { clashRoyaleZoom } from "./clash-royale/zoom";
 import { hollowKnightCarte } from "./hollow-knight/carte";
 import { hollowKnightCitation } from "./hollow-knight/citation";
 import { hollowKnightClassic } from "./hollow-knight/classique";
 import { hollowKnightQuiz } from "./hollow-knight/quiz";
 import { hollowKnightZoom } from "./hollow-knight/zoom";
+
+/** Le mode Zoom de Clash Royale n'apparaît que si les images des cartes ont été importées. */
+const crZoom = clashRoyaleZoom.entities.length >= 20 ? clashRoyaleZoom : undefined;
 
 export interface Universe {
   /** Utilisé dans l'URL : /hollow-knight */
@@ -53,11 +59,18 @@ export const UNIVERSES: readonly Universe[] = [
     id: "clash-royale",
     name: "Clash Royale",
     kind: "Jeu mobile",
-    tagline: "Toutes les cartes de l'arène.",
+    tagline: "Toutes les cartes de l'arène : troupes, sorts et bâtiments.",
     accent: "#f6c443",
     owner: "Supercell",
-    modes: {},
+    sources: [
+      { label: "Clash Royale Wiki", url: "https://clashroyale.fandom.com", license: "CC BY-SA 3.0" },
+      { label: "RoyaleAPI (noms français et images)", url: "https://github.com/RoyaleAPI" },
+    ],
+    modes: { classique: true, quiz: true, ...(crZoom && { zoom: true as const }) },
     planned: ["classique", "zoom", "quiz"],
+    classique: clashRoyaleClassic,
+    zoom: crZoom,
+    quiz: clashRoyaleQuiz,
   },
   {
     id: "outer-wilds",

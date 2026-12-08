@@ -21,6 +21,7 @@ export function CitationGame({
       universeName={universeName}
       mode={{ id: "citation", name: "Citation" }}
       entityLabel={config.entityLabel}
+      entityFeminine={config.entityFeminine}
       entities={config.entities}
       renderTop={(round) => <Quotes round={round} />}
       renderBottom={(round) => <GuessChips round={round} />}

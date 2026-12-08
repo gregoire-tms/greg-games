@@ -2,6 +2,7 @@
 
 import { DailyGame, type RoundView } from "@/modes/shared/DailyGame";
 import { GuessChips } from "@/modes/shared/GuessChips";
+import { noun, type Noun } from "@/modes/shared/noun";
 import { squareShareLines } from "@/modes/shared/share";
 import { FREE_MISSES, FULL_VIEW, hintsUnlocked, missesForHint, STEPS, viewFor } from "./reveal";
 import { ZoomCanvas } from "./ZoomCanvas";
@@ -22,8 +23,9 @@ export function ZoomGame({
       universeName={universeName}
       mode={{ id: "zoom", name: "Zoom" }}
       entityLabel={config.entityLabel}
+      entityFeminine={config.entityFeminine}
       entities={config.entities}
-      renderTop={(round) => <Board round={round} entityLabel={config.entityLabel} />}
+      renderTop={(round) => <Board round={round} label={noun(config.entityLabel, config.entityFeminine)} />}
       renderBottom={(round) => <GuessChips round={round} />}
       shareLines={({ guesses, won }) => squareShareLines(guesses.length, won)}
       freeMissLimit={FREE_MISSES}
@@ -31,7 +33,7 @@ export function ZoomGame({
   );
 }
 
-function Board({ round, entityLabel }: { round: RoundView<ZoomEntity>; entityLabel: string }) {
+function Board({ round, label }: { round: RoundView<ZoomEntity>; label: Noun }) {
   const { target, guesses, won, finished, daily, missesLeft } = round;
   const misses = guesses.length - (won ? 1 : 0);
   const view = finished ? FULL_VIEW : viewFor(misses);
@@ -47,7 +49,7 @@ function Board({ round, entityLabel }: { round: RoundView<ZoomEntity>; entityLab
           src={target.picture}
           focus={target.focus}
           view={view}
-          label={finished ? target.name : `Gros plan sur le ${entityLabel} à deviner`}
+          label={finished ? target.name : `Gros plan sur ${label.the} à deviner`}
         />
       </div>
 

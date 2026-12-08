@@ -16,5 +16,7 @@ export interface CitationEntity extends GuessEntity {
 export interface CitationConfig {
   /** Ce qu'on devine, au singulier : « personnage »… */
   entityLabel: string;
+  /** Pour accorder les phrases : « une carte », « la carte du jour ». */
+  entityFeminine?: boolean;
   entities: readonly CitationEntity[];
 }

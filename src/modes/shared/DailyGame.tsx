@@ -8,6 +8,7 @@ import { randomItem } from "@/lib/random";
 import { loadJSON, saveJSON } from "@/lib/storage";
 import { GameTabs, type Tab, useIsClient } from "./GameTabs";
 import { GuessInput } from "./GuessInput";
+import { capitalize, noun } from "./noun";
 import { ReportButton } from "./ReportButton";
 import { entityPool } from "./search";
 import { buildShareText } from "./share";
@@ -37,6 +38,8 @@ export interface DailyGameProps<E extends GuessEntity> {
   mode: { id: string; name: string };
   /** Ce qu'on devine, au singulier : « personnage », « carte »… */
   entityLabel: string;
+  /** Pour accorder les phrases : « une carte », « la carte du jour ». */
+  entityFeminine?: boolean;
   entities: readonly E[];
   /** Affiché au-dessus de la saisie (ex. le gros plan du mode Zoom). */
   renderTop?: (round: RoundView<E>) => ReactNode;
@@ -147,7 +150,8 @@ function HardcoreSwitch({ checked, onChange }: { checked: boolean; onChange: (va
 function Round<E extends GuessEntity>({
   universeName,
   mode,
-  entityLabel: label,
+  entityLabel,
+  entityFeminine,
   renderTop,
   renderBottom,
   shareLines,
@@ -166,6 +170,7 @@ function Round<E extends GuessEntity>({
   tab: Tab;
   setTab: (tab: Tab) => void;
 }) {
+  const label = noun(entityLabel, entityFeminine);
   const dailyStorageKey = `gg:${salt}:daily`;
   const statsStorageKey = `gg:${salt}:stats`;
 
@@ -238,8 +243,8 @@ function Round<E extends GuessEntity>({
     <>
       <p className="text-center text-muted">
         {tab === "daily"
-          ? `Devine le ${label} du jour ${among}. Même réponse pour tout le monde, nouvelle chaque nuit à minuit.`
-          : `Un ${label} au hasard ${among}, autant de parties que tu veux.`}
+          ? `Devine ${label.the} du jour ${among}. Même réponse pour tout le monde, nouvelle chaque nuit à minuit.`
+          : `${capitalize(label.a)} au hasard ${among}, autant de parties que tu veux.`}
       </p>
 
       {renderTop?.(round)}
@@ -303,7 +308,7 @@ function Round<E extends GuessEntity>({
         </section>
       ) : (
         <div className="space-y-2">
-          <GuessInput entities={pool} excludeIds={guessedIds} entityLabel={label} onSelect={guess} />
+          <GuessInput entities={pool} excludeIds={guessedIds} noun={label} onSelect={guess} />
           <div className="flex justify-between px-1 text-sm text-muted">
             <span>
               {guesses.length} essai{guesses.length > 1 ? "s" : ""}

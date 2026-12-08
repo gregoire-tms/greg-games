@@ -19,5 +19,7 @@ export interface ZoomEntity extends GuessEntity {
 export interface ZoomConfig {
   /** Ce qu'on devine, au singulier : « personnage », « carte »… */
   entityLabel: string;
+  /** Pour accorder les phrases : « une carte », « la carte du jour ». */
+  entityFeminine?: boolean;
   entities: readonly ZoomEntity[];
 }

@@ -7,6 +7,13 @@ describe("quiz", () => {
   it("mélange les choix, toujours de la même façon pour une question", () => {
     expect(choicesOf(q)).toEqual(choicesOf(q));
     expect([...choicesOf(q)].sort()).toEqual([q.answer, ...q.wrong].sort());
+  });
+
+  it("range les nombres dans l'ordre", () => {
+    expect(choicesOf({ id: "n", prompt: "?", answer: "10", wrong: ["8", "2016", "9"] })).toEqual(["8", "9", "10", "2016"]);
+  });
+
+  it("reconnaît la bonne réponse", () => {
     expect(isRight(q, "Hallownest")).toBe(true);
     expect(isRight(q, "Pharloom")).toBe(false);
   });

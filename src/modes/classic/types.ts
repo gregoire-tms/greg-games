@@ -35,6 +35,8 @@ export interface Entity extends GuessEntity {
 export interface ClassicConfig {
   /** Ce qu'on devine, au singulier : « personnage », « carte »… */
   entityLabel: string;
+  /** Pour accorder les phrases : « une carte », « la carte du jour ». */
+  entityFeminine?: boolean;
   attributes: readonly AttributeDef[];
   entities: readonly Entity[];
 }

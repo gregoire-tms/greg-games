@@ -33,6 +33,47 @@ export async function makeCloseup(input: Buffer, dest: string, seed: number, siz
   return { focus: pickFocus(data, info.width, info.height, seed) };
 }
 
+/** Une partie de l'image, en fractions (0-1) de sa largeur et de sa hauteur. */
+export interface Inner {
+  left: number;
+  top: number;
+  right: number;
+  bottom: number;
+}
+
+/**
+ * Variante pour une image dans un cadre (carte à jouer…) : l'image est gardée
+ * entière, mais le point de zoom est choisi dans `inner` (l'illustration), pour
+ * que le gros plan du début ne montre jamais le cadre.
+ */
+export async function makeFramedCloseup(input: Buffer, dest: string, seed: number, inner: Inner, size = 512): Promise<Closeup> {
+  const { data, info } = await sharp(input)
+    .ensureAlpha()
+    .resize({ width: size, height: size, fit: "inside", withoutEnlargement: true })
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  await mkdir(dirname(dest), { recursive: true });
+  await sharp(data, { raw: info }).webp({ quality: 82, alphaQuality: 90 }).toFile(dest);
+
+  const box = {
+    left: Math.round(inner.left * info.width),
+    top: Math.round(inner.top * info.height),
+    width: Math.round((inner.right - inner.left) * info.width),
+    height: Math.round((inner.bottom - inner.top) * info.height),
+  };
+  const crop = await sharp(data, { raw: info }).extract(box).raw().toBuffer({ resolveWithObject: true });
+  // Le cadre du zoom maximum dépend de la taille de l'image entière, pas de celle de l'illustration.
+  const side = viewSide(Math.max(info.width, info.height), MAX_ZOOM);
+  const f = pickFocus(crop.data, crop.info.width, crop.info.height, seed, side);
+  const round = (v: number) => Math.round(v * 1000) / 1000;
+  return {
+    focus: {
+      x: round((box.left + f.x * box.width) / info.width),
+      y: round((box.top + f.y * box.height) / info.height),
+    },
+  };
+}
+
 /** Boîte englobante du personnage, ou la raison du refus. */
 function opaqueBox(data: Buffer, w: number, h: number) {
   const alpha = (x: number, y: number) => data[(y * w + x) * 4 + 3];
@@ -63,7 +104,7 @@ function opaqueBox(data: Buffer, w: number, h: number) {
  * sur le personnage, et plutôt sur une zone détaillée (pas un aplat noir).
  * Parmi les meilleures zones, on en tire une au hasard (graine fixe).
  */
-function pickFocus(data: Buffer, w: number, h: number, seed: number) {
+function pickFocus(data: Buffer, w: number, h: number, seed: number, side = viewSide(Math.max(w, h), MAX_ZOOM)) {
   // Tables cumulées : pixels opaques et contours (fort contraste entre deux pixels opaques).
   const opaque = new Float64Array((w + 1) * (h + 1));
   const edges = new Float64Array((w + 1) * (h + 1));
@@ -86,7 +127,6 @@ function pickFocus(data: Buffer, w: number, h: number, seed: number) {
   const sum = (t: Float64Array, x0: number, y0: number, x1: number, y1: number) =>
     t[y1 * (w + 1) + x1] - t[y0 * (w + 1) + x1] - t[y1 * (w + 1) + x0] + t[y0 * (w + 1) + x0];
 
-  const side = viewSide(Math.max(w, h), MAX_ZOOM);
   const step = Math.max(2, side / 6);
   const candidates: { x: number; y: number; coverage: number; detail: number }[] = [];
   for (let cy = side / 2; cy <= h - side / 2 + 0.5; cy += step) {

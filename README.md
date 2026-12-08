@@ -41,7 +41,8 @@ src/
 │   └── quiz/                 Mode Quiz, questions à choix multiples (générique)
 ├── universes/
 │   ├── index.ts              Registre des univers (nom, couleur, modes dispo)
-│   └── hollow-knight/        Données de chaque univers
+│   ├── hollow-knight/        Données de chaque univers
+│   └── clash-royale/
 └── lib/                      Défi du jour, sauvegarde locale…
 ```
 
@@ -86,6 +87,17 @@ npm run citations:hollow-knight   # met à jour citations.json
 
 Le script affiche à la fin les personnages sans zone, sans image ou au genre inconnu. Quand le wiki ne donne pas le genre, il est deviné à partir des pronoms (`"genderSource": "pronoms"` dans `wiki.json`) : à relire.
 
+**Clash Royale** : les cartes viennent du [Clash Royale Wiki](https://clashroyale.fandom.com) (coût, rareté, type, arène, année de sortie ; ce que la carte cible est lu dans l'introduction de sa page). Les noms français officiels et les images des cartes viennent de [RoyaleAPI](https://github.com/RoyaleAPI) (`cr-api-data`, `cr-api-assets`).
+
+```bash
+npm run wiki:clash-royale   # met à jour cards.json + les images de public/universes/clash-royale/
+```
+
+- `src/universes/clash-royale/cards.json` : généré par le script, ne pas modifier à la main.
+- `src/universes/clash-royale/overrides.ts` : les corrections (cibles des cartes à plusieurs unités, cartes exclues, noms français probables des cartes récentes acceptés dans la recherche).
+- Les images sont en cache dans `node_modules/.cache/` ; si le téléchargement échoue (serveur lent), relancer le script complète les images manquantes. Le mode Zoom de Clash Royale n'apparaît qu'une fois au moins 20 images importées.
+- Les cartes sorties après fin 2023 n'ont pas encore de nom français connu : elles s'affichent en anglais (le script les liste).
+
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
 
 ## Ajouter un univers au mode Classique
@@ -102,7 +114,7 @@ Le script affiche à la fin les personnages sans zone, sans image ou au genre in
 - [x] Mode Classique générique + Hollow Knight & Silksong (import depuis le wiki, images)
 - [x] Mode hardcore (tous les personnages, même les plus obscurs)
 - [x] Mode Zoom (Hollow Knight & Silksong)
-- [ ] Clash Royale dans le mode Classique (valide que le moteur est vraiment générique)
+- [x] Clash Royale : Classique, Quiz, Zoom (valide que les modes sont vraiment génériques)
 - [x] Mode Carte (Hallownest)
 - [x] Mode Citation (répliques du wiki français)
 - [x] Mode Quiz (questions fabriquées à partir des données + culture générale)

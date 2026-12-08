@@ -2,13 +2,15 @@
 
 import { useId, useMemo, useRef, useState } from "react";
 import { Avatar } from "@/components/Avatar";
+import { capitalize, type Noun } from "./noun";
 import { normalize, searchEntities } from "./search";
 import type { GuessEntity } from "./types";
 
 interface Props<E extends GuessEntity> {
   entities: readonly E[];
   excludeIds: ReadonlySet<string>;
-  entityLabel: string;
+  /** Ce qu'on devine, accordé : « un personnage », « une carte ». */
+  noun: Noun;
   onSelect: (entity: E) => void;
 }
 
@@ -19,7 +21,7 @@ function matchedAlias(entity: GuessEntity, query: string): string | null {
   return entity.aliases?.find((a) => normalize(a).includes(q)) ?? null;
 }
 
-export function GuessInput<E extends GuessEntity>({ entities, excludeIds, entityLabel, onSelect }: Props<E>) {
+export function GuessInput<E extends GuessEntity>({ entities, excludeIds, noun, onSelect }: Props<E>) {
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(0);
   const [open, setOpen] = useState(false);
@@ -60,14 +62,14 @@ export function GuessInput<E extends GuessEntity>({ entities, excludeIds, entity
           ref={inputRef}
           type="text"
           role="combobox"
-          aria-label={`Nom du ${entityLabel}`}
+          aria-label={`Nom ${noun.ofThe}`}
           aria-autocomplete="list"
           aria-expanded={showList}
           aria-controls={listId}
           aria-activedescendant={showList ? `${listId}-${active}` : undefined}
           autoComplete="off"
           spellCheck={false}
-          placeholder={`Tape le nom d'un ${entityLabel}…`}
+          placeholder={`Tape le nom ${noun.ofA}…`}
           value={query}
           onChange={(e) => {
             setQuery(e.target.value);
@@ -120,7 +122,7 @@ export function GuessInput<E extends GuessEntity>({ entities, excludeIds, entity
       )}
 
       {open && query.trim() !== "" && results.length === 0 && (
-        <p className="mt-2 text-sm text-muted">Aucun {entityLabel} ne correspond (ou tu l&apos;as déjà proposé).</p>
+        <p className="mt-2 text-sm text-muted">{capitalize(noun.none)} ne correspond (ou tu l&apos;as déjà proposé).</p>
       )}
     </div>
   );

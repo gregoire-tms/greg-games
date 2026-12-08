@@ -1,0 +1,2234 @@
+[
+  {
+    "id": "archer-queen",
+    "wiki": "Archer Queen",
+    "name": {
+      "en": "Archer Queen",
+      "fr": "Reine des archères"
+    },
+    "cost": 5,
+    "rarity": "Champion",
+    "type": "Troop",
+    "arena": 17,
+    "arenaName": "Royal Crypt",
+    "year": 2021,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "archers",
+    "wiki": "Archers",
+    "name": {
+      "en": "Archers",
+      "fr": "Archères"
+    },
+    "cost": 3,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 0,
+    "arenaName": "Training Camp",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "arrows",
+    "wiki": "Arrows",
+    "name": {
+      "en": "Arrows",
+      "fr": "Flèches"
+    },
+    "cost": 3,
+    "rarity": "Common",
+    "type": "Spell",
+    "arena": 0,
+    "arenaName": "Training Camp",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "baby-dragon",
+    "wiki": "Baby Dragon",
+    "name": {
+      "en": "Baby Dragon",
+      "fr": "Bébé dragon"
+    },
+    "cost": 4,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 6,
+    "arenaName": "P.E.K.K.A.'s Playhouse",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "balloon",
+    "wiki": "Balloon",
+    "name": {
+      "en": "Balloon",
+      "fr": "Ballon"
+    },
+    "cost": 5,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 7,
+    "arenaName": "Royal Arena",
+    "year": 2016,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "bandit",
+    "wiki": "Bandit",
+    "name": {
+      "en": "Bandit",
+      "fr": "Voleuse"
+    },
+    "cost": 3,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 13,
+    "arenaName": "Rascal's Hideout",
+    "year": 2017,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "barbarian-barrel",
+    "wiki": "Barbarian Barrel",
+    "name": {
+      "en": "Barbarian Barrel",
+      "fr": "Fût à barbare"
+    },
+    "cost": 2,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 9,
+    "arenaName": "Jungle Arena",
+    "year": 2018,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "barbarian-hut",
+    "wiki": "Barbarian Hut",
+    "name": {
+      "en": "Barbarian Hut",
+      "fr": "Cabane de barbares"
+    },
+    "cost": 6,
+    "rarity": "Rare",
+    "type": "Building",
+    "arena": 9,
+    "arenaName": "Jungle Arena",
+    "year": 2016,
+    "target": "none",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "barbarian-king",
+    "wiki": "Barbarian King",
+    "name": {
+      "en": "Barbarian King",
+      "fr": null
+    },
+    "cost": 7,
+    "rarity": "Champion",
+    "type": "Troop",
+    "arena": 17,
+    "arenaName": "Royal Crypt",
+    "year": 2026,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "barbarians",
+    "wiki": "Barbarians",
+    "name": {
+      "en": "Barbarians",
+      "fr": "Barbares"
+    },
+    "cost": 5,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 3,
+    "arenaName": "Barbarian Bowl",
+    "year": 2016,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "bats",
+    "wiki": "Bats",
+    "name": {
+      "en": "Bats",
+      "fr": "Chauves-souris"
+    },
+    "cost": 2,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 5,
+    "arenaName": "Builder's Workshop",
+    "year": 2017,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "battle-healer",
+    "wiki": "Battle Healer",
+    "name": {
+      "en": "Battle Healer",
+      "fr": "Guérisseuse armée"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 8,
+    "arenaName": "Frozen Peak",
+    "year": 2020,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "battle-ram",
+    "wiki": "Battle Ram",
+    "name": {
+      "en": "Battle Ram",
+      "fr": "Bélier de combat"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 3,
+    "arenaName": "Barbarian Bowl",
+    "year": 2017,
+    "target": "buildings",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "berserker",
+    "wiki": "Berserker",
+    "name": {
+      "en": "Berserker",
+      "fr": null
+    },
+    "cost": 2,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 9,
+    "arenaName": "Jungle Arena",
+    "year": 2025,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "bomb-tower",
+    "wiki": "Bomb Tower",
+    "name": {
+      "en": "Bomb Tower",
+      "fr": "Tour à bombes"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Building",
+    "arena": 4,
+    "arenaName": "Spell Valley",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "bomber",
+    "wiki": "Bomber",
+    "name": {
+      "en": "Bomber",
+      "fr": "Bombardier"
+    },
+    "cost": 2,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 2,
+    "arenaName": "Bone Pit",
+    "year": 2016,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "boss-bandit",
+    "wiki": "Boss Bandit",
+    "name": {
+      "en": "Boss Bandit",
+      "fr": null
+    },
+    "cost": 6,
+    "rarity": "Champion",
+    "type": "Troop",
+    "arena": 17,
+    "arenaName": "Royal Crypt",
+    "year": 2025,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "bowler",
+    "wiki": "Bowler",
+    "name": {
+      "en": "Bowler",
+      "fr": "Bouliste"
+    },
+    "cost": 5,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 13,
+    "arenaName": "Rascal's Hideout",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "cannon",
+    "wiki": "Cannon",
+    "name": {
+      "en": "Cannon",
+      "fr": "Canon"
+    },
+    "cost": 3,
+    "rarity": "Common",
+    "type": "Building",
+    "arena": 3,
+    "arenaName": "Barbarian Bowl",
+    "year": 2016,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "cannon-cart",
+    "wiki": "Cannon Cart",
+    "name": {
+      "en": "Cannon Cart",
+      "fr": "Charrette à canon"
+    },
+    "cost": 5,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 15,
+    "arenaName": "Miner's Mine",
+    "year": 2017,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "clone",
+    "wiki": "Clone",
+    "name": {
+      "en": "Clone",
+      "fr": "Clonage"
+    },
+    "cost": 3,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 15,
+    "arenaName": "Miner's Mine",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "dark-prince",
+    "wiki": "Dark Prince",
+    "name": {
+      "en": "Dark Prince",
+      "fr": "Prince ténébreux"
+    },
+    "cost": 4,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 7,
+    "arenaName": "Royal Arena",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "dart-goblin",
+    "wiki": "Dart Goblin",
+    "name": {
+      "en": "Dart Goblin",
+      "fr": "Gobelin à sarbacane"
+    },
+    "cost": 3,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 9,
+    "arenaName": "Jungle Arena",
+    "year": 2017,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "earthquake",
+    "wiki": "Earthquake",
+    "name": {
+      "en": "Earthquake",
+      "fr": "Séisme"
+    },
+    "cost": 3,
+    "rarity": "Rare",
+    "type": "Spell",
+    "arena": 12,
+    "arenaName": "Spooky Town",
+    "year": 2019,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "electro-dragon",
+    "wiki": "Electro Dragon",
+    "name": {
+      "en": "Electro Dragon",
+      "fr": "Électro-dragon"
+    },
+    "cost": 5,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 12,
+    "arenaName": "Spooky Town",
+    "year": 2018,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "electro-giant",
+    "wiki": "Electro Giant",
+    "name": {
+      "en": "Electro Giant",
+      "fr": "Électro-géant"
+    },
+    "cost": 7,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 13,
+    "arenaName": "Rascal's Hideout",
+    "year": 2020,
+    "target": "buildings",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "electro-spirit",
+    "wiki": "Electro Spirit",
+    "name": {
+      "en": "Electro Spirit",
+      "fr": "Électro-esprit"
+    },
+    "cost": 1,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 4,
+    "arenaName": "Spell Valley",
+    "year": 2020,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "electro-wizard",
+    "wiki": "Electro Wizard",
+    "name": {
+      "en": "Electro Wizard",
+      "fr": "Électro-sorcier"
+    },
+    "cost": 4,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 11,
+    "arenaName": "Electro Valley",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "elite-barbarians",
+    "wiki": "Elite Barbarians",
+    "name": {
+      "en": "Elite Barbarians",
+      "fr": "Barbares d'élite"
+    },
+    "cost": 6,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 10,
+    "arenaName": "Hog Mountain",
+    "year": 2016,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "elixir-collector",
+    "wiki": "Elixir Collector",
+    "name": {
+      "en": "Elixir Collector",
+      "fr": "Extracteur d'élixir"
+    },
+    "cost": 6,
+    "rarity": "Rare",
+    "type": "Building",
+    "arena": 15,
+    "arenaName": "Miner's Mine",
+    "year": 2016,
+    "target": "none",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "elixir-golem",
+    "wiki": "Elixir Golem",
+    "name": {
+      "en": "Elixir Golem",
+      "fr": "Golem élixir"
+    },
+    "cost": 3,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 14,
+    "arenaName": "Serenity Peak",
+    "year": 2019,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "executioner",
+    "wiki": "Executioner",
+    "name": {
+      "en": "Executioner",
+      "fr": "Bourreau"
+    },
+    "cost": 5,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 14,
+    "arenaName": "Serenity Peak",
+    "year": 2017,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "fire-spirit",
+    "wiki": "Fire Spirit",
+    "name": {
+      "en": "Fire Spirit",
+      "fr": "Esprit de feu"
+    },
+    "cost": 1,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 4,
+    "arenaName": "Spell Valley",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "fireball",
+    "wiki": "Fireball",
+    "name": {
+      "en": "Fireball",
+      "fr": "Boule de feu"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Spell",
+    "arena": 0,
+    "arenaName": "Training Camp",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "firecracker",
+    "wiki": "Firecracker",
+    "name": {
+      "en": "Firecracker",
+      "fr": "Artificière"
+    },
+    "cost": 3,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 12,
+    "arenaName": "Spooky Town",
+    "year": 2020,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "fisherman",
+    "wiki": "Fisherman",
+    "name": {
+      "en": "Fisherman",
+      "fr": "Pêcheur"
+    },
+    "cost": 3,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 15,
+    "arenaName": "Miner's Mine",
+    "year": 2019,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "flying-machine",
+    "wiki": "Flying Machine",
+    "name": {
+      "en": "Flying Machine",
+      "fr": "Machine volante"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 5,
+    "arenaName": "Builder's Workshop",
+    "year": 2017,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "freeze",
+    "wiki": "Freeze",
+    "name": {
+      "en": "Freeze",
+      "fr": "Gel"
+    },
+    "cost": 4,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 8,
+    "arenaName": "Frozen Peak",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "furnace",
+    "wiki": "Furnace",
+    "name": {
+      "en": "Furnace",
+      "fr": "Fournaise"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 10,
+    "arenaName": "Hog Mountain",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "giant",
+    "wiki": "Giant",
+    "name": {
+      "en": "Giant",
+      "fr": "Géant"
+    },
+    "cost": 5,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 0,
+    "arenaName": "Training Camp",
+    "year": 2016,
+    "target": "buildings",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "giant-skeleton",
+    "wiki": "Giant Skeleton",
+    "name": {
+      "en": "Giant Skeleton",
+      "fr": "Squelette géant"
+    },
+    "cost": 6,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 8,
+    "arenaName": "Frozen Peak",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "giant-snowball",
+    "wiki": "Giant Snowball",
+    "name": {
+      "en": "Giant Snowball",
+      "fr": "Méga boule de neige"
+    },
+    "cost": 2,
+    "rarity": "Common",
+    "type": "Spell",
+    "arena": 8,
+    "arenaName": "Frozen Peak",
+    "year": 2018,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "goblin-barrel",
+    "wiki": "Goblin Barrel",
+    "name": {
+      "en": "Goblin Barrel",
+      "fr": "Fût à gobelins"
+    },
+    "cost": 3,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 6,
+    "arenaName": "P.E.K.K.A.'s Playhouse",
+    "year": 2016,
+    "target": "none",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "goblin-cage",
+    "wiki": "Goblin Cage",
+    "name": {
+      "en": "Goblin Cage",
+      "fr": "Cage gobeline"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Building",
+    "arena": 1,
+    "arenaName": "Goblin Stadium",
+    "year": 2019,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "goblin-curse",
+    "wiki": "Goblin Curse",
+    "name": {
+      "en": "Goblin Curse",
+      "fr": null
+    },
+    "cost": 2,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 14,
+    "arenaName": "Serenity Peak",
+    "year": 2024,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "goblin-demolisher",
+    "wiki": "Goblin Demolisher",
+    "name": {
+      "en": "Goblin Demolisher",
+      "fr": null
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 12,
+    "arenaName": "Spooky Town",
+    "year": 2024,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "goblin-drill",
+    "wiki": "Goblin Drill",
+    "name": {
+      "en": "Goblin Drill",
+      "fr": "Foreuse gobeline"
+    },
+    "cost": 4,
+    "rarity": "Epic",
+    "type": "Building",
+    "arena": 14,
+    "arenaName": "Serenity Peak",
+    "year": 2021,
+    "target": "none",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "goblin-gang",
+    "wiki": "Goblin Gang",
+    "name": {
+      "en": "Goblin Gang",
+      "fr": "Gang de gobelins"
+    },
+    "cost": 3,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 9,
+    "arenaName": "Jungle Arena",
+    "year": 2017,
+    "target": null,
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "goblin-giant",
+    "wiki": "Goblin Giant",
+    "name": {
+      "en": "Goblin Giant",
+      "fr": "Gobelin géant"
+    },
+    "cost": 6,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 9,
+    "arenaName": "Jungle Arena",
+    "year": 2018,
+    "target": "buildings",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "goblin-hut",
+    "wiki": "Goblin Hut",
+    "name": {
+      "en": "Goblin Hut",
+      "fr": "Cabane de gobelins"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Building",
+    "arena": 1,
+    "arenaName": "Goblin Stadium",
+    "year": 2016,
+    "target": "none",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "goblin-machine",
+    "wiki": "Goblin Machine",
+    "name": {
+      "en": "Goblin Machine",
+      "fr": null
+    },
+    "cost": 5,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 15,
+    "arenaName": "Miner's Mine",
+    "year": 2024,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "goblins",
+    "wiki": "Goblins",
+    "name": {
+      "en": "Goblins",
+      "fr": "Gobelins"
+    },
+    "cost": 2,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 1,
+    "arenaName": "Goblin Stadium",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "goblinstein",
+    "wiki": "Goblinstein",
+    "name": {
+      "en": "Goblinstein",
+      "fr": null
+    },
+    "cost": 5,
+    "rarity": "Champion",
+    "type": "Troop",
+    "arena": 18,
+    "arenaName": "Silent Sanctuary",
+    "year": 2024,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "golden-knight",
+    "wiki": "Golden Knight",
+    "name": {
+      "en": "Golden Knight",
+      "fr": "Chevalier d'or"
+    },
+    "cost": 4,
+    "rarity": "Champion",
+    "type": "Troop",
+    "arena": 16,
+    "arenaName": "Executioner's Kitchen",
+    "year": 2021,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "golem",
+    "wiki": "Golem",
+    "name": {
+      "en": "Golem",
+      "fr": "Golem"
+    },
+    "cost": 8,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 10,
+    "arenaName": "Hog Mountain",
+    "year": 2016,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "graveyard",
+    "wiki": "Graveyard",
+    "name": {
+      "en": "Graveyard",
+      "fr": "Cimetière"
+    },
+    "cost": 5,
+    "rarity": "Legendary",
+    "type": "Spell",
+    "arena": 12,
+    "arenaName": "Spooky Town",
+    "year": 2016,
+    "target": "none",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "guards",
+    "wiki": "Guards",
+    "name": {
+      "en": "Guards",
+      "fr": "Gardes"
+    },
+    "cost": 3,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 6,
+    "arenaName": "P.E.K.K.A.'s Playhouse",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "heal-spirit",
+    "wiki": "Heal Spirit",
+    "name": {
+      "en": "Heal Spirit",
+      "fr": "Esprit de guérison"
+    },
+    "cost": 1,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 13,
+    "arenaName": "Rascal's Hideout",
+    "year": 2020,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "hog-rider",
+    "wiki": "Hog Rider",
+    "name": {
+      "en": "Hog Rider",
+      "fr": "Chevaucheur de cochon"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 5,
+    "arenaName": "Builder's Workshop",
+    "year": 2016,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "hunter",
+    "wiki": "Hunter",
+    "name": {
+      "en": "Hunter",
+      "fr": "Chasseur"
+    },
+    "cost": 4,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 10,
+    "arenaName": "Hog Mountain",
+    "year": 2017,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "ice-golem",
+    "wiki": "Ice Golem",
+    "name": {
+      "en": "Ice Golem",
+      "fr": "Golem de glace"
+    },
+    "cost": 2,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 8,
+    "arenaName": "Frozen Peak",
+    "year": 2016,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "ice-spirit",
+    "wiki": "Ice Spirit",
+    "name": {
+      "en": "Ice Spirit",
+      "fr": "Esprit de glace"
+    },
+    "cost": 1,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 8,
+    "arenaName": "Frozen Peak",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "ice-wizard",
+    "wiki": "Ice Wizard",
+    "name": {
+      "en": "Ice Wizard",
+      "fr": "Sorcier de glace"
+    },
+    "cost": 3,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 12,
+    "arenaName": "Spooky Town",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "inferno-dragon",
+    "wiki": "Inferno Dragon",
+    "name": {
+      "en": "Inferno Dragon",
+      "fr": "Dragon de l'enfer"
+    },
+    "cost": 4,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 11,
+    "arenaName": "Electro Valley",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "inferno-tower",
+    "wiki": "Inferno Tower",
+    "name": {
+      "en": "Inferno Tower",
+      "fr": "Tour de l'enfer"
+    },
+    "cost": 5,
+    "rarity": "Rare",
+    "type": "Building",
+    "arena": 4,
+    "arenaName": "Spell Valley",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "knight",
+    "wiki": "Knight",
+    "name": {
+      "en": "Knight",
+      "fr": "Chevalier"
+    },
+    "cost": 3,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 0,
+    "arenaName": "Training Camp",
+    "year": 2016,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "lava-hound",
+    "wiki": "Lava Hound",
+    "name": {
+      "en": "Lava Hound",
+      "fr": "Molosse de lave"
+    },
+    "cost": 7,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 13,
+    "arenaName": "Rascal's Hideout",
+    "year": 2016,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "lightning",
+    "wiki": "Lightning",
+    "name": {
+      "en": "Lightning",
+      "fr": "Foudre"
+    },
+    "cost": 6,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 8,
+    "arenaName": "Frozen Peak",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "little-prince",
+    "wiki": "Little Prince",
+    "name": {
+      "en": "Little Prince",
+      "fr": null
+    },
+    "cost": 3,
+    "rarity": "Champion",
+    "type": "Troop",
+    "arena": 18,
+    "arenaName": "Silent Sanctuary",
+    "year": 2023,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "lumberjack",
+    "wiki": "Lumberjack",
+    "name": {
+      "en": "Lumberjack",
+      "fr": "Bûcheron"
+    },
+    "cost": 4,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 14,
+    "arenaName": "Serenity Peak",
+    "year": 2016,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "magic-archer",
+    "wiki": "Magic Archer",
+    "name": {
+      "en": "Magic Archer",
+      "fr": "Archer magique"
+    },
+    "cost": 4,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 13,
+    "arenaName": "Rascal's Hideout",
+    "year": 2018,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "mega-knight",
+    "wiki": "Mega Knight",
+    "name": {
+      "en": "Mega Knight",
+      "fr": "Méga chevalier"
+    },
+    "cost": 7,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 11,
+    "arenaName": "Electro Valley",
+    "year": 2017,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "mega-minion",
+    "wiki": "Mega Minion",
+    "name": {
+      "en": "Mega Minion",
+      "fr": "Méga gargouille"
+    },
+    "cost": 3,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 3,
+    "arenaName": "Barbarian Bowl",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "mighty-miner",
+    "wiki": "Mighty Miner",
+    "name": {
+      "en": "Mighty Miner",
+      "fr": "Maître mineur"
+    },
+    "cost": 4,
+    "rarity": "Champion",
+    "type": "Troop",
+    "arena": 17,
+    "arenaName": "Royal Crypt",
+    "year": 2022,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "miner",
+    "wiki": "Miner",
+    "name": {
+      "en": "Miner",
+      "fr": "Mineur"
+    },
+    "cost": 3,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 11,
+    "arenaName": "Electro Valley",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "mini-pekka",
+    "wiki": "Mini P.E.K.K.A.",
+    "name": {
+      "en": "Mini P.E.K.K.A.",
+      "fr": "Mini P.E.K.K.A"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 0,
+    "arenaName": "Training Camp",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "minion-giant",
+    "wiki": "Minion Giant",
+    "name": {
+      "en": "Minion Giant",
+      "fr": null
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 5,
+    "arenaName": "Builder's Workshop",
+    "year": 2026,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "minion-horde",
+    "wiki": "Minion Horde",
+    "name": {
+      "en": "Minion Horde",
+      "fr": "Horde de gargouilles"
+    },
+    "cost": 5,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 10,
+    "arenaName": "Hog Mountain",
+    "year": 2016,
+    "target": null,
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "minions",
+    "wiki": "Minions",
+    "name": {
+      "en": "Minions",
+      "fr": "Gargouilles"
+    },
+    "cost": 3,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 0,
+    "arenaName": "Training Camp",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "mirror",
+    "wiki": "Mirror",
+    "name": {
+      "en": "Mirror",
+      "fr": "Miroir"
+    },
+    "cost": null,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 15,
+    "arenaName": "Miner's Mine",
+    "year": 2016,
+    "target": "none",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "monk",
+    "wiki": "Monk",
+    "name": {
+      "en": "Monk",
+      "fr": "Moine"
+    },
+    "cost": 5,
+    "rarity": "Champion",
+    "type": "Troop",
+    "arena": 18,
+    "arenaName": "Silent Sanctuary",
+    "year": 2022,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "mortar",
+    "wiki": "Mortar",
+    "name": {
+      "en": "Mortar",
+      "fr": "Mortier"
+    },
+    "cost": 4,
+    "rarity": "Common",
+    "type": "Building",
+    "arena": 5,
+    "arenaName": "Builder's Workshop",
+    "year": 2016,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "mother-witch",
+    "wiki": "Mother Witch",
+    "name": {
+      "en": "Mother Witch",
+      "fr": "Mamie sorcière"
+    },
+    "cost": 4,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 15,
+    "arenaName": "Miner's Mine",
+    "year": 2020,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "musketeer",
+    "wiki": "Musketeer",
+    "name": {
+      "en": "Musketeer",
+      "fr": "Mousquetaire"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 0,
+    "arenaName": "Training Camp",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "night-witch",
+    "wiki": "Night Witch",
+    "name": {
+      "en": "Night Witch",
+      "fr": "Sorcière de la nuit"
+    },
+    "cost": 4,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 14,
+    "arenaName": "Serenity Peak",
+    "year": 2017,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "pekka",
+    "wiki": "P.E.K.K.A.",
+    "name": {
+      "en": "P.E.K.K.A.",
+      "fr": "P.E.K.K.A"
+    },
+    "cost": 7,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 6,
+    "arenaName": "P.E.K.K.A.'s Playhouse",
+    "year": 2016,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "phoenix",
+    "wiki": "Phoenix",
+    "name": {
+      "en": "Phoenix",
+      "fr": "Phénix"
+    },
+    "cost": 4,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 12,
+    "arenaName": "Spooky Town",
+    "year": 2022,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "poison",
+    "wiki": "Poison",
+    "name": {
+      "en": "Poison",
+      "fr": "Poison"
+    },
+    "cost": 4,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 9,
+    "arenaName": "Jungle Arena",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "prince",
+    "wiki": "Prince",
+    "name": {
+      "en": "Prince",
+      "fr": "Prince"
+    },
+    "cost": 5,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 7,
+    "arenaName": "Royal Arena",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "princess",
+    "wiki": "Princess",
+    "name": {
+      "en": "Princess",
+      "fr": "Princesse"
+    },
+    "cost": 3,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 11,
+    "arenaName": "Electro Valley",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "rage",
+    "wiki": "Rage",
+    "name": {
+      "en": "Rage",
+      "fr": "Rage"
+    },
+    "cost": 2,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 14,
+    "arenaName": "Serenity Peak",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "ram-rider",
+    "wiki": "Ram Rider",
+    "name": {
+      "en": "Ram Rider",
+      "fr": "Cavabélière"
+    },
+    "cost": 5,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 11,
+    "arenaName": "Electro Valley",
+    "year": 2018,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "rascals",
+    "wiki": "Rascals",
+    "name": {
+      "en": "Rascals",
+      "fr": "Fripons"
+    },
+    "cost": 5,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 13,
+    "arenaName": "Rascal's Hideout",
+    "year": 2018,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "rocket",
+    "wiki": "Rocket",
+    "name": {
+      "en": "Rocket",
+      "fr": "Roquette"
+    },
+    "cost": 6,
+    "rarity": "Rare",
+    "type": "Spell",
+    "arena": 5,
+    "arenaName": "Builder's Workshop",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "ronin",
+    "wiki": "Ronin",
+    "name": {
+      "en": "Ronin",
+      "fr": null
+    },
+    "cost": 5,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 14,
+    "arenaName": "Serenity Peak",
+    "year": 2026,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "royal-delivery",
+    "wiki": "Royal Delivery",
+    "name": {
+      "en": "Royal Delivery",
+      "fr": "Colis royal"
+    },
+    "cost": 3,
+    "rarity": "Common",
+    "type": "Spell",
+    "arena": 14,
+    "arenaName": "Serenity Peak",
+    "year": 2020,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "royal-ghost",
+    "wiki": "Royal Ghost",
+    "name": {
+      "en": "Royal Ghost",
+      "fr": "Fantôme royal"
+    },
+    "cost": 3,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 12,
+    "arenaName": "Spooky Town",
+    "year": 2018,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "royal-giant",
+    "wiki": "Royal Giant",
+    "name": {
+      "en": "Royal Giant",
+      "fr": "Géant royal"
+    },
+    "cost": 6,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 7,
+    "arenaName": "Royal Arena",
+    "year": 2016,
+    "target": "buildings",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "royal-hogs",
+    "wiki": "Royal Hogs",
+    "name": {
+      "en": "Royal Hogs",
+      "fr": "Cochons royaux"
+    },
+    "cost": 5,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 7,
+    "arenaName": "Royal Arena",
+    "year": 2018,
+    "target": "buildings",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "royal-recruits",
+    "wiki": "Royal Recruits",
+    "name": {
+      "en": "Royal Recruits",
+      "fr": "Recrues royales"
+    },
+    "cost": 7,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 7,
+    "arenaName": "Royal Arena",
+    "year": 2018,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "rune-giant",
+    "wiki": "Rune Giant",
+    "name": {
+      "en": "Rune Giant",
+      "fr": null
+    },
+    "cost": 4,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 9,
+    "arenaName": "Jungle Arena",
+    "year": 2025,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "skeleton-army",
+    "wiki": "Skeleton Army",
+    "name": {
+      "en": "Skeleton Army",
+      "fr": "Armée de squelettes"
+    },
+    "cost": 3,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 6,
+    "arenaName": "P.E.K.K.A.'s Playhouse",
+    "year": 2016,
+    "target": null,
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "skeleton-barrel",
+    "wiki": "Skeleton Barrel",
+    "name": {
+      "en": "Skeleton Barrel",
+      "fr": "Fût à squelettes"
+    },
+    "cost": 3,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 9,
+    "arenaName": "Jungle Arena",
+    "year": 2017,
+    "target": "buildings",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "skeleton-dragons",
+    "wiki": "Skeleton Dragons",
+    "name": {
+      "en": "Skeleton Dragons",
+      "fr": "Dragons squelettes"
+    },
+    "cost": 4,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 4,
+    "arenaName": "Spell Valley",
+    "year": 2020,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "skeleton-king",
+    "wiki": "Skeleton King",
+    "name": {
+      "en": "Skeleton King",
+      "fr": "Roi squelette"
+    },
+    "cost": 4,
+    "rarity": "Champion",
+    "type": "Troop",
+    "arena": 16,
+    "arenaName": "Executioner's Kitchen",
+    "year": 2021,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "skeletons",
+    "wiki": "Skeletons",
+    "name": {
+      "en": "Skeletons",
+      "fr": "Squelettes"
+    },
+    "cost": 1,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 2,
+    "arenaName": "Bone Pit",
+    "year": 2016,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "sparky",
+    "wiki": "Sparky",
+    "name": {
+      "en": "Sparky",
+      "fr": "Zappy"
+    },
+    "cost": 6,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 11,
+    "arenaName": "Electro Valley",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "spear-goblins",
+    "wiki": "Spear Goblins",
+    "name": {
+      "en": "Spear Goblins",
+      "fr": "Gobelins à lances"
+    },
+    "cost": 2,
+    "rarity": "Common",
+    "type": "Troop",
+    "arena": 1,
+    "arenaName": "Goblin Stadium",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "spirit-empress",
+    "wiki": "Spirit Empress",
+    "name": {
+      "en": "Spirit Empress",
+      "fr": null
+    },
+    "cost": 6,
+    "rarity": "Legendary",
+    "type": "Troop",
+    "arena": 15,
+    "arenaName": "Miner's Mine",
+    "year": 2025,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "suspicious-bush",
+    "wiki": "Suspicious Bush",
+    "name": {
+      "en": "Suspicious Bush",
+      "fr": null
+    },
+    "cost": 2,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 13,
+    "arenaName": "Rascal's Hideout",
+    "year": 2024,
+    "target": "buildings",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "tesla",
+    "wiki": "Tesla",
+    "name": {
+      "en": "Tesla",
+      "fr": "Tesla"
+    },
+    "cost": 4,
+    "rarity": "Common",
+    "type": "Building",
+    "arena": 10,
+    "arenaName": "Hog Mountain",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "the-log",
+    "wiki": "The Log",
+    "name": {
+      "en": "The Log",
+      "fr": "La bûche"
+    },
+    "cost": 2,
+    "rarity": "Legendary",
+    "type": "Spell",
+    "arena": 11,
+    "arenaName": "Electro Valley",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "three-musketeers",
+    "wiki": "Three Musketeers",
+    "name": {
+      "en": "Three Musketeers",
+      "fr": "Trois mousquetaires"
+    },
+    "cost": 9,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 7,
+    "arenaName": "Royal Arena",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "tombstone",
+    "wiki": "Tombstone",
+    "name": {
+      "en": "Tombstone",
+      "fr": "Pierre tombale"
+    },
+    "cost": 3,
+    "rarity": "Rare",
+    "type": "Building",
+    "arena": 2,
+    "arenaName": "Bone Pit",
+    "year": 2016,
+    "target": "none",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "tornado",
+    "wiki": "Tornado",
+    "name": {
+      "en": "Tornado",
+      "fr": "Tornade"
+    },
+    "cost": 3,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 15,
+    "arenaName": "Miner's Mine",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "valkyrie",
+    "wiki": "Valkyrie",
+    "name": {
+      "en": "Valkyrie",
+      "fr": "Valkyrie"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 2,
+    "arenaName": "Bone Pit",
+    "year": 2016,
+    "target": "ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "vines",
+    "wiki": "Vines",
+    "name": {
+      "en": "Vines",
+      "fr": null
+    },
+    "cost": 3,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 8,
+    "arenaName": "Frozen Peak",
+    "year": 2025,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "void",
+    "wiki": "Void",
+    "name": {
+      "en": "Void",
+      "fr": null
+    },
+    "cost": 5,
+    "rarity": "Epic",
+    "type": "Spell",
+    "arena": 15,
+    "arenaName": "Miner's Mine",
+    "year": 2024,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "wall-breakers",
+    "wiki": "Wall Breakers",
+    "name": {
+      "en": "Wall Breakers",
+      "fr": "Sapeurs"
+    },
+    "cost": 2,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 12,
+    "arenaName": "Spooky Town",
+    "year": 2019,
+    "target": "buildings",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "witch",
+    "wiki": "Witch",
+    "name": {
+      "en": "Witch",
+      "fr": "Sorcière"
+    },
+    "cost": 5,
+    "rarity": "Epic",
+    "type": "Troop",
+    "arena": 6,
+    "arenaName": "P.E.K.K.A.'s Playhouse",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "wizard",
+    "wiki": "Wizard",
+    "name": {
+      "en": "Wizard",
+      "fr": "Sorcier"
+    },
+    "cost": 5,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 4,
+    "arenaName": "Spell Valley",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "x-bow",
+    "wiki": "X-Bow",
+    "name": {
+      "en": "X-Bow",
+      "fr": "Arc-X"
+    },
+    "cost": 6,
+    "rarity": "Epic",
+    "type": "Building",
+    "arena": 10,
+    "arenaName": "Hog Mountain",
+    "year": 2016,
+    "target": "ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "zap",
+    "wiki": "Zap",
+    "name": {
+      "en": "Zap",
+      "fr": "Électrocution"
+    },
+    "cost": 2,
+    "rarity": "Common",
+    "type": "Spell",
+    "arena": 5,
+    "arenaName": "Builder's Workshop",
+    "year": 2016,
+    "target": "air-ground",
+    "evolution": true,
+    "image": null,
+    "closeup": null
+  },
+  {
+    "id": "zappies",
+    "wiki": "Zappies",
+    "name": {
+      "en": "Zappies",
+      "fr": "Électrocuteurs"
+    },
+    "cost": 4,
+    "rarity": "Rare",
+    "type": "Troop",
+    "arena": 10,
+    "arenaName": "Hog Mountain",
+    "year": 2017,
+    "target": "air-ground",
+    "evolution": false,
+    "image": null,
+    "closeup": null
+  }
+]
