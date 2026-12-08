@@ -135,6 +135,8 @@ npm run wiki:mcu -- --offline  # sans réseau, à partir du cache
 - `src/universes/mcu/overrides.ts` : les corrections.
 - **À chaque nouveau film** : l'ajouter avec sa date de sortie dans `FILMS` (`scripts/mcu.ts`), puis relancer le script (les films pas encore sortis sont ignorés).
 
+**Outer Wilds** : le système solaire est petit, donc le Quiz est écrit à la main dans `src/universes/outer-wilds/quiz.ts`, avec les noms de la version française (Âtrebois, Cravité, Léviathe…) vérifiés sur le [Wiki Outer Wilds](https://outer-wilds.fandom.com/fr) français. Pas de mode Classique pour l'instant : les villageois d'Âtrebois auraient tous les mêmes attributs.
+
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
 
 ## Ajouter un univers au mode Classique
@@ -159,7 +161,8 @@ npm run wiki:mcu -- --offline  # sans réseau, à partir du cache
 - [x] Harry Potter : Classique, Description, Quiz
 - [x] Game of Thrones : Classique, Description, Quiz
 - [x] MCU : Classique, Description, Quiz
-- [ ] Autres univers : Outer Wilds, Clair Obscur
+- [x] Outer Wilds : Quiz
+- [ ] Autres univers : Clair Obscur
 - [ ] Plus tard : comptes, classements, version anglaise
 
 ## Droits
