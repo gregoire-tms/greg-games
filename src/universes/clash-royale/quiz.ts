@@ -1,6 +1,7 @@
 import type { Entity } from "@/modes/classic/types";
 import { pickWrong } from "@/modes/quiz/rules";
 import type { QuizConfig, QuizQuestion } from "@/modes/quiz/types";
+import { CARDS } from "./cards";
 import { ARENAS, clashRoyaleClassic, RARITIES } from "./classique";
 import { clashRoyaleZoom } from "./zoom";
 
@@ -72,6 +73,22 @@ function which(slug: string, prompt: string, has: (e: Entity) => boolean, among:
 }
 
 const isTroop = (e: Entity) => str(e, "type") === "Troupe";
+const evolves = new Set(CARDS.filter((c) => c.evolution).map((c) => c.id));
+
+/** « Laquelle de ces cartes coûte le plus d'élixir ? » : 3 cartes moins chères en mauvaises réponses. */
+function mostExpensive(): QuizQuestion[] {
+  return cards.flatMap((e) => {
+    const id = `plus-chere:${e.id}`;
+    // 3 coûts différents, tous plus bas : une seule bonne réponse, pas de piège sur les égalités.
+    const costs = pickWrong(around(num(e, "elixir"), 1, num(e, "elixir") - 1, 10).map(String), [], id);
+    const picked = costs.flatMap((c) => {
+      const names = cards.filter((o) => str(o, "elixir") === c).map((o) => o.name);
+      return pickWrong(names, [], `${id}:${c}`, 1).map((name) => ({ name, cost: c }));
+    });
+    const explanation = [{ name: e.name, cost: str(e, "elixir") }, ...picked].map((p) => `${p.name} : ${p.cost}`).join(" · ") + " élixir.";
+    return [{ id, prompt: "Laquelle de ces cartes coûte le plus d'élixir ?", answer: e.name, wrong: picked.map((p) => p.name), explanation }];
+  });
+}
 
 function whichCard(): QuizQuestion[] {
   const pictures = new Map(clashRoyaleZoom.entities.map((e) => [e.id, e.picture]));
@@ -109,6 +126,8 @@ export const clashRoyaleQuiz: QuizConfig = {
     ...which("sort", "Laquelle de ces cartes est un sort ?", (e) => str(e, "type") === "Sort"),
     ...which("batiment", "Laquelle de ces cartes est un bâtiment ?", (e) => str(e, "type") === "Bâtiment"),
     ...which("champion", "Laquelle de ces cartes est un champion ?", (e) => str(e, "rarete") === "Champion"),
+    ...which("evolution", "Laquelle de ces cartes a une évolution ?", (e) => evolves.has(e.id)),
+    ...mostExpensive(),
     ...which("cible-batiments", "Laquelle de ces troupes ne s'attaque qu'aux bâtiments ?", (e) => isTroop(e) && targets(e).includes("Bâtiments"), isTroop),
     ...which("cible-air", "Laquelle de ces troupes peut attaquer les unités aériennes ?", (e) => isTroop(e) && targets(e).includes("Air"), isTroop),
     ...FACTS,
