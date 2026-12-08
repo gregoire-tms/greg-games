@@ -19,7 +19,8 @@
     ],
     "episodes": 1,
     "actor": "B.J. Hogg",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "adrack-humble",
@@ -38,7 +39,8 @@
     ],
     "episodes": 1,
     "actor": "Jody Halse",
-    "lead": []
+    "lead": [],
+    "quote": "Si on se rend, on a la vie sauve. C'est ce qui est écrit là-dessus ?"
   },
   {
     "id": "aemon",
@@ -67,7 +69,8 @@
     "lead": [
       "Aemon était l'un des derniers Targaryen connus, bien qu'aveugle, il était depuis de longue date Mestre de la Garde de Nuit.",
       "Appréciant à la fois Samwell Tarly et Jon Snow, c'est lui qui a jeté le vote décisif pour faire de Jon le 998ème Lord Commandant de la Garde de Nuit."
-    ]
+    ],
+    "quote": "Tue le petit garçon et laisse l'homme en toi prendre son envol."
   },
   {
     "id": "aeron-greyjoy",
@@ -86,7 +89,8 @@
     ],
     "episodes": 2,
     "actor": "Michael Feast",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "aerys-ii-targaryen",
@@ -111,7 +115,8 @@
     "lead": [
       "Il est le dix-septième et dernier roi de la dynastie des Targaryen à s'asseoir sur le Trône de Fer, de l'an 262 à l'an 283.",
       "Il a trois enfants avec Rhaella Targaryen : Rhaegar, Viserys et Daenerys Targaryen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "aggo",
@@ -133,7 +138,8 @@
     "actor": "Niccolai McKinsky",
     "lead": [
       "Aggo était l'un des sang-coureurs de khal Drogo resté fidèle à Daenerys Targaryen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "alliser-thorne",
@@ -160,7 +166,8 @@
       "Ser Alliser Thorne est le Maître d'armes à Châteaunoir et le responsable de la formation des nouvelles recrues pour la Garde de Nuit.",
       "Après la Bataille de Châteaunoir, Thorne a perdu l'élection pour devenir le 998ème Lord Commandant de la Garde de Nuit, étroitement battu par Jon Snow.",
       "Le nouveau Lord Commandant l'a nommé Premier Patrouilleur."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "alton-lannister",
@@ -182,7 +189,8 @@
     "lead": [
       "Il est le cousin de ser Jaime Lannister et a été capturé en même temps que lui à la Bataille du Bois-aux-Murmures.",
       "Il a été envoyé pacifiquement par Robb Stark à Port-Réal pour négocier avec la famille royale et est tué par Jaime Lannister peu de temps après son retour au camp de Robb Stark."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "alys-karstark",
@@ -203,7 +211,8 @@
     ],
     "episodes": 5,
     "actor": "Megan Parkinson",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "amory-lorch",
@@ -226,7 +235,8 @@
     "lead": [
       "Ser Amory Lorch était un chevalier au service de la Maison Lannister durant la Guerre des Cinq Rois.",
       "Il fut tué par Jaqen H'ghar à Harrenhal sur la demande d'Arya Stark."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "anara",
@@ -243,7 +253,8 @@
     ],
     "episodes": 1,
     "actor": "Ollie Kram",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "anguy",
@@ -265,7 +276,8 @@
     ],
     "episodes": 6,
     "actor": "Philip McGinley",
-    "lead": []
+    "lead": [],
+    "quote": "Maintenant, tu m'excuseras, espèce d'enculé. Mais t'es vraiment très laid. Et je préfère ne plus voir ta gueule."
   },
   {
     "id": "anya-vanbois",
@@ -287,7 +299,8 @@
     ],
     "episodes": 1,
     "actor": "Paola Dionisotti",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "areo-hotah",
@@ -307,7 +320,8 @@
     ],
     "episodes": 6,
     "actor": "DeObia Oparei",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "armeca",
@@ -329,7 +343,8 @@
     "actor": "Sahara Knite",
     "lead": [
       "Elle est l'une des nombreuses prostituées de Littlefinger."
-    ]
+    ],
+    "quote": "Et j'aime bien ton nez, tu te l'es cassé combien de fois ?"
   },
   {
     "id": "aron-santagar",
@@ -351,7 +366,8 @@
     "actor": null,
     "lead": [
       "Il apparaît dans l'épisode \"Frapper d'estoc\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "arthur",
@@ -368,7 +384,8 @@
     ],
     "episodes": 2,
     "actor": "Nathanael Saleh",
-    "lead": []
+    "lead": [],
+    "quote": "Il nous appelait \"ses petits oiseaux\". Il avait des bonbons tout le temps."
   },
   {
     "id": "arthur-dayne",
@@ -392,7 +409,8 @@
     "actor": "Luke Roberts",
     "lead": [
       "C'est un chevalier ainsi qu'un membre de la Garde Royale pendant le règne d'Aerys II Targaryen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "arwaya-frey",
@@ -412,7 +430,8 @@
     ],
     "episodes": 2,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "arya-stark",
@@ -447,7 +466,8 @@
       "Troisième enfant et seconde fille d'Eddard et Catelyn Stark, elle est présumée morte pour la plupart dans Westeros, Arya chérit une liste de tous ceux qu'elle désire tuer, comme vengeance pour elle-même et sa famille.",
       "Après la mort de son père, de sa mère, de son frère et de sa tante, Arya est partie à Braavos pour redémarrer une nouvelle vie.",
       "Elle a recherché son protecteur de Harrenhal, Jaqen H'ghar, qu'elle a trouvé dans la Demeure du Noir et du Blanc où elle a subi une formation rigoureuse pour devenir une sans-visage mais a dû lutter pour renoncer à sa vie passée."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "ash",
@@ -466,7 +486,8 @@
     ],
     "episodes": 1,
     "actor": "Yousef Sweid",
-    "lead": []
+    "lead": [],
+    "quote": "Nous ne vous connaissons pas, nous n'avons pas confiance. Nous connaissons Torgo Nudho, nous avons combattu avec lui, nous avons confiance en lui."
   },
   {
     "id": "axell-florent",
@@ -487,7 +508,8 @@
     ],
     "episodes": 1,
     "actor": "James McHale",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "aya",
@@ -504,7 +526,8 @@
     ],
     "episodes": 1,
     "actor": "Aifric O'Donnell",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "balon-greyjoy",
@@ -527,7 +550,8 @@
     ],
     "episodes": 4,
     "actor": "Patrick Malahide",
-    "lead": []
+    "lead": [],
+    "quote": "Nous ne semons pas. Nous sommes des fer-nés. Nous ne sommes pas des sujets, nous ne sommes pas des esclaves. Nous ne labourons pas les champs, ni ne travaillons dans les mines. Nous prenons ce qui nous appartient. Ta vie parmi les loups a fait de toi un faible."
   },
   {
     "id": "bannen",
@@ -548,7 +572,8 @@
     "actor": null,
     "lead": [
       "Il apparaît dans l'épisode \"Voici que son tour de garde est fini\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "barbrey-dustin",
@@ -569,7 +594,8 @@
     ],
     "episodes": 1,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "barra",
@@ -587,7 +613,8 @@
     ],
     "episodes": 2,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "barristan-selmy",
@@ -617,7 +644,8 @@
       "Ser Barristan Selmy était le lord Commandant de la Garde Royale sous le règne des Targaryen et des Baratheon.",
       "Il était considéré comme l'un des plus grands chevaliers de l'Histoire de Westeros et fut relevé de ses fonctions par Joffrey Baratheon.",
       "Il partit alors à la recherche de Daenerys Targaryen pour se mettre à son service et fut l'un de ses plus proches conseillers."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "bebes-mort-nes-baratheon",
@@ -642,7 +670,8 @@
       "Les Bébés mort-nés Baratheon sont trois fils que Selyse et Stannis Baratheon ont eus et qui n'ont pas survécu à l'accouchement.",
       "Ils s'appellent Petyr, Tommard et Edric.",
       "On ne sait rien à propos d'eux que se soit les causes de leurs décès ou du déroulement des grossesses de Selyse."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "belicho-paenymion",
@@ -659,7 +688,8 @@
     ],
     "episodes": 2,
     "actor": "Eddie Jackson",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "benjen-stark",
@@ -685,7 +715,8 @@
       "Frère cadet de Lord Eddard Stark ainsi que de Brandon et de Lyanna, il était Premier Patrouilleur de la Garde de Nuit ; Benjen Stark est également le héros de son neveu Jon Snow.",
       "Lors d'une expédition au nord du mur, il a été attaqué par des marcheurs blancs puis laissé pour mort.",
       "Les Enfants de la Forêt l'ont trouvé et ont stoppé la magie censée le transformer en Spectre, et il porte maintenant une cicatrice sur tout le visage faisant penser à un Marcheur Blanc."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "beric-dondarrion",
@@ -712,7 +743,8 @@
     ],
     "episodes": 14,
     "actor": "David Michael Scott",
-    "lead": []
+    "lead": [],
+    "quote": "C'est la mort l'ennemi. Le premier ennemi et le dernier. L'ennemi est toujours vainqueur et il nous faut toujours le combattre."
   },
   {
     "id": "bernadette",
@@ -737,7 +769,8 @@
     "actor": "Sara Dylan",
     "lead": [
       "Bernadette est une servante de la Maison Lannister qui sert au Donjon Rouge."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "bianca",
@@ -754,7 +787,8 @@
     ],
     "episodes": 2,
     "actor": "Eline Powell",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "bobono",
@@ -771,7 +805,8 @@
     ],
     "episodes": 3,
     "actor": "Leigh Gill",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "borba",
@@ -790,7 +825,8 @@
     ],
     "episodes": 2,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "bran-stark",
@@ -824,7 +860,8 @@
       "Second fils d'Eddard et Catelyn Stark, il devient paralysé après que Jaime Lannister le pousse du haut d'une tour.",
       "Bran s'est échappé du Sac de Winterfell avec son frère Rickon, Hodor, Osha, et son loup Été.",
       "Il a pris la direction du nord avec Hodor, Été, et Meera et Jojen Reed pour accomplir les visions qu'il a partagé avec ce dernier."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "brant",
@@ -843,7 +880,8 @@
     ],
     "episodes": 1,
     "actor": "Jonathan Byrne",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "brea",
@@ -860,7 +898,8 @@
     ],
     "episodes": 1,
     "actor": "Gemita Samarra",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "brienne-de-torth",
@@ -897,7 +936,8 @@
       "Fille de Lord Selwyn Torth, Brienne est une dame de haute naissance qui s'est entraînée pour devenir chevalier.",
       "En dépit de la mort de Catelyn Stark, Brienne fut chargée par Jaime Lannister de faire valoir son serment à Catelyn en trouvant et en protégeant ses filles.",
       "Bien que les deux jeunes filles aient refusé son aide, elle a suivi Sansa à Winterfell et était présente lorsque Stannis Baratheon a tenté de prendre le château."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "bronn",
@@ -929,7 +969,8 @@
       "Bronn était mercenaire à la solde de Tyrion Lannister, et lui faisait office de garde du corps et d'homme de main.",
       "Il rencontra le nain lors du duel judiciaire l'opposant à Lysa Arryn, aux Eyrié.",
       "Il se présenta en tant que champion de Tyrion pour le représenter dans le Duel judiciaire destiné à prouver son innocence dans l'assassinat de Jon Arryn, et il parvint à vaincre son adversaire, Ser Vardis Egen, sauvant ainsi la vie du nain."
-    ]
+    ],
+    "quote": "Quand on est con, y a pas de remède."
   },
   {
     "id": "brozho",
@@ -948,7 +989,8 @@
     ],
     "episodes": 1,
     "actor": "Elie Haddad",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "brusco",
@@ -965,7 +1007,8 @@
     ],
     "episodes": 1,
     "actor": "Garry Mountaine",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "brynden-tully",
@@ -987,7 +1030,8 @@
     ],
     "episodes": 7,
     "actor": "Clive Russell",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "caleotte",
@@ -1006,7 +1050,8 @@
     ],
     "episodes": 1,
     "actor": "Colin Azzopardi",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "camello",
@@ -1023,7 +1068,8 @@
     ],
     "episodes": 3,
     "actor": "Kevin Eldon",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "catelyn-stark",
@@ -1051,7 +1097,8 @@
       "Elle est l'épouse de Lord Eddard Stark et la mère de ses cinq enfants légitimes : Robb, Sansa, Arya, Bran et Rickon.",
       "Elle a grandi dans le sud, dans le Conflans.",
       "Jeune, elle est d'abord promise à Brandon Stark, frère aîné d'Eddard, mais, à sa mort, elle épouse Ned afin de lier leurs deux maisons."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "cersei-lannister",
@@ -1083,7 +1130,8 @@
     "lead": [
       "Fille unique de Tywin Lannister, Cersei a été impliquée dans une relation incestueuse avec son frère jumeau Jaime, avant même qu'elle soit mariée à Robert Baratheon.",
       "Son frère est également le véritable père de ses trois enfants Joffrey, Myrcella et Tommen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "change-peau-thenn",
@@ -1105,7 +1153,8 @@
     ],
     "episodes": 3,
     "actor": "Joseph Gatt",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "chella",
@@ -1123,7 +1172,8 @@
     ],
     "episodes": 3,
     "actor": "Natalie Lee",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "clarenzo",
@@ -1140,7 +1190,8 @@
     ],
     "episodes": 3,
     "actor": "Rob Callender",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "clea",
@@ -1157,7 +1208,8 @@
     ],
     "episodes": 1,
     "actor": "Gwyneth Keyworth",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "cley-cerwyn",
@@ -1179,7 +1231,8 @@
     "actor": "Tom Varey",
     "lead": [
       "Il dirige la Maison Cerwyn depuis la mort de son père."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "cohollo",
@@ -1196,7 +1249,8 @@
     ],
     "episodes": 4,
     "actor": "Inconnu",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "conjurateur-valar-dohaeris",
@@ -1215,7 +1269,8 @@
     ],
     "episodes": 1,
     "actor": "Lottie Steer",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "cooper",
@@ -1234,7 +1289,8 @@
     ],
     "episodes": 1,
     "actor": "Joe Claflin",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "corneille-a-trois-yeux",
@@ -1259,7 +1315,8 @@
     "lead": [
       "Sous la forme d'une corneille à trois yeux, il apparaît dans les rêves de Bran Stark, suivant son parcours et l'amenant à se rendre dans la cave au-delà du mur là où sa forme physique se trouve.",
       "Il est révélé dans House of the Dragon qu'il s'agit de Brynden Rivers."
-    ]
+    ],
+    "quote": "Nous regardons et nous écoutons. Le passé est déjà écrit. L'encre est sèche."
   },
   {
     "id": "craster",
@@ -1282,7 +1339,8 @@
     "lead": [
       "C'est un sauvageon qui vit au-delà du Mur avec ses femmes et ses filles qui deviennent aussi ses femmes.",
       "Sa demeure sert régulièrement d’abri aux hommes de la Garde de Nuit à qui il accorde l’hospitalité à condition qu’ils respectent ses lois."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "craya",
@@ -1299,7 +1357,8 @@
     ],
     "episodes": 1,
     "actor": "Lucy Aarden",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "cregan-stark",
@@ -1318,7 +1377,8 @@
     ],
     "episodes": 1,
     "actor": "Tom Taylor",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "cressen",
@@ -1337,7 +1397,8 @@
     ],
     "episodes": 1,
     "actor": "Oliver Ford Davies",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "daario-naharis",
@@ -1361,7 +1422,8 @@
     "actor": "Ed Skrein",
     "lead": [
       "Il était l'un des trois lieutenants des Puînés avant d'en devenir le chef et de servir Daenerys Targaryen."
-    ]
+    ],
+    "quote": "Je me fiche de savoir quel seigneur parfumé se tiendra avec toi dans la salle du trône. Je ne veux pas de couronne. C'est toi que je veux."
   },
   {
     "id": "daemon-sand",
@@ -1381,7 +1443,8 @@
     ],
     "episodes": 1,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "daenerys-targaryen",
@@ -1420,7 +1483,8 @@
       "Daenerys est la fille du Roi Fou Aerys II Targaryen et de la reine Rhaella Targaryen ainsi que la jeune sœur de Rhaegar et Viserys Targaryen.",
       "Son père, atteint de folie, fut dépossédé de son trône par Robert Baratheon, dit lUsurpateur.",
       "À la suite de ce coup d'État, la princesse Daenerys et son frère aîné, le prince Viserys, ont dû fuir et vivre en exil dans les Cités libres à Essos, le continent à l'est de Westeros, au-delà du Détroit."
-    ]
+    ],
+    "quote": "Lannister, Targaryen, Baratheon, Stark, Tyrell... Ils sont les rayons d'une roue. L'un domine, puis un autre, puis un autre encore. La roue tourne encore, écrasant ceux qui sont sur le sol. Je ne compte pas arrêter cette roue. Je vais la broyer."
   },
   {
     "id": "dagmer",
@@ -1439,7 +1503,8 @@
     ],
     "episodes": 5,
     "actor": "Ralph Ineson",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "dagos-forrest",
@@ -1463,7 +1528,8 @@
     "actor": null,
     "lead": [
       "Il apparaît dans l'épisode \"Deux Épées\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "daisy",
@@ -1485,7 +1551,8 @@
     "lead": [
       "Elle est l'une des nombreuses prostituées de Littlefinger.",
       "Lorsque Tyrion Lannister offre ses services avec ceux de Ros à Joffrey Baratheon, elle est victime du sadisme de ce dernier."
-    ]
+    ],
+    "quote": "Je vous en prie votre majesté !"
   },
   {
     "id": "davos-mervault",
@@ -1515,7 +1582,8 @@
     ],
     "episodes": 42,
     "actor": "Liam Cunningham",
-    "lead": []
+    "lead": [],
+    "quote": "Jeor Mormont et Jon Snow ont tous deux compris que la vraie guerre n'était pas une simple guerre entre maisons querelleuses. C'est maintenant les morts contre les vivants."
   },
   {
     "id": "denys-mallister",
@@ -1535,7 +1603,8 @@
     ],
     "episodes": 1,
     "actor": "J.J. Murphy",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "derek",
@@ -1554,7 +1623,8 @@
     ],
     "episodes": 1,
     "actor": "Ian Lloyd Anderson",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "derwa-frey",
@@ -1573,7 +1643,8 @@
     ],
     "episodes": 1,
     "actor": "Maeve Guy",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "desmond-crakehall",
@@ -1592,7 +1663,8 @@
     ],
     "episodes": 1,
     "actor": "Maro Drobnic",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "deziel-dalt",
@@ -1616,7 +1688,8 @@
     "actor": null,
     "lead": [
       "Il apparaît dans l'épisode \"Deux Épées\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "dickon-tarly",
@@ -1638,7 +1711,8 @@
     "actor": "Tom Hopper",
     "lead": [
       "Dickon est le frère cadet de Samwell Tarly."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "dim-dalba",
@@ -1661,7 +1735,8 @@
     "lead": [
       "Dim Dalba est un Ancien du Peuple libre qui vécut à Durlieu et qui fut évacué par Jon Snow après le terrible massacre de Durlieu.",
       "Il fut probablement l'un des derniers dirigeants du Peuple libre après que les survivants franchissent le Mur."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "dirah",
@@ -1678,7 +1753,8 @@
     ],
     "episodes": 1,
     "actor": "Marina Lawrence-Mahrra",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "dongo",
@@ -1698,7 +1774,8 @@
     ],
     "episodes": 3,
     "actor": "Ian Whyte",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "donnel-hill",
@@ -1717,7 +1794,8 @@
     ],
     "episodes": 1,
     "actor": "Jack Roth",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "donnel-vanbois",
@@ -1739,7 +1817,8 @@
     ],
     "episodes": 2,
     "actor": "Alisdair Simpson",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "dontos-hollard",
@@ -1762,7 +1841,8 @@
     ],
     "episodes": 6,
     "actor": "Tony Way",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "doran-martell",
@@ -1786,7 +1866,8 @@
       "Doran Martell est le Prince de Dorne ainsi que le patriarche de la Maison Martell.",
       "Refusant à tout prix de déclencher une guerre contre les Lannister, il se fait détester petit à petit de son peuple qui voyait comme un signe de faiblesse le fait de ne venger ni Elia Martell, ni Oberyn Martell, ses deux frères et sœurs.",
       "Ellaria Sand décida de tuer Doran, au moment même où ce dernier apprenait la nouvelle de l'assassinat de Myrcella Baratheon."
-    ]
+    ],
+    "quote": "Nombre de dorniens veulent la guerre mais la guerre, moi, je l'ai vue. J'ai vu les morts empilés sur les champs de bataille. J'ai vu les orphelins mourant de faim dans les villes, je n'entrainerai pas mon peuple dans un tel enfer."
   },
   {
     "id": "doreah",
@@ -1810,7 +1891,8 @@
       "Doreah est une esclave qui dès son plus jeune âge a appris comment satisfaire les hommes.",
       "Elle est employée par Viserys Targaryen, pour être au service de sa sœur Daenerys et lui rapporter des informations.",
       "Elle apprend à cette dernière comment se faire aimer de khal Drogo, mais finit par la trahir."
-    ]
+    ],
+    "quote": "Les hommes parlent quand ils sont comblés."
   },
   {
     "id": "drennan",
@@ -1829,7 +1911,8 @@
     ],
     "episodes": 2,
     "actor": "David Coakley",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "drogo",
@@ -1851,7 +1934,8 @@
     ],
     "episodes": 10,
     "actor": "Jason Momoa",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "ebrose",
@@ -1868,7 +1952,8 @@
     ],
     "episodes": 4,
     "actor": "Jim Broadbent",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "eddard-stark",
@@ -1895,7 +1980,8 @@
       "Patriarche de sa maison, gouverneur du nord et seigneur de Winterfell, Ned est un homme du nord jusqu'au bout des moustaches : discipliné, puissant et doté d'un sens de l'honneur et de la justice.",
       "Mais, sous cette dureté apparente, se cache un époux et un père aimant.",
       "Il voue une loyauté absolue au roi Robert, son ami d'enfance, qu'il a aidé à conquérir le trône, le rendant ainsi célèbre dans tout Westeros et même au-delà du mur."
-    ]
+    ],
+    "quote": "Je suis un homme du Nord. Ma place est ici, près de toi et non pas dans ce trou à rats qui leur sert de capitale."
   },
   {
     "id": "eddie",
@@ -1914,7 +2000,8 @@
     ],
     "episodes": 1,
     "actor": "Ed Sheeran",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "eddison-tallett",
@@ -1944,7 +2031,8 @@
     ],
     "episodes": 34,
     "actor": "Ben Crompton",
-    "lead": []
+    "lead": [],
+    "quote": "Il n'y a rien de plus écœurant qu'un homme qui est amoureux."
   },
   {
     "id": "edmure-tully",
@@ -1967,7 +2055,8 @@
     ],
     "episodes": 9,
     "actor": "Tobias Menzies",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "eglantine",
@@ -1984,7 +2073,8 @@
     ],
     "episodes": 3,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "eldrick-sarschamp",
@@ -2005,7 +2095,8 @@
     ],
     "episodes": 1,
     "actor": "Inconnu",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "ellaria-sand",
@@ -2033,7 +2124,8 @@
       "Ellaria Sand est la maîtresse d'Oberyn Martell ainsi que la mère de deux Aspics des Sables.",
       "Elle fut anéantie par la perte de son amant, qui mourut dans le duel judiciaire contre Gregor Clegane et ne pensa dès lors qu'à le venger.",
       "Ellaria cherche pour cela à déclencher une guerre contre la Maison Lannister, qu'elle estime responsable de ce qui est arrivé à Oberyn."
-    ]
+    ],
+    "quote": "Nous sommes nombreux à Dorne. J'ai plus de dix mille frères et sœurs."
   },
   {
     "id": "emmon-cuy",
@@ -2055,7 +2147,8 @@
     "actor": null,
     "lead": [
       "Il apparait dans l'épisode \"Le Fantôme d'Harrenhal\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "endrew-torth",
@@ -2076,7 +2169,8 @@
     ],
     "episodes": 1,
     "actor": "Dez McMahon",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "eon-veneur",
@@ -2100,7 +2194,8 @@
     "actor": "Barrington Cullen",
     "lead": [
       "Éon Veneur est à la tête de la Maison Veneur, vassale de la Maison Arryn."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "euron-greyjoy",
@@ -2125,7 +2220,8 @@
       "Euron est le frère cadet de Balon Greyjoy, roi des Îles de Fer, et d'Aeron Greyjoy, ainsi que l'oncle de Theon et de Yara.",
       "Après une longue absence des Îles de Fer due à ses voyages autour du monde, il revient sur sa terre natale et tue son frère, jugeant son règne comme étant un échec, avant de se faire nommer successeur par l'assemblée.",
       "Il reçoit alors le titre de nouveau Roi des Îles de Fer."
-    ]
+    ],
+    "quote": "Je suis la tempête, frère. L'originelle et l'ultime tempête. Et tu m'empêche d'avancer."
   },
   {
     "id": "farlen",
@@ -2144,7 +2240,8 @@
     ],
     "episodes": 2,
     "actor": "Peter Ballance",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "fennesz",
@@ -2161,7 +2258,8 @@
     ],
     "episodes": 1,
     "actor": "Trevor Allan Davies",
-    "lead": []
+    "lead": [],
+    "quote": "Je vous en prie, majesté. Les jeunes peuvent se réjouir de ce nouveau monde bâti pour eux mais pour ceux qui sont trop vieux pour s'adapter, il n'engendre que crainte et indigence."
   },
   {
     "id": "feuille",
@@ -2183,7 +2281,8 @@
     "actor": "Kae Alexander",
     "lead": [
       "Elle fait partie des derniers Enfant de la Forêt au service de la dernière Corneille à trois yeux."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "forzho",
@@ -2202,7 +2301,8 @@
     ],
     "episodes": 1,
     "actor": "Tamer Hassan",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "frances",
@@ -2219,7 +2319,8 @@
     ],
     "episodes": 2,
     "actor": "Annette Hannah",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "freya-frey",
@@ -2240,7 +2341,8 @@
     "actor": null,
     "lead": [
       "Elle apparaît uniquement dans l'épisode \"Les Pluies de Castamere\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "galbart-glover",
@@ -2260,7 +2362,8 @@
     ],
     "episodes": 2,
     "actor": "Mark Coney",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "gamine-abandonnee",
@@ -2285,7 +2388,8 @@
     "actor": "Faye Marsay",
     "lead": [
       "Elle est l'apparence prise par l'un des Sans-Visage qui œuvre dans la Demeure du Noir et du Blanc."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "gared",
@@ -2304,7 +2408,8 @@
     ],
     "episodes": 1,
     "actor": "Dermot Keaney",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "gatins",
@@ -2323,7 +2428,8 @@
     ],
     "episodes": 2,
     "actor": "Ricky Champ",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "gelmarr",
@@ -2342,7 +2448,8 @@
     ],
     "episodes": 1,
     "actor": "Jonny Magee",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "gendry-baratheon",
@@ -2371,7 +2478,8 @@
     "lead": [
       "Fils bâtard du roi Robert Baratheon qui ignore son ascendance, Gendry est un apprenti forgeron, vendu par son maître pour qu'il intègre la Garde de Nuit.",
       "Il est légitimé par Daenerys Targaryen après la Grande Bataille de Winterfell, et devient suzerain des Terres de l'Orage."
-    ]
+    ],
+    "quote": "Tu aimes t'en prendre aux petits, hein ? J'ai tapé sur une enclume ces dix dernières années, quand je frappe l'acier, il chante. Tu chanteras, toi, quand je te frapperai ?"
   },
   {
     "id": "genna",
@@ -2388,7 +2496,8 @@
     ],
     "episodes": 1,
     "actor": "Kylie Harris",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "gerald",
@@ -2407,7 +2516,8 @@
     ],
     "episodes": 1,
     "actor": "Ken Fletcher",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "gerold-hightower",
@@ -2429,7 +2539,8 @@
     "actor": "Eddie Eyre",
     "lead": [
       "C'est un chevalier de la Maison Hightower ainsi que le Lord Commandant de la Garde Royale d'Aerys II Targaryen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "ghita",
@@ -2446,7 +2557,8 @@
     ],
     "episodes": 2,
     "actor": "Hattie Gotobed",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "gordy",
@@ -2465,7 +2577,8 @@
     ],
     "episodes": 1,
     "actor": "Tristan McConnell",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "grand-moineau",
@@ -2491,7 +2604,8 @@
       "C'est un prêtre ascétique qui veut faire respecter scrupuleusement les lois des dieux à tous sans distinction.",
       "Cersei Lannister le dote d'un mouvement religieux armé, la Foi Militante.",
       "Il arrête alors tous ceux qui violent les préceptes énoncés dans l'Étoile à Sept Branches, peu importe leur condition sociale."
-    ]
+    ],
+    "quote": "Une vie de richesse et de pouvoir vous a rendu aveugle au monde réel. Vous êtes quelques uns, nous, une multitude. Et quand la multitude n'a plus peur de quelques uns..."
   },
   {
     "id": "grand-septon-apres-l-emeute-de-port-real",
@@ -2514,7 +2628,8 @@
     "actor": "Paul Bentley",
     "lead": [
       "Il accède à ce poste après le meurtre de son prédécesseur."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "grand-septon-avant-l-emeute-de-port-real",
@@ -2536,7 +2651,8 @@
     "actor": "David Verrey",
     "lead": [
       "Il fait l'objet d'un changement d'acteur, mais le premier n'est pas crédité."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "gregor-clegane",
@@ -2572,7 +2688,8 @@
       "Il est le frère aîné de Sandor Clegane, détesté par ce dernier pour lui avoir brûlé la moitié du visage étant enfant.",
       "Chevalier, il est réputé pour être l'un des meilleurs combattants de Westeros, extrêmement impulsif et violent.",
       "Il est d'ailleurs surnommé \"le chien fou de Tywin Lannister\", qui est son souverain puisque que la Maison Clegane est une maison vassale des Lannister."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "greizhen-mo-ullhor",
@@ -2589,7 +2706,8 @@
     ],
     "episodes": 2,
     "actor": "Clifford Barry",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "grenn",
@@ -2614,7 +2732,8 @@
     "lead": [
       "Grenn est nouvellement arrivé sur le Mur et fait ses classes avec Jon Snow, Pypar surnommé Pyp, et Samwell Tarly.",
       "Il se lie d'amitié avec les trois jeunes et après avoir prononcé ses vœux, devient patrouilleur de la Garde de Nuit."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "guymon",
@@ -2631,7 +2750,8 @@
     ],
     "episodes": 1,
     "actor": "Jem Wall",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "gyles-rosby",
@@ -2651,7 +2771,8 @@
     ],
     "episodes": 3,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "haggo",
@@ -2670,7 +2791,8 @@
     ],
     "episodes": 4,
     "actor": "Inconnu",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "hallyne",
@@ -2692,7 +2814,8 @@
     ],
     "episodes": 2,
     "actor": "Roy Dotrice",
-    "lead": []
+    "lead": [],
+    "quote": "La substance brûle avec tant d'ardeur qu'elle fait fondre le bois, la pierre et même l'acier... Et bien sûr : la chair. La substance brûle avec tant d'ardeur qu'elle fait fondre la chair comme du suif !"
   },
   {
     "id": "harald-karstark",
@@ -2713,7 +2836,8 @@
     ],
     "episodes": 3,
     "actor": "Paul Rattray",
-    "lead": []
+    "lead": [],
+    "quote": "Les Stark ont perdu notre soutien quand le roi Robb a décapité mon père. Aujourd'hui, le Nord a besoin de sang neuf."
   },
   {
     "id": "harker",
@@ -2732,7 +2856,8 @@
     ],
     "episodes": 2,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "harrag",
@@ -2751,7 +2876,8 @@
     ],
     "episodes": 3,
     "actor": "Brendan Cowell",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "harry-strickland",
@@ -2771,7 +2897,8 @@
     ],
     "episodes": 2,
     "actor": "Marc Rissmann",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "harys-swyft",
@@ -2792,7 +2919,8 @@
     "actor": null,
     "lead": [
       "Harys Swyft est le seigneur actuel de la Maison Swyft, maison vassale des Lannister de Castral Roc."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "hazzea",
@@ -2813,7 +2941,8 @@
     "actor": null,
     "lead": [
       "Hazzéa apparaît dans la série télévisée comme étant une petite fille de 3 ans qui a été brûlée vive par Drogon."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "helliweg",
@@ -2832,7 +2961,8 @@
     ],
     "episodes": 1,
     "actor": "Joe Hewetson",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "henk",
@@ -2853,7 +2983,8 @@
     "actor": "Danny Kirrane",
     "lead": [
       "Henk est un soldat de la Maison Stark."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "heward",
@@ -2874,7 +3005,8 @@
     "actor": null,
     "lead": [
       "Il apparaît dans l'épisode \"Le Loup et le Lion\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "hizdahr-zo-loraq",
@@ -2897,7 +3029,8 @@
     "actor": "Joel Fry",
     "lead": [
       "Hizdahr était un esclavagiste de la cité de Meereen, sur la Baie des Serfs, originaire de la Maison Loraq, une lignée ancienne et fière d'esclavagistes."
-    ]
+    ],
+    "quote": "Mon père a pris la parole contre cette crucifixion d'enfants innocents. C'était pour lui un acte criminel mais on ne l'a pas écouté. Est-ce justice que d'avoir répondu à un crime par un crime ?"
   },
   {
     "id": "hodor",
@@ -2926,7 +3059,8 @@
       "Ce géant, simple d’esprit, est un garçon d'écurie de la maison Stark, et l'arrière petit-fils de Vieille Nan.",
       "Suite à la chute du jeune Bran Stark qui le rend infirme, il assiste ce dernier dans tous ses déplacements.",
       "Hodor n'a pas toujours été simple d'esprit, et avait même une prédisposition au combat à l'épée malgré l'opposition farouche de Vieille Nan."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "hoster-tully",
@@ -2948,7 +3082,8 @@
     "lead": [
       "Il est mort après une longue maladie, Hoster était le père de Catelyn, Lysa et Edmure, et le grand-père de Robb, Sansa, Arya, Bran, Rickon et Robin.",
       "Il est également le frère de Brynden Tully, dit \"Le Silure\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "howland-reed",
@@ -2971,7 +3106,8 @@
     "lead": [
       "Il est le Seigneur de Fort-Griseaux ainsi qu'un vassal de la Maison Stark qui participa à la Rébellion de Robert.",
       "En outre, il est le père de Meera et Jojen Reed."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "hugh",
@@ -2996,7 +3132,8 @@
       "Ser Hugh est l'ancien écuyer de Jon Arryn.",
       "Il a été fait chevalier peu de temps avant la mort de ce dernier.",
       "Il est tué lors du tournoi de la Main par Gregor Clegane."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "iggo",
@@ -3015,7 +3152,8 @@
     ],
     "episodes": 1,
     "actor": "Deon Lee-Williams",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "illyrio-mopatis",
@@ -3035,7 +3173,8 @@
     "lead": [
       "Négociant et marchant d'épices, il accueille Viserys et Daenerys Targaryen et prépare la rencontre puis le mariage de celle-ci avec khal Drogo.",
       "Plus tard il rejoint Varys à Port-Réal pour lui donner des informations."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "ilyn-payne",
@@ -3060,7 +3199,8 @@
     "lead": [
       "Ser Ilyn Payne est un serviteur de la couronne.",
       "Il a le titre de \"Justicier du Roi\" ce qui signifie qu'il est le bourreau attitré de la famille royale."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "imry-florent",
@@ -3081,7 +3221,8 @@
     ],
     "episodes": 1,
     "actor": "Gordon Mahon",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "intendant-royal",
@@ -3102,7 +3243,8 @@
     ],
     "episodes": 4,
     "actor": "Robert Sterne",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "irri",
@@ -3126,7 +3268,8 @@
     "lead": [
       "Irri est une Dothraki, membre du khalasar de Drogo.",
       "Elle suit Daenerys dont elle est proche, mais meurt assassinée à Qarth."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "izembaro",
@@ -3143,7 +3286,8 @@
     ],
     "episodes": 3,
     "actor": "Richard E. Grant",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "jack-bulwer",
@@ -3165,7 +3309,8 @@
     ],
     "episodes": 1,
     "actor": "Cormac McDonagh",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "jacks",
@@ -3184,7 +3329,8 @@
     ],
     "episodes": 2,
     "actor": "Paul Caddell",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "jafer-flowers",
@@ -3203,7 +3349,8 @@
     ],
     "episodes": 1,
     "actor": "Inconnu",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "jaime-lannister",
@@ -3238,7 +3385,8 @@
       "Jaime est le fils de lord Tywin Lannister ainsi que le frère jumeau de l'actuelle reine, Cersei.",
       "Il a aussi un frère cadet, Tyrion Lannister, qu'il est le seul à ne pas rejeter parmi les Lannister.",
       "En outre, il est le père de Joffrey, Myrcella et Tommen, qui sont issus d'une relation incestueuse avec sa sœur."
-    ]
+    ],
+    "quote": "Il n'y a pas d'hommes tels que moi, il n'y a que moi."
   },
   {
     "id": "janeya-frey",
@@ -3259,7 +3407,8 @@
     "actor": null,
     "lead": [
       "Elle apparaît uniquement dans l'épisode \"Les Pluies de Castamere\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "janos-slynt",
@@ -3283,7 +3432,8 @@
     ],
     "episodes": 15,
     "actor": "Dominic Carter",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "jaqen-h-ghar",
@@ -3309,7 +3459,8 @@
       "En réalité, Jaqen H'ghar n'est qu'une identité empruntée de l'un des Sans-Visage de Braavos, un ordre redouté d'assassins mystérieux qui peuvent changer d'apparence à volonté.",
       "Il est un serviteur du Dieu Multiface Une fois que le personnage de Jaqen ne lui est plus d'aucune utilité, le Sans-Visage prend une nouvelle apparence.",
       "C'est à Jaqen H'ghar que l'on doit la première apparition de \"Valar Morghulis\", une phrase en Haut Valyrien traduite par : \"Tout homme doit mourir\", c'est aussi la devise des Sans-Visage, à laquelle il est de coutume de répondre Valar Dohaeris (Tout homme doit servir)."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "jaremy-rykker",
@@ -3328,7 +3479,8 @@
     ],
     "episodes": 1,
     "actor": "Jeffrey O'Brien",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "jeor-mormont",
@@ -3355,7 +3507,8 @@
     "lead": [
       "Jeor Mormont, dit le Vieil Ours, était le 997ème lord Commandant de la Garde de Nuit.",
       "Avant de rejoindre la Garde de Nuit, Jeor était à la tête de la Maison Mormont et le Seigneur de l'Île-aux-Ours, titre qu'il confia à son fils, Ser Jorah Mormont et qu'il renia ensuite."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "jeremy-mallister",
@@ -3381,7 +3534,8 @@
       "Il était un chevalier membre de la Maison Mallister.",
       "Il apparaît dans l'épisode \"Valar Dohaeris\".",
       "Il était un fidèle banneret de Lord Hoster Tully, le père de Catelyn Stark."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "jeyne-poole",
@@ -3403,7 +3557,8 @@
     "actor": null,
     "lead": [
       "Jeyne Poole est une amie de Sansa Stark."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "jhiqui",
@@ -3427,7 +3582,8 @@
       "Jhiqui est une Dothraki, membre du khalasar de Drogo.",
       "Elle est l'une des servante de Daenerys durant un temps.",
       "Son sort après la mort de khal Drogo demeure incertain."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "joffrey-baratheon",
@@ -3458,7 +3614,8 @@
     "lead": [
       "Officiellement le fils de Cersei Lannister et de Robert Baratheon, roi des Sept Couronnes, il se trouve être en réalité un bâtard, étant le fils biologique et incestueux de Cersei et de son frère jumeau Jaime Lannister, faisant normalement de lui un bâtard Waters, à l'instar de sa petite sœur Myrcella et de son petit frère Tommen.",
       "Il devient roi à la mort de son \"père\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "johnna",
@@ -3477,7 +3634,8 @@
     ],
     "episodes": 2,
     "actor": "Ali Lyons",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "jojen-reed",
@@ -3500,7 +3658,8 @@
     "actor": "Thomas Brodie-Sangster",
     "lead": [
       "Jojen Reed sert de guide à Bran Stark que ce soit dans ses visions comme pour l'emmener à la Corneille à trois yeux."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "jon-arryn",
@@ -3519,7 +3678,8 @@
     ],
     "episodes": 1,
     "actor": "John Standing",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "jon-lynderly",
@@ -3539,7 +3699,8 @@
     ],
     "episodes": 1,
     "actor": "Patrick Rocks",
-    "lead": []
+    "lead": [],
+    "quote": "Daignez me faire l'honneur Madame, d'être votre champion."
   },
   {
     "id": "jon-omble-grand-jon",
@@ -3561,7 +3722,8 @@
     ],
     "episodes": 3,
     "actor": "Clive Mantle",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "jon-omble-p-tit-jon",
@@ -3583,7 +3745,8 @@
     ],
     "episodes": 2,
     "actor": "Dean S. Jagger",
-    "lead": []
+    "lead": [],
+    "quote": "Rien à foutre de s'agenouiller, rien à foutre des serments. J'ai un présent pour vous."
   },
   {
     "id": "jon-snow",
@@ -3624,7 +3787,8 @@
       "Jon est le fils de Lyanna Stark et de Rhaegar Targaryen, qui s'étaient mariés en secret à Dorne, mais seuls son cousin Bran Stark et son ami Samwell Tarly (informé par Bran) le savent, et tout le reste du monde (y compris lui-même) le pense fils d'Eddard Stark et d'une prostituée.",
       "Il vit parmi ses cousins et cousines, qu'il pense être ses demi-frères et demi-sœurs, à Winterfell, jusqu'à rejoindre la Garde de Nuit tandis qu'Eddard est nommé Main du Roi.",
       "Son oncle Benjen Stark, également membre de la Garde de Nuit, disparaît mystérieusement, et Jon ne peut s'appuyer que sur ses nouvelles connaissances à Châteaunoir comme Samwell Tarly."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "jonos-bracken",
@@ -3644,7 +3808,8 @@
     ],
     "episodes": 1,
     "actor": "Gerry O'Brien",
-    "lead": []
+    "lead": [],
+    "quote": "Il est clair qu'il n'y a qu'une stratégie à adopter : faire serment d'allégeance au roi Renly et marcher vers le sud pour allier nos forces aux siennes."
   },
   {
     "id": "jorah-mormont",
@@ -3679,7 +3844,8 @@
       "Ser Jorah est un seigneur du Nord exilé vivant à Essos.",
       "Il a d'abord juré fidélité à Viserys Targaryen et aida beaucoup sa sœur Daenerys Targaryen à s'adapter à sa vie en tant que nouvelle khaleesi des Dothrakis.",
       "À l'origine, Jorah travaillait comme espion pour Varys, le maître espion du roi Robert à Port-Réal, mais tombe amoureux de la jeune femme devant sa bonté et son charisme dans sa manière de gouverner."
-    ]
+    ],
+    "quote": "Il est tentant de voir tous ses ennemis comme le mal absolu, mais il y a du bon et du mauvais dans les deux camps dans toutes les guerres de tous les temps."
   },
   {
     "id": "jory-cassel",
@@ -3702,7 +3868,8 @@
     "lead": [
       "Jory Cassel était un membre de la garde personnelle de Lord Eddard Stark et le capitaine de la Garde de la Maison Stark.",
       "C'est le neveu de Rodrik Cassel."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "joss",
@@ -3723,7 +3890,8 @@
     ],
     "episodes": 1,
     "actor": "Niall Cusack",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "joss-braavos",
@@ -3742,7 +3910,8 @@
     ],
     "episodes": 1,
     "actor": "James McKenzie Robinson",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "joyeuse-frey",
@@ -3763,7 +3932,8 @@
     ],
     "episodes": 2,
     "actor": "Kelly Long",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "karl-tanner",
@@ -3787,7 +3957,8 @@
       "Probablement l'un des meilleurs tueurs de son époque, il devint un Frère Juré de la Garde de Nuit pour échapper à la justice.",
       "Il participe à l'expédition menée par le Lord Commandant Jeor Mormont au Nord du Mur, pour enquêter sur les Sauvageons.",
       "Lors d'une halte au Manoir de Craster, Tanner initie la mutinerie contre Craster et Mormont, et prend la tête du groupe de mutins après la mort de ses deux ennemis."
-    ]
+    ],
+    "quote": "Vous êtes un bâtard. Un sale sauvageon qui baise ses filles, un bâtard."
   },
   {
     "id": "karsi",
@@ -3809,7 +3980,8 @@
     "lead": [
       "C'est une sauvageonne faisant partie de l'armée de Mance Rayder.",
       "Elle est jouée par l'actrice danoise Birgitte Hjort Sørensen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "kayla",
@@ -3827,7 +3999,8 @@
     ],
     "episodes": 2,
     "actor": "Pixie Le Knot",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "kesh",
@@ -3846,7 +4019,8 @@
     ],
     "episodes": 1,
     "actor": "Michael Heath",
-    "lead": []
+    "lead": [],
+    "quote": "Vous avez fait la paix avec les esclavagistes ?"
   },
   {
     "id": "kevan-lannister",
@@ -3872,7 +4046,8 @@
       "Kevan est le frère cadet de Tywin Lannister ainsi que le père de Lancel.",
       "Il est en outre l'oncle de Jaime, Cersei et Tyrion.",
       "Lors de la Guerre des Cinq Rois, il participe aux combats dans le Nord contre Robb Stark aux cotés de son frère."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "kinvara",
@@ -3889,7 +4064,8 @@
     ],
     "episodes": 1,
     "actor": "Ania Bukstein",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "kitty-frey",
@@ -3909,7 +4085,8 @@
     ],
     "episodes": 2,
     "actor": "Lucy Hayes",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "koner",
@@ -3930,7 +4107,8 @@
     "actor": "Joseph Quinn",
     "lead": [
       "Koner est un soldat de la Maison Stark."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "kovarro",
@@ -3952,7 +4130,8 @@
     "actor": "Steven Cole",
     "lead": [
       "Kovarro était l'un des sang-coureurs de khal Drogo resté fidèle à Daenerys Targaryen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "kraznys-mo-nakloz",
@@ -3969,7 +4148,8 @@
     ],
     "episodes": 3,
     "actor": "Dan Hildebrand",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "kurleket",
@@ -3988,7 +4168,8 @@
     ],
     "episodes": 2,
     "actor": "Kevin Keenan",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "lady-cigogne",
@@ -4007,7 +4188,8 @@
     ],
     "episodes": 3,
     "actor": "Essie Davis",
-    "lead": []
+    "lead": [],
+    "quote": "Tu as des yeux extrêmement expressifs, Clémence, de merveilleux sourcils. Aimes-tu faire semblant d'être quelqu'un d'autre ?"
   },
   {
     "id": "lancel-lannister",
@@ -4035,7 +4217,8 @@
     "lead": [
       "Fils aîné de Kevan Lannister, Lancel a d'abord servi en tant qu'écuyer et échanson du Roi Robert Baratheon jusqu'à la mort de ce dernier.",
       "Après la Bataille de la Néra, il a rejoint un culte religieux appelé les Moineaux, abandonnant ainsi son nom de famille."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "leo-lefford",
@@ -4055,7 +4238,8 @@
     ],
     "episodes": 2,
     "actor": "Vinnie McCabe",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "lhara",
@@ -4073,7 +4257,8 @@
     ],
     "episodes": 3,
     "actor": "Sarine Sofair",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "lim",
@@ -4094,7 +4279,8 @@
     ],
     "episodes": 2,
     "actor": "Jóhannes Haukur Jóhannesson",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "loboda",
@@ -4113,7 +4299,8 @@
     ],
     "episodes": 1,
     "actor": "Zachary Baharov",
-    "lead": []
+    "lead": [],
+    "quote": "Garde-la cette nouvelle vie que tu veux nous donner. Et garde ton verre, roi des corbeaux. Dès que vous serez sur ses bateaux, il vous égorgera et vos cadavres iront pourrir au fond de la Mer Grelotte. C'est lui, notre ennemi. C'est lui qui est notre ennemi depuis toujours."
   },
   {
     "id": "locke",
@@ -4137,7 +4324,8 @@
     "lead": [
       "Il fait sa première apparition dans \"Noires Ailes, Noires Nouvelles\".",
       "Homme d'armes, membre de la Maison Bolton, C'est un excellent chasseur."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "lollys-castelfoyer",
@@ -4158,7 +4346,8 @@
     ],
     "episodes": 1,
     "actor": "Elizabeth Cadwallader",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "lommy",
@@ -4180,7 +4369,8 @@
       "Originaire de Port-Réal, il fait partie des jeunes recrutés par Yoren pour intégrer la Garde de Nuit.",
       "Il fait route vers le nord aux côtés de Tourte-Chaude, Arya Stark et Gendry.",
       "Après l'attaque de la garde royale, ne pouvant plus voyager à cause de sa jambe cassée, il meurt assassiné par Polliver qui lui enfonce la lame d'Arya dans la gorge.."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "loras-tyrell",
@@ -4210,7 +4400,8 @@
       "Ser Loras, dit «Le Chevalier des Fleurs», était un jouteur très populaire de Westeros et l'amant secret de Renly Baratheon, qu'il a convaincu de s'engager dans la Guerre des Cinq Rois et pour qui il servait de Garde Royale.",
       "Après le meurtre de Renly, Loras a combattu pour les Lannister lors de la Bataille de la Néra.",
       "Il prit, sans le savoir, un espion de Littlefinger, Olyvar, pour amant."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "lord-mazin",
@@ -4230,7 +4421,8 @@
     ],
     "episodes": 1,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "lord-noirmont",
@@ -4252,7 +4444,8 @@
     ],
     "episodes": 1,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "lord-une",
@@ -4273,7 +4466,8 @@
     ],
     "episodes": 1,
     "actor": "Michael Benbaruk",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "lorren",
@@ -4295,7 +4489,8 @@
     ],
     "episodes": 4,
     "actor": "Forbes Keir-Bucknall",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "lothar-frey",
@@ -4315,7 +4510,8 @@
     ],
     "episodes": 6,
     "actor": "Tom Brooke",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "lothor-brune",
@@ -4337,7 +4533,8 @@
     "actor": null,
     "lead": [
       "Il apparait dans l'épisode \"Le Nord se souvient\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "lowell",
@@ -4356,7 +4553,8 @@
     ],
     "episodes": 1,
     "actor": "Inconnu",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "luwin",
@@ -4380,7 +4578,8 @@
       "Mestre Luwin est un mestre de la citadelle de Winterfell.",
       "Il participe à l'éducation des enfants Stark y compris Jon Snow, et également de Theon Greyjoy.",
       "Proche de la famille, il essaye de tous les protéger et de les conseiller au mieux."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "lyanna-mormont",
@@ -4404,7 +4603,8 @@
     "actor": "Bella Ramsey",
     "lead": [
       "Lyanna est la dirigeante de la Maison Mormont, à tout juste dix ans."
-    ]
+    ],
+    "quote": "L'Île-aux-Ours ne reconnaît qu'un roi et son nom est Stark."
   },
   {
     "id": "lyanna-stark",
@@ -4427,7 +4627,8 @@
     "lead": [
       "Lyanna Stark était la sœur cadette de Lord Eddard Stark et a été fiancée à l'ami d'enfance de Ned, Robert Baratheon.",
       "Son prétendu enlèvement par Rhaegar Targaryen a été l'événement qui a déclenché la rébellion de Robert, qui a finalement conduit à la chute de la dynastie des Targaryen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "lysa-arryn",
@@ -4451,7 +4652,8 @@
     ],
     "episodes": 5,
     "actor": "Kate Dickie",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "mace-tyrell",
@@ -4476,7 +4678,8 @@
       "Seigneur de Hautjardin, Gouverneur du Sud, et père de la Reine Margaery et de Ser Loras Tyrell, Mace Tyrell a choisi de soutenir Renly Baratheon dans la Guerre des Cinq Rois, puis, après la mort de ce dernier, il s'est allié aux Lannister par l'intermédiaire de Petyr Baelish.",
       "Il a servi comme Maître des navires pour le Conseil restreint.",
       "Lorsque Cersei a pris en charge le Conseil, elle a ajouté le poste de Grand Argentier à ses responsabilités et a envoyé Mace à Braavos pour renégocier les termes du contrat du royaume avec la Banque de Fer."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "maege-mormont",
@@ -4499,7 +4702,8 @@
     "lead": [
       "Maege Mormont fut la matriarche de la maison Mormont, fière maison du Nord et vassale de la maison Stark.",
       "Elle se bat pour Robb Stark lors de la Guerre des Cinq Rois, mais, à l'instar de nombreux autres seigneurs nordiens, elle périt au cours de la guerre."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "mag-mar-tun-doh-weg",
@@ -4524,7 +4728,8 @@
       "Il est joué par l'acteur Neil Fingleton.",
       "C'était un géant du peuple libre qui a rejoint l'armée de Mance Rayder.",
       "Il a été plus communément appelé par les autres sauvageons \"Mag le Puissant\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "maggy",
@@ -4547,7 +4752,8 @@
       "C'est une sorcière qui était venue s'installer sur les terres de Tywin Lannister, près de Castral Roc environ vingt-cinq ans avant le début de la série.",
       "Cersei Lannister et son amie Melara Cuillêtre lui rendirent visite et la jeune Cersei lui ordonna de prédire son avenir.",
       "La sorcière s'exécuta et lui révéla qu'elle épousera le roi, et qu'elle aura trois enfants qu'elle perdra."
-    ]
+    ],
+    "quote": "Les gens veulent tous connaître leur avenir... Jusqu'à ce que je leur dévoile leur avenir..."
   },
   {
     "id": "magicien",
@@ -4567,7 +4773,8 @@
     ],
     "episodes": 1,
     "actor": "Harold James McMullan",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "mago",
@@ -4586,7 +4793,8 @@
     ],
     "episodes": 2,
     "actor": "Ivailo Dimitrov",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "malko",
@@ -4603,7 +4811,8 @@
     ],
     "episodes": 2,
     "actor": "Adewale Akinnuoye-Agbaje",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "mance-rayder",
@@ -4628,7 +4837,8 @@
     "lead": [
       "C'est un ancien frère juré de la Garde de Nuit qui a décidé de laisser tomber ses vœux et d'abandonner son poste, en rejoignant le Peuple libre.",
       "Il est depuis devenu très influent parmi les sauvageons et se fait appeler le \"Roi d'au-delà du Mur\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "mandon-moore",
@@ -4649,7 +4859,8 @@
     ],
     "episodes": 4,
     "actor": "James Doran",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "marcheur-blanc-durlieu",
@@ -4670,7 +4881,8 @@
     "actor": "Tim Loane",
     "lead": [
       "Il apparait dans l'épisode \"Durlieu\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "marei",
@@ -4694,7 +4906,8 @@
     ],
     "episodes": 8,
     "actor": "Josephine Gillan",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "margaery-tyrell",
@@ -4722,7 +4935,8 @@
       "Fille unique de Mace Tyrell, Margaery, était aussi intelligente que belle.",
       "Veuve de Renly Baratheon et du roi Joffrey, elle a épousé le frère de ce dernier, Tommen, afin de maintenir l'alliance des Tyrell avec les Lannister.",
       "Elle a été mise en détention pour faux témoignage devant les dieux après avoir menti pour défendre son frère Loras contre les accusations de perversion."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "marianne-frey",
@@ -4743,7 +4957,8 @@
     "actor": "Katie Creaven",
     "lead": [
       "Elle apparaît uniquement dans l'épisode \"Les Pluies de Castamere\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "marillion",
@@ -4760,7 +4975,8 @@
     ],
     "episodes": 4,
     "actor": "Emun Elliott",
-    "lead": []
+    "lead": [],
+    "quote": "Et ce soir-là, le gnome captif, descendit de son cheval chétif. Finit pour lui les jeux furtifs. Il semblait même devenu craintif."
   },
   {
     "id": "marlin-dormand",
@@ -4782,7 +4998,8 @@
     ],
     "episodes": 1,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "martha",
@@ -4799,7 +5016,8 @@
     ],
     "episodes": 2,
     "actor": "Bronte Carmichael",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "martyn-lannister",
@@ -4818,7 +5036,8 @@
     ],
     "episodes": 2,
     "actor": "Dean-Charles Chapman",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "masha-heddle",
@@ -4837,7 +5056,8 @@
     "actor": "Susie Kelly",
     "lead": [
       "Masha Heddle tient l'Auberge du Carrefour."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "matthos-mervault",
@@ -4862,7 +5082,8 @@
     "lead": [
       "Il est le fils de Davos Mervault et l'écuyer et le scribe de Stannis Baratheon.",
       "Il a été tué lors de la Bataille de la Néra."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "maynard-grand-septon",
@@ -4883,7 +5104,8 @@
     "actor": "Tom Chadbon",
     "lead": [
       "Il apparaît dans un flashback de l'épisode \"Le Dragon et le Loup\" et est mentionné dans l'épisode \"Fort-Levant\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "medger-cerwyn",
@@ -4903,7 +5125,8 @@
     ],
     "episodes": 1,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "meera-reed",
@@ -4929,7 +5152,8 @@
     "lead": [
       "Aînée de Howland Reed, elle était très protectrice envers son frère cadet, Jojen, qui a été tué lors d'une attaque de spectres.",
       "Meera a aidé Bran à échapper à l'armée des morts."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "melara-cuilletre",
@@ -4953,7 +5177,8 @@
     "actor": "Isabella Steinbarth",
     "lead": [
       "C'est une membre de la maison Cuillêtre, une maison vassale des Lannister, ainsi qu'une amie d'enfance de Cersei Lannister."
-    ]
+    ],
+    "quote": "On ne devrait pas être ici toutes seules."
   },
   {
     "id": "melessa-tarly",
@@ -4977,7 +5202,8 @@
     "actor": "Samantha Spiro",
     "lead": [
       "Melessa est la mère de Samwell Tarly."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "melisandre",
@@ -5012,7 +5238,8 @@
       "Mélisandre est une prêtresse de R'hllor venue d'Asshaï.",
       "Envoyée auprès de Stannis Baratheon, elle exerce petit à petit de plus en plus d'influence sur lui et le convertit à sa religion.",
       "Ses pouvoirs surnaturels sont à l'origine de la mort de Renly Baratheon, ce qui provoque le ralliement d'une partie de l'armée de Renly à Stannis, mais Stannis l'éloigne de son Conseil et est alors vaincu à la bataille de la Néra."
-    ]
+    ],
+    "quote": "La nuit est sombre et pleine de terreur"
   },
   {
     "id": "mero",
@@ -5031,7 +5258,8 @@
     ],
     "episodes": 1,
     "actor": "Mark Killeen",
-    "lead": []
+    "lead": [],
+    "quote": "Tu es la mère des dragons ? Je jurerais qu'un jour, je t'ai baisé dans un bordel de Lys."
   },
   {
     "id": "merry-frey",
@@ -5051,7 +5279,8 @@
     ],
     "episodes": 2,
     "actor": "Grace Hendy",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "meryn-trant",
@@ -5075,7 +5304,8 @@
     ],
     "episodes": 18,
     "actor": "Ian Beattie",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "mhaegen",
@@ -5093,7 +5323,8 @@
     ],
     "episodes": 2,
     "actor": "Antonia Christophers",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "mikken",
@@ -5112,7 +5343,8 @@
     ],
     "episodes": 2,
     "actor": "Boyd Rankin",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "mirelle",
@@ -5131,7 +5363,8 @@
     ],
     "episodes": 1,
     "actor": "Elisa Lasowski",
-    "lead": []
+    "lead": [],
+    "quote": "Pourquoi ne pas laisser ton imagination faire le reste ?"
   },
   {
     "id": "mirri-maz-duur",
@@ -5153,7 +5386,8 @@
     "lead": [
       "Prétresse dont la ville fut pillée par le khalasar de khal Drogo, Daenerys Targaryen la place sous sa protection et fait appel à elle pour tenter de soigner son époux, puis pour le sauver de la mort.",
       "Elle meurt brûlée vive dans le bucher funéraire de Drogo."
-    ]
+    ],
+    "quote": "Innocent ? Il aurait été l'étalon qui monte le monde. Maintenant, il n'incendiera jamais de ville, son khalasar ne réduira jamais de nations en poussières."
   },
   {
     "id": "missandei",
@@ -5181,7 +5415,8 @@
       "C'était une esclave d'Astapor.",
       "Elle servait d'interprète et de traductrice aux maîtres avant de devenir la conseillère de Daenerys Targaryen après qu'elle la libère de ses maîtres.",
       "Depuis, elle reste à ses côtés et fait partie du Conseil restreint de la reine, avec Ser Barristan Selmy (anciennement), Ser Jorah Mormont, Mossador (anciennement), Ver Gris et Daario Naharis puis plus tard Tyrion Lannister."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "mohelle",
@@ -5202,7 +5437,8 @@
     ],
     "episodes": 2,
     "actor": "Maggie Hayes",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "morag",
@@ -5221,7 +5457,8 @@
     ],
     "episodes": 2,
     "actor": "Deirdre Monaghan",
-    "lead": []
+    "lead": [],
+    "quote": "Avec tout le respect qu'on vous doit, Ser corbeau, Craster nous a battu... et pire encore. Vos frères corbeaux nous ont battus et pire encore. On va se débrouiller toutes seules."
   },
   {
     "id": "mord",
@@ -5243,7 +5480,8 @@
     "lead": [
       "Mord est le geôlier des Eyrié.",
       "Il semble simplet mais remplit son rôle avec loyauté et rigueur."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "mordane",
@@ -5265,7 +5503,8 @@
     "lead": [
       "Membre de la maison Stark, elle enseigne aux filles les bonnes manières ainsi que les arts répandus dans la noblesse et les accompagne à Port-Réal.",
       "Elle tente de conseiller Sansa Stark et de la protéger."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "mordeur",
@@ -5288,7 +5527,8 @@
     ],
     "episodes": 5,
     "actor": "Gerard Jordan",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "morgan-deux-epees",
@@ -5309,7 +5549,8 @@
     ],
     "episodes": 1,
     "actor": "Chris Reilly",
-    "lead": []
+    "lead": [],
+    "quote": "Tu donnes une femme comme elle à un dornien, quel gâchis. Donne-lui une chèvre rasée de près et de l'huile d'olive !"
   },
   {
     "id": "morgan-fraternite-sans-banniere",
@@ -5330,7 +5571,8 @@
     ],
     "episodes": 2,
     "actor": "Ian Davies",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "moro",
@@ -5349,7 +5591,8 @@
     ],
     "episodes": 3,
     "actor": "Joseph Naufahu",
-    "lead": []
+    "lead": [],
+    "quote": "Tu n'es personne, la millionième du nom, reine du néant et esclave de khal Moro. Ce soir, tu coucheras avec moi et si le Grand Étalon le veut, tu me donneras un fils. Tu as compris ?"
   },
   {
     "id": "mossador",
@@ -5369,7 +5612,8 @@
     ],
     "episodes": 3,
     "actor": "Reece Noi",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "muid",
@@ -5390,7 +5634,8 @@
     ],
     "episodes": 1,
     "actor": "Tim Landers",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "mully",
@@ -5409,7 +5654,8 @@
     ],
     "episodes": 1,
     "actor": "Andy Moore",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "mycah",
@@ -5430,7 +5676,8 @@
       "Mycah est un personnage qui apparaît dans la première saison.",
       "Fils du boucher et apprenti, il aide Arya Stark à s'entrainer au maniement des armes.",
       "Surpris par Joffrey Baratheon au cours d'un entrainement, il est l'élément déclencheur de la dispute entre Arya et le prince qui aboutit à son exécution par Sandor Clegane."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "myranda",
@@ -5456,7 +5703,8 @@
       "Elle est la fille du maître du chenil de Fort-Terreur, une servante au sein de la maison Bolton ainsi que la maîtresse de Ramsay Snow.",
       "Elle participe aux divertissements sadiques de son amant, notamment dans la torture de Theon Greyjoy.",
       "Visiblement amoureuse, elle espère se faire épouser par Ramsay, mais la situation change lorsque ce dernier est légitimé par son père."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "myrcella-baratheon",
@@ -5483,7 +5731,8 @@
       "Myrcella Baratheon est la fille légale de Robert Baratheon, roi de Westeros, et de son épouse Cersei Lannister, mais est en réalité la fille biologique et incestueuse du frère jumeau de sa mère, Jaime Lannister.",
       "Elle est également la sœur des rois Joffrey et Tommen Baratheon, aussi fils de Jaime.",
       "Pour s'assurer une alliance avec la famille Martell, son oncle Tyrion Lannister, Main du roi dans la saison 2, la promet à Trystan Martell et l'envoie à Dorne, pour qu'elle puisse épouser Trystan."
-    ]
+    ],
+    "quote": "Je sais... pour toi et maman, je crois même qu'une part de moi l'a toujours su et... je suis heureuse... je suis heureuse que tu sois mon père."
   },
   {
     "id": "ned-omble",
@@ -5506,7 +5755,8 @@
     ],
     "episodes": 3,
     "actor": "Harry Grasby",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "neyela-frey",
@@ -5525,7 +5775,8 @@
     ],
     "episodes": 1,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "nora",
@@ -5542,7 +5793,8 @@
     ],
     "episodes": 1,
     "actor": "Laura Elphinstone",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "nouveau-prince-de-dorne",
@@ -5564,7 +5816,8 @@
     ],
     "episodes": 1,
     "actor": "Toby Osmond",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "nouveau-ne-bolton",
@@ -5588,7 +5841,8 @@
     "actor": null,
     "lead": [
       "Il apparait dans l'épisode \"La Maison\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "nymeria-sand",
@@ -5613,7 +5867,8 @@
     "actor": "Jessica Henwick",
     "lead": [
       "Nymeria est la fille cadette du prince Oberyn Martell."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "obara-sand",
@@ -5636,7 +5891,8 @@
     "actor": "Keisha Castle-Hughes",
     "lead": [
       "Obara est la fille aînée du prince Oberyn Martell, ainsi que l'une des Aspics des Sables."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "oberyn-martell",
@@ -5660,7 +5916,8 @@
     "lead": [
       "Le prince Oberyn Nymeros Martell, surnommé la Vipère Rouge, était le frère cadet du prince régent de Dorne, Doran Martell.",
       "Il avait huit filles bâtardes, appelées les Aspics des Sables, dont deux filles de sa dernière amante de cœur, Ellaria Sand."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "olenna-tyrell",
@@ -5690,7 +5947,8 @@
       "Matriarche de la Maison Tyrell, Lady Olenna, surnommée la \"Reine des épines\", n'est pas gênée de partager ses opinions.",
       "Elle a lutté sans relâche pour libérer ses petits-enfants de la prison, même après avoir découvert que le Grand Moineau était incorruptible.",
       "Après l'acte de guerre de Cersei qui a tué Margaery, Loras et Mace, Olenna s'est rendue à Dorne, où elle a conclu une alliance avec Ellaria Sand pour soutenir Daenerys Targaryen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "olly",
@@ -5711,7 +5969,8 @@
     ],
     "episodes": 17,
     "actor": "Brenock O'Connor",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "olyvar",
@@ -5732,7 +5991,8 @@
     ],
     "episodes": 7,
     "actor": "Will Tudor",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "orell",
@@ -5755,7 +6015,8 @@
       "Il participe à l'expédition menée par Tormund \"Fléau d'Ogres\" pour passer au sud du Mur, piller des villages et préparer l'attaque des Sauvageons sur Châteaunoir.",
       "Il s'est toujours montré méfiant envers Jon Snow après que celui-ci rejoigne leur groupe.",
       "Ses doutes se révèlent être fondés lorsque Jon refuse d'abattre un éleveur de chevaux."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "ornela",
@@ -5775,7 +6036,8 @@
     ],
     "episodes": 2,
     "actor": "Hannah John-Kamen",
-    "lead": []
+    "lead": [],
+    "quote": "Hash me jila, jin sen zhavorsi mra qora? Ma mori leshita ki vorsasi? C'est vrai que tu as trois dragons ? Ils crachent du feu ?"
   },
   {
     "id": "osha",
@@ -5802,7 +6064,8 @@
       "Osha est une sauvageonne qui s'est enfuie d'au-delà du Mur pour aller dans le Sud, pour fuir les Marcheurs Blancs.",
       "Cependant elle se fait capturer par Robb Stark alors qu'elle et ses compagnons tentaient de détrousser Bran.",
       "Elle est la seule à s'en sortir en vie et devient la servante des Stark."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "othell-yarwyck",
@@ -5825,7 +6088,8 @@
     ],
     "episodes": 14,
     "actor": "Brian Fortune",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "othor",
@@ -5844,7 +6108,8 @@
     ],
     "episodes": 1,
     "actor": "Inconnu",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "oznak-zo-pahl",
@@ -5863,7 +6128,8 @@
     ],
     "episodes": 1,
     "actor": "Daniel Naprous",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "palla",
@@ -5882,7 +6148,8 @@
     ],
     "episodes": 2,
     "actor": "Joy Carleton",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "petit-garcon-de-winterfell",
@@ -5903,7 +6170,8 @@
     ],
     "episodes": 1,
     "actor": "Felix Jamieson",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "petyr-baelish",
@@ -5934,7 +6202,8 @@
     "actor": "Aidan Gillen",
     "lead": [
       "Littlefinger est issu d'une petite maison noble du Val d'Arryn, fieffé dans le plus petit des caps de la portion de côte surnommée \"Les Doigts\" (d'où son surnom)."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "podrick-payne",
@@ -5964,7 +6233,8 @@
     ],
     "episodes": 35,
     "actor": "Daniel Portman",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "polliver",
@@ -5988,7 +6258,8 @@
       "C'est un soldat à la solde des Lannister qui vola l'épée d'Arya Stark, Aiguille, avant de tuer l'un des amis de la jeune fille, Lommy.",
       "Plus tard, la fille d'Eddard Stark recroisa de nouveau son chemin en compagnie de Sandor Clegane, ou un combat éclata entre le limier et Polliver, aidé de quatre hommes des Lannister.",
       "Arya profita du chaos qui régnait pour l'éliminer, vengeant ainsi son défunt ami et récupéra par la même occasion son épée."
-    ]
+    ],
+    "quote": "Tu as vécu pour le roi... tu vas crever pour un poulet ?"
   },
   {
     "id": "portan",
@@ -6007,7 +6278,8 @@
     ],
     "episodes": 1,
     "actor": "Gordon Fulton",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "prendahl-na-ghezn",
@@ -6024,7 +6296,8 @@
     ],
     "episodes": 1,
     "actor": "Ramon Tikaram",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "pretresse-rouge-le-poids-du-nom",
@@ -6043,7 +6316,8 @@
     ],
     "episodes": 1,
     "actor": "Rila Fukushima",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "pretresse-rouge-personne",
@@ -6062,7 +6336,8 @@
     ],
     "episodes": 1,
     "actor": "Melanie Liburd",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "prophetesse-du-dosh-khaleen",
@@ -6088,7 +6363,8 @@
     "lead": [
       "C'est une ancienne khaleesi qui appartient au dosh khaleen.",
       "Elle mène les rituels dothrakis."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "pyat-pree",
@@ -6105,7 +6381,8 @@
     ],
     "episodes": 4,
     "actor": "Ian Hanmore",
-    "lead": []
+    "lead": [],
+    "quote": "Où voulez-vous vous enfuir, Daenerys du Typhon ? Vos dragons vous attendent à l'Hôtel des Nonmourants. Venez les retrouver."
   },
   {
     "id": "pycelle",
@@ -6133,7 +6410,8 @@
       "Pycelle est le Grand Mestre du Conseil restreint du Roi Aerys II Targaryen, de Robert, Joffrey et Tommen Baratheon.",
       "Depuis toujours il est fidèle aux Lannister, particulièrement à Tywin Lannister pour qui il voue une profonde admiration.",
       "Durant le règne de Robert et de Joffrey, dans un premier temps il fournit notamment aides et informations à Cersei Lannister qui malgré cela, finit par le mépriser à partir de l'arrivée de Qyburn, mestre déchu par la Citadelle en raison de ses expérimentations ignominieuses."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "pypar",
@@ -6156,7 +6434,8 @@
     ],
     "episodes": 13,
     "actor": "Josef Altin",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "qhono",
@@ -6178,7 +6457,8 @@
     ],
     "episodes": 11,
     "actor": "Staz Nair",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "qhorin",
@@ -6202,7 +6482,8 @@
     "actor": "Simon Armstrong",
     "lead": [
       "Il est un patrouilleur expérimenté de la Garde de Nuit et y est considéré comme un éclaireur et un soldat d'élite."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "qorro",
@@ -6221,7 +6502,8 @@
     ],
     "episodes": 1,
     "actor": "Darius Dar Khan",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "qotho",
@@ -6240,7 +6522,8 @@
     ],
     "episodes": 6,
     "actor": "Dar Salim",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "quaithe",
@@ -6257,7 +6540,8 @@
     ],
     "episodes": 2,
     "actor": "Laura Pradelska",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "quent",
@@ -6276,7 +6560,8 @@
     ],
     "episodes": 2,
     "actor": "Aidan Crowe",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "qyburn",
@@ -6302,7 +6587,8 @@
     ],
     "episodes": 22,
     "actor": "Anton Lesser",
-    "lead": []
+    "lead": [],
+    "quote": "Je suis peiné, seigneur. Quelle qu'ait été vos fautes, vous ne méritez pas de mourir seul dans ce lieu sombre et froid. Mais parfois avant d'accueillir ce qui est neuf, ce qui est ancien doit prendre un autre chemin."
   },
   {
     "id": "rakharo",
@@ -6325,7 +6611,8 @@
     "actor": "Elyes Gabel",
     "lead": [
       "C'est un Dothraki très fidèle à son khal Drogo, et aussi à la khaleesi Daenerys Targaryen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "ralf-kenning",
@@ -6345,7 +6632,8 @@
     ],
     "episodes": 1,
     "actor": "Grahame Fox",
-    "lead": []
+    "lead": [],
+    "quote": "De honte, il n'y avait point\". \"Combattu avec honneur\". Seul un chien battu oserait parler de cette manière. Ou une femelle. Tu es une femelle, mon garçon ? Un fer-né ne saurait se rendre. Va dire ça à ton maître, Theon Greyjoy, ou l'imposteur de merde que tu es."
   },
   {
     "id": "ramsay-bolton",
@@ -6375,7 +6663,8 @@
       "Ramsay se considère comme un vrai Bolton en dépit de sa naissance illégitime.",
       "Il déteste par-dessus tout qu'on lui rappelle son statut de bâtard.",
       "Le cheval personnel de Ramsay est nommé Sang, et il commande une meute de chiens de chasse qu'il a l'habitude d'affamer."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "randyll-tarly",
@@ -6399,7 +6688,8 @@
     "actor": "James Faulkner",
     "lead": [
       "Randyll est le père de Samwell Tarly."
-    ]
+    ],
+    "quote": "Je suis un Tarly. Ce nom nous dicte une conduite. Nous ne sommes ni des parjures, ni des comploteurs. Nous ne poignardons pas nos rivaux dans le dos, ni ne les égorgeons lors d'un mariage."
   },
   {
     "id": "rast",
@@ -6422,7 +6712,8 @@
     ],
     "episodes": 12,
     "actor": "Luke Barnes",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "rat-blanc",
@@ -6444,7 +6735,8 @@
     ],
     "episodes": 1,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "ray",
@@ -6461,7 +6753,8 @@
     ],
     "episodes": 1,
     "actor": "Ian McShane",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "razdal-mo-eraz",
@@ -6479,7 +6772,8 @@
     ],
     "episodes": 3,
     "actor": "George Georgiou",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "reginald-lannister",
@@ -6498,7 +6792,8 @@
     ],
     "episodes": 1,
     "actor": "Patrick Fitzsymons",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "renly-baratheon",
@@ -6525,7 +6820,8 @@
       "Renly Baratheon est le plus jeune des trois frères de la maison Baratheon.",
       "Il ressemble énormément à Robert lorsqu'il était jeune.",
       "Son rôle est joué par Gethin Anthony."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "rennick",
@@ -6544,7 +6840,8 @@
     ],
     "episodes": 1,
     "actor": "David Fynn",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "rhaegar-targaryen",
@@ -6569,7 +6866,8 @@
       "Rhaegar est décédé avant que les événements de la série ne commencent.",
       "Fils aîné et héritier du roi Aerys II Targaryen, Il est le frère aîné de Viserys et de Daenerys.",
       "Sa sœur étant née après sa mort, il a été surnommé \"le dernier dragon\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "rhaego",
@@ -6593,7 +6891,8 @@
     "actor": "Wren Ros Elliot-Sloan",
     "lead": [
       "Rhaego est le fils unique mort-né de Daenerys Targaryen et de khal Drogo."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "rhalko",
@@ -6612,7 +6911,8 @@
     ],
     "episodes": 1,
     "actor": "Andrei Claude",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "rickard-karstark",
@@ -6637,7 +6937,8 @@
     "lead": [
       "Il était le seigneur de Karhold, le chef de la maison Karstark, et banneret de la maison Stark durant les trois premières saisons.",
       "Il a trois fils, Harrion, Harald et Torrhen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "rickard-stark",
@@ -6659,7 +6960,8 @@
     "lead": [
       "Il est mort bien avant que les événements de la série ne commencent.",
       "Rickard était le père de Brandon, Eddard, Lyanna et Benjen, et le grand-père de Robb, Jon, Sansa, Arya, Bran et Rickon."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "rickon-stark",
@@ -6684,7 +6986,8 @@
     "lead": [
       "Il est le dernier enfant, et troisième fils, d'Eddard et Catelyn Stark ainsi que le jeune frère de Robb, Sansa, Arya et Bran.",
       "Il est également le cousin de Jon Snow."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "riddell",
@@ -6703,7 +7006,8 @@
     ],
     "episodes": 1,
     "actor": "Ross McKinney",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "robar-royce",
@@ -6725,7 +7029,8 @@
     "actor": null,
     "lead": [
       "Il apparait dans l'épisode \"Le Fantôme d'Harrenhal\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "robb-stark",
@@ -6753,7 +7058,8 @@
       "C'est le fils aîné d'Eddard Stark et de Catelyn Tully et est l'héritier de la maison Stark à Winterfell et le Nord.",
       "Ses amis et ses ennemis l'appellent Le Jeune Loup.",
       "Il a deux sœurs, Sansa et Arya; deux frères, Bran et Rickon, et un cousin, Jon Snow."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "robert-baratheon",
@@ -6780,7 +7086,8 @@
       "Il reste cependant un personnage central dans les saisons suivantes, étant mentionné à plusieurs reprises.",
       "Il est joué par Mark Addy et apparaît dès le premier épisode de la série, \"L'hiver vient\".",
       "Surnommé lUsurpateur, Robert était le suzerain de la Maison Baratheon et le roi des Sept Couronnes depuis l'an 283 jusqu'à sa mort en l'an 298."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "robett-glover",
@@ -6803,7 +7110,8 @@
     "actor": "Tim McInnerny",
     "lead": [
       "Robett est le seigneur de la Maison Glover."
-    ]
+    ],
+    "quote": "Nous aurons bien d'autres batailles à livrer. La maison Glover se ralliera à la maison Stark, ainsi que nous l'avons fait depuis mille ans. Et je me rangerai derrière Jon Snow, car il est le Roi du Nord."
   },
   {
     "id": "robin-arryn",
@@ -6828,7 +7136,8 @@
     ],
     "episodes": 9,
     "actor": "Lino Facioli",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "rodrik-cassel",
@@ -6854,7 +7163,8 @@
       "Ser Rodrik Cassel est un personnage récurent de la première et la deuxième saison.",
       "Rodrik est un chevalier de la Maison Cassel et un membre de la garde des Stark.",
       "Il est le maître d'armes de Winterfell, et a formé à ce titre Robb Stark, Jon Snow et Theon Greyjoy à l'arme."
-    ]
+    ],
+    "quote": "Je suis peiné de voir que tu as moins d'honneur qu'une putain de bas étage. C'est ici que tu as grandi, sous ce toit, ce peuple est ton peuple."
   },
   {
     "id": "roi-de-la-nuit",
@@ -6880,7 +7190,8 @@
     "lead": [
       "Premier des Marcheurs Blancs, le Roi de la Nuit est aussi le plus puissant d'entre-eux.",
       "Il est le seul à posséder le pouvoir de création, pouvoir qui lui permet de changer les bébés humains en Marcheurs Blancs et de contrôler les cadavres, créant une véritable armée presque invincible."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "roi-de-la-soie",
@@ -6899,7 +7210,8 @@
     ],
     "episodes": 3,
     "actor": "Slavko Juraga",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "roi-des-epices",
@@ -6918,7 +7230,8 @@
     ],
     "episodes": 3,
     "actor": "Nicholas Blane",
-    "lead": []
+    "lead": [],
+    "quote": "Votre ambition est pour nous une source d'inspiration. Mais comme tous les parvenus, vous visez trop haut. Trois dragons pas plus grands que des chats, et une alliance avec un charlatan ne font pas de vous un roi."
   },
   {
     "id": "roi-du-cuivre",
@@ -6937,7 +7250,8 @@
     ],
     "episodes": 2,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "roose-bolton",
@@ -6962,7 +7276,8 @@
     "actor": "Michael McElhatton",
     "lead": [
       "Seigneur de Fort-Terreur et de la Maison Bolton, Roose était un soldat aguerri qui a rejoint Robb Stark sur le champ de bataille, mais qui l'a par la suite trahi pour gagner la faveur de Tywin Lannister."
-    ]
+    ],
+    "quote": "Si elle fait les enfants à la cadence où elle gobe les tartes, Fort-Terreur sera bientôt envahi de Bolton."
   },
   {
     "id": "rorge",
@@ -6983,7 +7298,8 @@
     ],
     "episodes": 5,
     "actor": "Andy Beckwith",
-    "lead": []
+    "lead": [],
+    "quote": "Approche-toi ! Et je te flanquerai ce bâton dans ton petit trou du cul ! Et je t'enculerai jusqu'au sang !"
   },
   {
     "id": "ros",
@@ -7008,7 +7324,8 @@
       "C'est une prostituée originaire du Nord, qui vint exercer son métier à la capitale puisque la guerre était néfaste pour ses affaires.",
       "Elle travailla alors au bordel de Littlefinger jusqu' à ce qu'elle se mette à l'espionner pour le compte de Lord Varys.",
       "Démasquée par son patron, Baelish la donna au Roi Joffrey Baratheon qui voulait essayer de tuer quelqu'un avec son arme favorite."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "roslin-tully",
@@ -7032,7 +7349,8 @@
       "Née Frey, elle est l'une des filles de Walder Frey, et contrairement à la majorité des filles de Lord Walder, elle est d'une grande beauté.",
       "Elle était la promise de Robb Stark avant que ce dernier n'épouse Talisa Maegyr.",
       "Plus tard, Roslin se marie avec le frère de Catelyn Stark, Lord Edmure Tully lors des Noces Pourpres."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "ryger-rivers",
@@ -7051,7 +7369,8 @@
     ],
     "episodes": 1,
     "actor": "Bryan McCaugherty",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "sam",
@@ -7082,7 +7401,8 @@
       "Sam, affectueusement appelé Petit Sam, est le fils de Craster, un sauvageon qui épousait ses filles, et de Vère, l'une de ses nombreuses filles-épouses.",
       "Par conséquent, Sam est le produit d'un inceste.",
       "Il fut nommé d'après Samwell Tarly, qui leur sauva la vie, à lui et à sa mère."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "samwell-tarly",
@@ -7113,7 +7433,8 @@
     ],
     "episodes": 48,
     "actor": "John Bradley-West",
-    "lead": []
+    "lead": [],
+    "quote": "C'est cela la mort n'est-ce pas ? C'est oublier, c'est être oublié. Si nous oublions où nous avons été, ce que nous avons fait, nous ne sommes plus des hommes, juste des animaux. Vos souvenirs ne se trouvent pas dans les livres. Vos histoires ne sont pas de simples histoires."
   },
   {
     "id": "sandor-clegane",
@@ -7148,7 +7469,8 @@
       "Il est considéré comme l'un des meilleurs combattants de Westeros et a la moitié du visage atrocement brûlée (brûlure infligée par son frère aîné, Gregor, alors qu'ils étaient enfants).",
       "Il déteste son frère et n'a que du mépris pour les chevaliers depuis que celui-ci en est devenu un, considérant que les valeurs de la chevalerie ne sont que pure hypocrisie.",
       "Après la mort de Robert Baratheon, il intègre la Garde royale mais refuse toujours de prêter serment de chevalerie."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "sansa-stark",
@@ -7181,7 +7503,8 @@
     "lead": [
       "Sansa est la fille aînée d'Eddard et Catelyn Stark ainsi que la jeune cadette de Robb et la sœur aînée de Arya, Bran et Rickon.",
       "Elle est également la cousine de Jon Snow."
-    ]
+    ],
+    "quote": "Je priais pour être ailleurs. Je ne pensais qu'à ce que je voulais, pas à ce que j'avais. J'étais une idiote."
   },
   {
     "id": "sarra",
@@ -7200,7 +7523,8 @@
     ],
     "episodes": 1,
     "actor": "Danielle Galligan",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "sarra-frey",
@@ -7221,7 +7545,8 @@
     "actor": null,
     "lead": [
       "Elle apparaît uniquement dans l'épisode \"Les Pluies de Castamere\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "scolera",
@@ -7240,7 +7565,8 @@
     ],
     "episodes": 2,
     "actor": "Mary Jordan",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "seigneur-des-os",
@@ -7264,7 +7590,8 @@
     ],
     "episodes": 4,
     "actor": "Edward Dogliani",
-    "lead": []
+    "lead": [],
+    "quote": "C'est vrai, ça ? Toi et le joli corbeau, vous discutez beaucoup, Tormund ? Et quand vous avez fini de discuter, tu te mets à genoux et tu lui suces la bite ?"
   },
   {
     "id": "seigneur-du-nord",
@@ -7285,7 +7612,8 @@
     ],
     "episodes": 1,
     "actor": "Niall Bishop",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "seigneur-du-val",
@@ -7306,7 +7634,8 @@
     ],
     "episodes": 1,
     "actor": "Frank Jakeman",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "selyse-baratheon",
@@ -7331,7 +7660,8 @@
     ],
     "episodes": 11,
     "actor": "Tara Fitzgerald",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "serra-frey",
@@ -7352,7 +7682,8 @@
     "actor": null,
     "lead": [
       "Elle apparaît uniquement dans l'épisode \"Les Pluies de Castamere\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "shae",
@@ -7376,7 +7707,8 @@
       "L'actrice Sibel Kekilli a été choisie pour interpréter Shae dans l'adaptation télévisée est apparaît pour la première fois dans l'épisode \"Baelor\".",
       "Shae est une prostituée que Tyrion Lannister prend à son service personnel.",
       "On ignore tout de cette femme qui refuse de parler de sa famille et de son passé malgré les questions de Tyrion."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "shagga",
@@ -7395,7 +7727,8 @@
     "actor": "Mark Lewis Jones",
     "lead": [
       "Il est le chef de la tribu des Freux, l'une des Tribus des Collines du Val d'Arryn."
-    ]
+    ],
+    "quote": "Quand tu iras rejoindre tes dieux, dis-leur bien que c'est Shagga, fils de Dolf de la tribu des Freux qui t'envoie."
   },
   {
     "id": "shireen-baratheon",
@@ -7416,7 +7749,8 @@
     ],
     "episodes": 10,
     "actor": "Kerry Ingram",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "shirei-frey",
@@ -7435,7 +7769,8 @@
     ],
     "episodes": 1,
     "actor": "Maria Laird",
-    "lead": []
+    "lead": [],
+    "quote": "Et voici la plus jeune de mes filles, Shirei. Bien qu'elle n'ait point encore saigné, il est clair que votre patience n'irait pas jusque-là."
   },
   {
     "id": "simpson",
@@ -7454,7 +7789,8 @@
     ],
     "episodes": 1,
     "actor": "Laurence O'Fuarain",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "sissy",
@@ -7473,7 +7809,8 @@
     ],
     "episodes": 2,
     "actor": "Jane McGrath",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "sladhor-saan",
@@ -7496,7 +7833,8 @@
     ],
     "episodes": 3,
     "actor": "Lucian Msamati",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "smitty",
@@ -7517,7 +7855,8 @@
     "actor": null,
     "lead": [
       "Il apparait dans l'épisode \"Les Veilleurs au rempart\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "soldat-frey-mhysa",
@@ -7538,7 +7877,8 @@
     ],
     "episodes": 1,
     "actor": "Ciaran O'Grady",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "spadassin",
@@ -7560,7 +7900,8 @@
     ],
     "episodes": 1,
     "actor": "Lalor Roddy",
-    "lead": []
+    "lead": [],
+    "quote": "Vous ne deviez pas être là. Il ne devait y avoir personne. Ce n'est que miséricorde, il est déjà mort."
   },
   {
     "id": "stannis-baratheon",
@@ -7592,7 +7933,8 @@
       "Il est le frère cadet du Roi Robert Baratheon, seigneur de Peyredragon, et Maître des navires au Conseil restreint.",
       "A la mort de celui-ci, et après qu'Eddard Stark lui ait révélé la véritable parenté de ses neveux Joffrey et Tommen, Stannis se proclame roi légitime.",
       "Accompagné par la pretresse rouge Mélisandre, il se convertit au culte du R'hllor, et est proclamé \"prince qui fut promis\"."
-    ]
+    ],
+    "quote": "Le Trône de Fer m'appartient, il me revient de droit. Tous ceux qui le nient sont mes ennemis."
   },
   {
     "id": "steve",
@@ -7611,7 +7953,8 @@
     ],
     "episodes": 1,
     "actor": "Steve Love",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "stevron-frey",
@@ -7630,7 +7973,8 @@
     ],
     "episodes": 1,
     "actor": "Colin Carnegie",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "stiv",
@@ -7651,7 +7995,8 @@
     "actor": "Stephen Don",
     "lead": [
       "Stiv est un sauvageon fuyant vers le sud."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "stygg",
@@ -7672,7 +8017,8 @@
     "actor": null,
     "lead": [
       "Il apparait dans l'épisode \"Valar Morghulis\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "styr",
@@ -7691,7 +8037,8 @@
     ],
     "episodes": 4,
     "actor": "Yuri Kolokolnikov",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "syrio-forel",
@@ -7712,7 +8059,8 @@
     "actor": "Miltos Yerolemou",
     "lead": [
       "Syrio est un épéiste de Braavos, \"maître à danser\", il est chargé d'apprendre l'art du combat à Arya Stark."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "talisa-stark",
@@ -7738,7 +8086,8 @@
       "Talisa Stark est l'épouse de Robb Stark.",
       "Elle rencontra le roi du Nord, alors qu'elle soignait les blessés de son armée.",
       "Ce dernier décide de l'épouser, mais il trahit ainsi son ancien accord avec les Frey."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "talla-tarly",
@@ -7757,7 +8106,8 @@
     ],
     "episodes": 1,
     "actor": "Rebecca Benson",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "tansy",
@@ -7776,7 +8126,8 @@
     ],
     "episodes": 1,
     "actor": "Jazzy De Lisser",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "teela",
@@ -7795,7 +8146,8 @@
     ],
     "episodes": 2,
     "actor": "Bea Glancy",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "ternesio-terys",
@@ -7813,7 +8165,8 @@
     ],
     "episodes": 2,
     "actor": "Gary Oliver",
-    "lead": []
+    "lead": [],
+    "quote": "Il n'y a rien dans le Nord, sinon de la glace, la guerre, et des pirates."
   },
   {
     "id": "theon-greyjoy",
@@ -7849,7 +8202,8 @@
       "Theon devient la \"pupille\" de Lord Eddard Stark à la fin de la Rébellion Greyjoy.",
       "En réalité, c'était un otage des Stark.",
       "Lors de ses années comme pupille, il ne se lie d'amitié qu'avec Robb Stark, le fils aîné de Lord Eddard, du même âge que lui."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "thoros",
@@ -7876,7 +8230,8 @@
       "Guerrier émérite, il a été au service du roi Robert Baratheon.",
       "Il est réputé pour se battre avec une épée enflammée.",
       "Prêtre du dieu rouge, il est l'un des fondateurs de la Fraternité sans Bannières."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "timett",
@@ -7894,7 +8249,8 @@
     ],
     "episodes": 4,
     "actor": "Tobias Winter",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "titilleur",
@@ -7916,7 +8272,8 @@
     ],
     "episodes": 2,
     "actor": "Anthony Morris",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "tobho-mott",
@@ -7934,7 +8291,8 @@
     ],
     "episodes": 2,
     "actor": "Andrew Wilde",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "todder",
@@ -7957,7 +8315,8 @@
     ],
     "episodes": 17,
     "actor": "Will O'Connell",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "tom",
@@ -7976,7 +8335,8 @@
     ],
     "episodes": 1,
     "actor": "Christopher Reilly",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "tomard",
@@ -7995,7 +8355,8 @@
     ],
     "episodes": 1,
     "actor": "Phil Dixon",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "tommen-baratheon",
@@ -8026,7 +8387,8 @@
       "C'est le fils légitime de Robert Baratheon et Cersei Lannister, mais est en réalité le fils biologique du frère jumeau de sa mère, Jaime Lannister.",
       "Il est également le frère cadet du roi Joffrey Baratheon et de la princesse Myrcella Baratheon.",
       "Après la mort de son frère, il devient roi sous le nom de Tommen Ier Baratheon puis épouse Margaery Tyrell, alors veuve de Joffrey."
-    ]
+    ],
+    "quote": "Un bon roi doit être sage."
   },
   {
     "id": "tommy",
@@ -8047,7 +8409,8 @@
     "actor": "Tommy Dunne",
     "lead": [
       "Il est joué par Tommy Dunne et n'apparaît que dans le premier épisode de la série."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "tormund",
@@ -8074,7 +8437,8 @@
     ],
     "episodes": 33,
     "actor": "Kristofer Hivju",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "torrhen-karstark",
@@ -8095,7 +8459,8 @@
     ],
     "episodes": 1,
     "actor": "Tyrone McElhennon",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "tourte-chaude",
@@ -8122,7 +8487,8 @@
       "Garçon grassouillet, orphelin, il quitte Port-Réal avec Yoren pour intégrer la Garde de Nuit.",
       "Après la mort de ce dernier, il est fait prisonnier à Harrenhal.",
       "Avec ses amis, Arya Stark et Gendry, il s'évade mais est retenu par la Fraternité sans Bannières."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "trystan-martell",
@@ -8147,7 +8513,8 @@
     "lead": [
       "Prince de Dorne et héritier de Doran Martell, Trystan devait épouser Myrcella Baratheon, avant que cette dernière ne se fasse assassiner lors du voyage vers Port-Réal.",
       "Incapable de mettre le pied dans la capitale, Trystan reste sur le navire où il se fait transpercer le crâne par une lance et tuer par sa cousine Obara Sand."
-    ]
+    ],
+    "quote": "J'ai appris la grande valeur du pardon auprès de mon père, je vais faire libérer votre homme, à une seule condition."
   },
   {
     "id": "tycho-nestoris",
@@ -8168,7 +8535,8 @@
     "actor": "Mark Gatiss",
     "lead": [
       "C'est un représentant de la Banque de Fer de Braavos, chargé d'accueillir les personnalités venant à la banque tel que Stannis Baratheon ou Mace Tyrell."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "tyerne-sand",
@@ -8194,7 +8562,8 @@
     "lead": [
       "Fille d'Oberyn Martell et d'Ellaria Sand, Tyerne est la plus jeune des Aspics des Sables connue.",
       "Elle maîtrise les poignards ainsi que les jeux de séduction, et suit parfaitement la quête de sa mère pour venger la mort d'Oberyn."
-    ]
+    ],
+    "quote": "Tu veux une gentille fille mais ce qu'il te faut c'est une méchante petite chatte."
   },
   {
     "id": "tyrion-lannister",
@@ -8230,7 +8599,8 @@
     ],
     "episodes": 67,
     "actor": "Peter Dinklage",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "tywin-lannister",
@@ -8260,7 +8630,8 @@
       "Il était le seigneur de Castral Roc et par la même occasion, Gouverneur de l'Ouest.",
       "Fils du défunt Tytos Lannister, il est dur et inflexible, surtout depuis la mort de son épouse, et possède une fortune colossale ainsi que de fortes armées, ce qui lui donne la réputation d'être le plus puissant seigneur des Sept Couronnes.",
       "Il fut la Main du roi Aerys le Dément avant de se retirer et de regagner ses terres."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "unella",
@@ -8280,7 +8651,8 @@
     ],
     "episodes": 8,
     "actor": "Hannah Waddingham",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "vala",
@@ -8298,7 +8670,8 @@
     ],
     "episodes": 3,
     "actor": "Meena Rayann",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "vance-corbray",
@@ -8318,7 +8691,8 @@
     ],
     "episodes": 1,
     "actor": "Richard Doubleday",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "vardis-egen",
@@ -8338,7 +8712,8 @@
     ],
     "episodes": 2,
     "actor": "Brendan McCormack",
-    "lead": []
+    "lead": [],
+    "quote": "Mais le gnome a la moitié de ma taille, il serait infamant de tuer un tel homme et de qualifier cela de justice."
   },
   {
     "id": "varly",
@@ -8355,7 +8730,8 @@
     ],
     "episodes": 1,
     "actor": "Graham Charles",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "varys",
@@ -8389,7 +8765,8 @@
       "Eunuque, il est le « Maître des chuchoteurs » (c'est-à-dire de l'espionnage) du royaume des Sept Couronnes depuis le règne d'Aerys II Targaryen, jusqu'à la fin du règne de Joffrey Baratheon.",
       "Il s'est fixé comme but de servir le peuple le mieux possible ; ayant réalisé avant le début de la saga que Robert Baratheon et ses successeurs vont probablement mener Westeros vers une situation désastreuse, il fait en sorte que les Targaryen puissent revenir au pouvoir (à condition d'être une bonne option).",
       "Après la mort de Tywin Lannister, il décide de rejoindre Daenerys à Essos et de l'aider à préparer la conquête de Westeros."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "vayon-poole",
@@ -8409,7 +8786,8 @@
     ],
     "episodes": 1,
     "actor": "Matthew Scurfield",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "ver-gris",
@@ -8440,7 +8818,8 @@
     "lead": [
       "Il est le commandant des Immaculés.",
       "Il est également un des plus proches conseillers de Daenerys Targaryen."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "vere",
@@ -8467,7 +8846,8 @@
     ],
     "episodes": 27,
     "actor": "Hannah Murray",
-    "lead": []
+    "lead": [],
+    "quote": "C'est pas sûr, ça me rend tout à coup dangereuse. N'est-ce pas ?"
   },
   {
     "id": "vieille-nan",
@@ -8493,7 +8873,8 @@
     "lead": [
       "Nan est une femme de ménage et une nounou narratrice à Winterfell.",
       "Elle est l'arrière-grand-mère d'Hodor."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "violet",
@@ -8512,7 +8893,8 @@
     ],
     "episodes": 1,
     "actor": "Stephanie Blacker",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "vipre",
@@ -8533,7 +8915,8 @@
     ],
     "episodes": 2,
     "actor": null,
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "viserys-targaryen",
@@ -8561,7 +8944,8 @@
       "Viserys est le fils de l'ancien roi, Aerys II Targaryen, le Roi Fou, dépossédé de son trône par l'Usurpateur Robert Baratheon.",
       "Viserys est un jeune homme cruel et vain qui veut à tout prix reconquérir le trône de ses ancêtres.",
       "Pour servir ses intérêts, il n'hésite pas à sacrifier ceux de sa sœur, Daenerys."
-    ]
+    ],
+    "quote": "On retourne à la maison avec une armée. Avec l'armée de khal Drogo. Je laisserais la totalité de sa tribu te baiser, l'ensemble de ses quarante mille hommes et leurs chevaux s'il fallait en passer par là."
   },
   {
     "id": "walda-bolton",
@@ -8589,7 +8973,8 @@
       "Surnommée Walda la grosse, elle est l'une des petites-filles de Walder Frey.",
       "Elle épouse Roose Bolton, permettant ainsi de rapprocher les deux maisons.",
       "En guise de dot, elle apporte à son époux son poids en or."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "walda-frey",
@@ -8612,7 +8997,8 @@
     "actor": null,
     "lead": [
       "Elle apparaît dans l'épisode \"Les Pluies de Castamere\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "walder-frey",
@@ -8637,7 +9023,8 @@
     ],
     "episodes": 6,
     "actor": "David Bradley",
-    "lead": []
+    "lead": [],
+    "quote": "Le roi du Nord se lève !"
   },
   {
     "id": "walder-rivers",
@@ -8661,7 +9048,8 @@
     "actor": "Tim Plester",
     "lead": [
       "Walder était le fils de Walder Frey, il est tué puis découpé, et ses restes sont dispersés dans une tarte par Arya Stark."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "waldra-frey",
@@ -8680,7 +9068,8 @@
     ],
     "episodes": 1,
     "actor": "Inconnue",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "wallen",
@@ -8701,7 +9090,8 @@
     "actor": "Barry O'Connor",
     "lead": [
       "Wallen est un sauvageon ayant attaqué Bran Stark."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "waymar-royce",
@@ -8722,7 +9112,8 @@
     "actor": "Rob Ostlere",
     "lead": [
       "Troisième fils de Lord Yohn Royce, il a rejoint la Garde de Nuit, où, après la prestation de serment, il a été affecté en tant que Patrouilleur."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "wendel-manderly",
@@ -8742,7 +9133,8 @@
     ],
     "episodes": 1,
     "actor": "Oddie Braddell",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "weyland",
@@ -8761,7 +9153,8 @@
     "actor": null,
     "lead": [
       "Weyland était un Mestre de la Citadelle."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "will",
@@ -8783,7 +9176,8 @@
     "lead": [
       "C'était un frère juré de la Garde de Nuit, qui s'enfuit après avoir croisé des spectres.",
       "Il fut décapité par Lord Eddard Stark pour désertion."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "willa",
@@ -8802,7 +9196,8 @@
     ],
     "episodes": 2,
     "actor": "Karla Lyons",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "willa-servante-de-winterfell",
@@ -8823,7 +9218,8 @@
     ],
     "episodes": 1,
     "actor": "Alice Nokes",
-    "lead": []
+    "lead": [],
+    "quote": null
   },
   {
     "id": "willem-lannister",
@@ -8844,7 +9240,8 @@
     "actor": "Timothy Gibbons",
     "lead": [
       "C'est le troisième fils de Kevan Lannister et de Dorna Lannister, et le frère cadet de Lancel et de Martyn avec lequel il n'a qu'un an d'écart, ce qui en fait l'arrière petit-fils de l'oncle de Tywin Lannister."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "willis-guede",
@@ -8868,7 +9265,8 @@
     "actor": "Ryan McKenna",
     "lead": [
       "Willis Guède est un banneret de la Maison Whent."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "wolkan",
@@ -8890,7 +9288,8 @@
     ],
     "episodes": 12,
     "actor": "Richard Rycroft",
-    "lead": []
+    "lead": [],
+    "quote": "Mes seigneurs. Lady Walda vient d'accoucher. C'est un garçon. Un beau gaillard aux joues rouges."
   },
   {
     "id": "wun-weg-wun-dar-wun",
@@ -8916,7 +9315,8 @@
       "Il est joué par l'acteur Ian Whyte.",
       "C'était un sauvageon géant qui résidait à Durlieu avant d'être sauvé par Jon Snow et emmené au sud du Mur.",
       "Il a été plus communément appelé \"Wun Wun\" par les autres sauvageons."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "wyl",
@@ -8939,7 +9339,8 @@
     "actor": null,
     "lead": [
       "Il apparaît dans l'épisode \"Le Loup et le Lion\"."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "wyman-manderly",
@@ -8961,7 +9362,8 @@
     "actor": "Sean Blowers",
     "lead": [
       "Wyman Manderly est le seigneur actuel de la Maison Manderly, une noble maison du Nord de Westeros."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "xaro-xhoan-daxos",
@@ -8982,7 +9384,8 @@
       "Xaro Xhoan Daxos est un des membres des Treize.",
       "Lors de la visite de Daenerys Targaryen à Qarth, celui-ci la reçoit dans la ville.",
       "Se faisant faussement passer pour l'homme le plus riche de la cité, il complote pour prendre le pouvoir."
-    ]
+    ],
+    "quote": "Vous aimeriez que nous gardions nos portes et nos esprits fermés à tous ce qui est en dehors de nos murs, mais Qarth ne peut pas demeurer la plus grande cité du temps présent et à venir si elle refuse de changer. J'ouvrirai Qarth au reste du monde comme j'ai su la forcer à s'ouvrir à moi."
   },
   {
     "id": "yara-greyjoy",
@@ -9010,7 +9413,8 @@
       "Yara est la fille de Balon Greyjoy et la sœur aînée de Theon.",
       "Elle a été élevée par Balon comme son héritière et commande son propre navire.",
       "Elle est très populaire parmi les Fers-nés et dotée d'un caractère bien trempé."
-    ]
+    ],
+    "quote": "Je vais prendre le navire le plus rapide de notre flotte. Choisir les cinquante assassins les plus habiles des îles de fer. Remonter le Détroit jusqu'à la Larmoyante. Je vais marcher sur Fort-Terreur. Je vais trouver mon petit frère, et je vais le ramener à la maison."
   },
   {
     "id": "yezzan-zo-qaggaz",
@@ -9028,7 +9432,8 @@
     ],
     "episodes": 4,
     "actor": "Enzo Cilenti",
-    "lead": []
+    "lead": [],
+    "quote": "Parce que tu te crois libre ? Tu suis les ordres qu'on te donne. Ce n'est pas parce qu'un maître a des seins et des cheveux argentés que ce n'est pas un maître."
   },
   {
     "id": "ygrid",
@@ -9051,7 +9456,8 @@
     ],
     "episodes": 17,
     "actor": "Rose Leslie",
-    "lead": []
+    "lead": [],
+    "quote": "Tu ne sais rien, Jon Snow."
   },
   {
     "id": "yohn-royce",
@@ -9077,7 +9483,8 @@
     "actor": "Rupert Vansittart",
     "lead": [
       "Yohn Royce est à la tête de la maison Royce, l'un des plus puissants vassaux de la Maison Arryn."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "yoren",
@@ -9101,7 +9508,8 @@
       "Yoren est un frère juré de la Garde de Nuit qui a prononcé ses vœux depuis près de trente ans.",
       "Il est recruteur et parcourt Westeros pour amener de nouvelles recrues sur le Mur.",
       "C'est un bon combattant et un meneur d'hommes."
-    ]
+    ],
+    "quote": null
   },
   {
     "id": "zanrush",
@@ -9118,6 +9526,7 @@
     ],
     "episodes": 2,
     "actor": "Gerald Lepkowski",
-    "lead": []
+    "lead": [],
+    "quote": null
   }
 ]

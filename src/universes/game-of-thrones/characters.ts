@@ -22,6 +22,8 @@ export interface Character {
   episodes: number;
   /** Interprète dans la série (le premier cité). */
   actor: string | null;
+  /** La citation en tête de sa page, s'il la prononce lui-même (mode Citation). */
+  quote: string | null;
   /** Les premières phrases de sa page sur le wiki (mode Description), noms non masqués. */
   lead: string[];
 }

@@ -11,6 +11,7 @@ import { clashRoyaleClassic } from "./clash-royale/classique";
 import { clashRoyaleDescription } from "./clash-royale/description";
 import { clashRoyaleQuiz } from "./clash-royale/quiz";
 import { clashRoyaleZoom } from "./clash-royale/zoom";
+import { gameOfThronesCitation } from "./game-of-thrones/citation";
 import { gameOfThronesClassic } from "./game-of-thrones/classique";
 import { gameOfThronesDescription } from "./game-of-thrones/description";
 import { gameOfThronesQuiz } from "./game-of-thrones/quiz";
@@ -141,11 +142,12 @@ export const UNIVERSES: readonly Universe[] = [
     accent: "#9fb3bd",
     owner: "HBO / George R. R. Martin",
     sources: [{ label: "Wiki Game of Thrones", url: "https://gameofthrones.fandom.com/fr", license: "CC BY-SA 3.0" }],
-    modes: { classique: true, description: true, quiz: true },
+    modes: { classique: true, description: true, quiz: true, citation: true },
     planned: ["classique", "description", "quiz", "citation", "carte"],
     classique: gameOfThronesClassic,
     description: gameOfThronesDescription,
     quiz: gameOfThronesQuiz,
+    citation: gameOfThronesCitation,
   },
   {
     id: "harry-potter",

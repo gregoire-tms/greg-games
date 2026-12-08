@@ -266,6 +266,16 @@ export function findTemplate(text: string, name: RegExp): string | null {
   return null;
 }
 
+/** Les paramètres positionnels du premier modèle `name` : {{Citation|texte|qui}} → ["texte", "qui"]. */
+export function templateParams(text: string, name: RegExp): string[] | null {
+  const body = findTemplate(text.replace(/<!--[\s\S]*?-->/g, ""), name);
+  if (!body) return null;
+  return splitTemplate(body)
+    .slice(1)
+    .filter((part) => !/^\s*[\w ]+\s*=/.test(part))
+    .map((part) => part.trim());
+}
+
 /** Les paramètres nommés d'une infobox : { area: "[[Greenpath]]", gender: "Female", … }. */
 export function parseInfobox(text: string, name: RegExp = /\w+ Infobox[^|}]*/): Record<string, string> {
   const body = findTemplate(text.replace(/<!--[\s\S]*?-->/g, ""), name);

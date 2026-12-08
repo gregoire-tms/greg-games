@@ -23,7 +23,7 @@
  */
 import { existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
-import { categoryMembers, intros, leadSentences, links, parseInfobox, plainText, type IntroInfo, type Wiki } from "./lib/mediawiki";
+import { categoryMembers, intros, leadSentences, links, parseInfobox, plainText, templateParams, type IntroInfo, type Wiki } from "./lib/mediawiki";
 import { normalize } from "../src/modes/shared/search";
 import type { Character } from "../src/universes/game-of-thrones/characters";
 
@@ -91,6 +91,29 @@ function slug(title: string): string {
 }
 
 /** Le texte lisible d'un champ, sans <small>, références ni modèles. */
+/** Titres qui précèdent le nom de celui qui parle : « Mestre Aemon à Jon Snow ». */
+const TITLES = /^(?:grand |petit )?(?:mestre|lord|lady|ser|roi|reine|prince|princesse|septa|septon|capitaine|commandant|khal|khaleesi|le|la|les|l')\s*/;
+
+/**
+ * La citation d'en-tête de la page ({{Citation|texte|qui|épisode}}), seulement
+ * si c'est le personnage lui-même qui parle (les deux premiers mots de « qui »,
+ * sans les titres, contiennent un mot de son nom).
+ */
+function ownQuote(wikitext: string, names: readonly string[]): string | null {
+  const [quote, speaker] = templateParams(wikitext, /Citation\b/) ?? [];
+  if (!quote || !speaker) return null;
+  let who = fold(text(speaker));
+  while (TITLES.test(who)) who = who.replace(TITLES, "");
+  const first = who.split(/[^a-z0-9-]+/).filter(Boolean).slice(0, 2);
+  const own = new Set(names.flatMap((n) => fold(n).split(/[^a-z0-9-]+/)).filter((w) => w.length >= 3));
+  if (!first.some((w) => own.has(w))) return null;
+  // Une réplique sur plusieurs lignes (chanson, traduction…) tient sur une seule.
+  const clean = text(quote)
+    .replace(/\s+/g, " ")
+    .replace(/^[«"“\s]+|[»"”\s]+$/g, "");
+  return clean.length >= 20 && clean.length <= 300 ? clean : null;
+}
+
 function text(value: string | undefined): string {
   return plainText((value ?? "").replace(/<small>[\s\S]*?<\/small>/gi, "").replace(/<br\s*\/?>/gi, "\n"))
     .replace(/[ \t]+/g, " ")
@@ -202,11 +225,12 @@ async function main() {
     const status = fold(text(box.statut));
     const religion = fold(links(box.religion ?? "")[0] ?? text(box.religion));
     const name = title.replace(/\s*\([^)]*\)$/, "");
+    const aliases = parseAliases(box, name, page.translation);
     entries.push({
       id: slug(title),
       wiki: title,
       name,
-      aliases: parseAliases(box, name, page.translation),
+      aliases,
       gender: parseGender(box, page.categories, intro),
       allegiances: parseAllegiances(box, page.categories),
       region: REGIONS.find(([re]) => page.categories.some((c) => re.test(c)))?.[1] ?? null,
@@ -216,6 +240,7 @@ async function main() {
       episodes,
       actor: parseActor(box.acteur),
       lead,
+      quote: ownQuote(page.wikitext, [name, title, ...aliases]),
     });
   }
 

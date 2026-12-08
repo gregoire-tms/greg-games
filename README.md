@@ -113,7 +113,7 @@ npm run wiki:harry-potter -- --refresh  # relit toutes les pages
 - **Mode Description** : les premières phrases de la page du personnage, nom masqué, de la dernière (la moins évidente) à la première.
 - Pas d'images : le serveur d'images des wikis Fandom refuse les téléchargements automatiques. Le mode Zoom attendra une autre source.
 
-**Game of Thrones** : les personnages de la série viennent du [Wiki Game of Thrones](https://gameofthrones.fandom.com/fr) en français. Seule l'introduction de chaque page est lue (infobox et catégories : allégeances, région, statut, saisons, nombre d'épisodes, acteur, religion).
+**Game of Thrones** : les personnages de la série viennent du [Wiki Game of Thrones](https://gameofthrones.fandom.com/fr) en français. Seule l'introduction de chaque page est lue (infobox et catégories : allégeances, région, statut, saisons, nombre d'épisodes, acteur, religion). Le mode Citation reprend la réplique mise en exergue en tête de la page, seulement quand c'est le personnage lui-même qui la prononce (78 personnages).
 
 ```bash
 npm run wiki:game-of-thrones               # met à jour characters.json (reprend où il s'était arrêté si le réseau coupe)
@@ -173,7 +173,7 @@ npm run wiki:clair-obscur -- --offline  # sans réseau, à partir du cache
 - [x] Répliques de Silksong dans le mode Citation (celles du wiki français)
 - [ ] Pharloom dans le mode Carte : hollowknight.wiki a maintenant une carte propre (« Silksong Full Map Clean.png ») et plus de 600 paires capture / extrait « Mapshot SS » ; il reste à généraliser `scripts/hollow-knight-carte.ts` et le mode Carte à plusieurs cartes
 - [x] Harry Potter : Classique, Description, Quiz
-- [x] Game of Thrones : Classique, Description, Quiz
+- [x] Game of Thrones : Classique, Description, Quiz, Citation
 - [x] MCU : Classique, Description, Quiz
 - [x] Outer Wilds : Description (lieux), Quiz
 - [x] Clair Obscur : Classique (Nevrons), Description (Pictos), Quiz
