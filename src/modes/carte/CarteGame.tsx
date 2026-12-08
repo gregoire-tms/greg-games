@@ -7,6 +7,7 @@ import { getDayKey } from "@/lib/daily";
 import { randomSample } from "@/lib/random";
 import { loadJSON, saveJSON } from "@/lib/storage";
 import { GameTabs, type Tab, useIsClient } from "@/modes/shared/GameTabs";
+import { ReportButton } from "@/modes/shared/ReportButton";
 import { buildShareText } from "@/modes/shared/share";
 import { currentStreak, EMPTY_STATS, recordWin, type Stats } from "@/modes/shared/stats";
 import { MapBoard } from "./MapBoard";
@@ -202,6 +203,7 @@ function Game({ universeId, universeName, config }: Props) {
             )}
           </MapBoard>
 
+          {revealing && <ReportButton context={`${universeName} · Carte · lieu ${place.id}`} />}
           {revealing && place.credit && (
             <p className="text-center text-xs text-muted">
               Capture :{" "}

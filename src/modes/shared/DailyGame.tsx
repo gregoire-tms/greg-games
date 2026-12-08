@@ -8,6 +8,7 @@ import { randomItem } from "@/lib/random";
 import { loadJSON, saveJSON } from "@/lib/storage";
 import { GameTabs, type Tab, useIsClient } from "./GameTabs";
 import { GuessInput } from "./GuessInput";
+import { ReportButton } from "./ReportButton";
 import { entityPool } from "./search";
 import { buildShareText } from "./share";
 import { currentStreak, EMPTY_STATS, recordWin, type Stats } from "./stats";
@@ -317,6 +318,12 @@ function Round<E extends GuessEntity>({
       )}
 
       {renderBottom?.(round)}
+
+      <ReportButton
+        context={[universeName, mode.name, hardcore ? "hardcore" : "", finished ? `réponse : ${target.name} (${target.id})` : ""]
+          .filter(Boolean)
+          .join(" · ")}
+      />
 
       {tab === "daily" && (
         <p className="text-center text-sm text-muted">
