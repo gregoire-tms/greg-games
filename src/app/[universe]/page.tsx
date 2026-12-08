@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/PageSkeleton";
+import { PlayBadge } from "@/components/PlayBadge";
 import { getMode } from "@/modes";
 import { getUniverse, isPlayable, UNIVERSES } from "@/universes";
 
@@ -50,7 +51,7 @@ async function UniverseContent({ params }: { params: PageProps<"/[universe]">["p
                 <div className="flex items-center justify-between gap-3">
                   <h2 className="font-display text-xl font-semibold text-fg">{mode.name}</h2>
                   {live ? (
-                    <span className="rounded-full bg-accent px-3 py-1 text-xs font-semibold text-page">Jouer</span>
+                    <PlayBadge universeId={universe.id} modeId={id} />
                   ) : (
                     <span className="rounded-full bg-card-2 px-3 py-1 text-xs text-muted">Bientôt</span>
                   )}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DoneMark } from "@/components/PlayBadge";
 import { getMode } from "@/modes";
 import { isPlayable, UNIVERSES, type Universe } from "@/universes";
 
@@ -24,6 +25,7 @@ function UniverseCard({ universe }: { universe: Universe }) {
                   live ? "bg-accent/15 text-accent ring-1 ring-accent/40" : "text-muted ring-1 ring-line"
                 }`}
               >
+                {live && <DoneMark universeId={universe.id} modeId={id} />}
                 {getMode(id)?.name}
               </li>
             );
