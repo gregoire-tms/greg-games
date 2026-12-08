@@ -9,6 +9,7 @@ import { clashRoyaleDescription } from "./clash-royale/description";
 import { clashRoyaleQuiz } from "./clash-royale/quiz";
 import { clashRoyaleZoom } from "./clash-royale/zoom";
 import { harryPotterClassic } from "./harry-potter/classique";
+import { harryPotterDescription } from "./harry-potter/description";
 import { harryPotterQuiz } from "./harry-potter/quiz";
 import { hollowKnightCarte } from "./hollow-knight/carte";
 import { hollowKnightCitation } from "./hollow-knight/citation";
@@ -125,9 +126,10 @@ export const UNIVERSES: readonly Universe[] = [
     accent: "#b18cf0",
     owner: "J.K. Rowling / Warner Bros.",
     sources: [{ label: "Wiki Harry Potter", url: "https://harrypotter.fandom.com/fr", license: "CC BY-SA 3.0" }],
-    modes: { classique: true, quiz: true },
-    planned: ["classique", "quiz", "citation", "zoom"],
+    modes: { classique: true, description: true, quiz: true },
+    planned: ["classique", "description", "quiz", "citation", "zoom"],
     classique: harryPotterClassic,
+    description: harryPotterDescription,
     quiz: harryPotterQuiz,
   },
 ];

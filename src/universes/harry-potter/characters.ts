@@ -30,6 +30,8 @@ export interface Character {
   patronus: string | null;
   /** Parents, frères et sœurs, conjoint… : « père », « épouse »… → titre de la page. */
   family: { relation: string; name: string }[];
+  /** Les premières phrases de sa page sur le wiki (mode Description), noms non masqués. */
+  lead: string[];
   /** Personnage secondaire : seulement en mode hardcore. */
   minor: boolean;
 }

@@ -11,7 +11,7 @@
  * « sang »), maison de Poudlard, groupes (Ordre du Phénix, Mangemorts…),
  * tome de sa première apparition, mort ou vivant, interprète dans les films,
  * patronus, parents et conjoint (pour le Quiz), surnoms et nom anglais (pour
- * la recherche).
+ * la recherche), et les premières phrases de sa page (mode Description).
  *
  * Pas d'images : le serveur d'images du wiki refuse les téléchargements automatiques.
  *
@@ -321,6 +321,43 @@ function parseFamily(value: string | undefined): { relation: string; name: strin
   return out;
 }
 
+/** Abréviations après lesquelles un point ne termine pas la phrase. */
+const ABBREVIATIONS = /(?:^|[\s(])(?:[A-Z]|M|Mr|Mrs|Mme|Mlle|Dr|Jr|Sr|St|Ste|av|apr|J\.-C|etc)\.$/;
+
+/**
+ * Les premières phrases de l'introduction de la page (après l'infobox et la
+ * citation d'ouverture), en texte : « Dobby est un elfe de maison contraint à
+ * servir la famille Malefoy. », … Pour le mode Description.
+ */
+function parseLead(wikitext: string): string[] {
+  const lead = wikitext
+    .split(/\n==/)[0]
+    .replace(/\{\|[\s\S]*?\|\}/g, "")
+    .replace(/__[A-Z]+__/g, "")
+    .replace(/^-{4,}/gm, "");
+  const paragraphs = plainText(lead)
+    .split("\n")
+    .map((l) => l.trim())
+    .filter((l) => l && !/^[*:#|!;]/.test(l));
+  const prose = paragraphs
+    .join(" ")
+    .replace(/\(\s*[-–,;]?\s*\)/g, "")
+    .replace(/\s+([,.)])/g, "$1")
+    .replace(/\(\s+/g, "(")
+    .replace(/\s+/g, " ")
+    .trim();
+  const sentences: string[] = [];
+  let current = "";
+  for (const part of prose.split(/(?<=[.!?…])\s+/)) {
+    current = current ? `${current} ${part}` : part;
+    if (ABBREVIATIONS.test(current)) continue;
+    sentences.push(current);
+    current = "";
+  }
+  if (current) sentences.push(current);
+  return sentences.filter((s) => s.length >= 25 && s.length <= 400 && /[.!?…]$/.test(s)).slice(0, 3);
+}
+
 function parseAliases(box: Record<string, string>, title: string): string[] {
   const out = [text(box.nom).replace(/[()]/g, " ").replace(/\s+/g, " ").trim()];
   for (const line of items(box.alias).slice(0, 6)) {
@@ -405,6 +442,7 @@ async function main() {
       // « Aucun, incapable d'avoir une pensée heureuse » (Voldemort) : pas de patronus.
       patronus: /^(aucun|inconnu)/i.test(patronus) ? null : patronus.replace(/^./, (c) => c.toUpperCase()) || null,
       family: parseFamily(box.famille),
+      lead: parseLead(wikitext),
       minor,
     });
   }

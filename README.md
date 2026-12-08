@@ -110,6 +110,7 @@ npm run wiki:harry-potter -- --refresh  # relit toutes les pages
 
 - `src/universes/harry-potter/characters.json` : généré par le script, ne pas modifier à la main.
 - `src/universes/harry-potter/overrides.ts` : les corrections (maison, espèce, groupes, nom affiché…). Le script liste à la fin ce qu'il n'a pas su lire.
+- **Mode Description** : les premières phrases de la page du personnage, nom masqué, de la dernière (la moins évidente) à la première.
 - Pas d'images : le serveur d'images des wikis Fandom refuse les téléchargements automatiques. Le mode Zoom attendra une autre source.
 
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
@@ -133,7 +134,7 @@ npm run wiki:harry-potter -- --refresh  # relit toutes les pages
 - [x] Mode Citation (répliques du wiki français)
 - [x] Mode Quiz (questions fabriquées à partir des données + culture générale)
 - [ ] Pharloom dans le mode Carte, répliques de Silksong (pas encore sur le wiki français)
-- [x] Harry Potter : Classique, Quiz
+- [x] Harry Potter : Classique, Description, Quiz
 - [ ] Autres univers : Outer Wilds, Clair Obscur, MCU, Game of Thrones
 - [ ] Plus tard : comptes, classements, version anglaise
 

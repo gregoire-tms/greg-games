@@ -59,6 +59,11 @@
         "name": "Ted Lupin"
       }
     ],
+    "lead": [
+      "Harry James Potter est né le 31 juillet 1980.",
+      "Il est le fils unique de James Potter et Lily Evans.",
+      "Il est aussi le seul être humain connu pour avoir survécu au sortilège de la Mort, jeté par Voldemort."
+    ],
     "minor": false
   },
   {
@@ -138,6 +143,11 @@
         "name": "James Potter II"
       }
     ],
+    "lead": [
+      "Ronald Bilius Weasley dit Ron est le sixième fils d'Arthur et Molly Weasley.",
+      "Il étudie à Poudlard, dans la maison Gryffondor, de 1991 à 1997 où il se lie d'amitié avec Harry Potter et Hermione Granger.",
+      "Au cours de sa scolarité, Ron devient préfet et gardien de l'équipe de Quidditch de Gryffondor."
+    ],
     "minor": false
   },
   {
@@ -187,6 +197,11 @@
         "relation": "fils",
         "name": "Hugo Granger-Weasley"
       }
+    ],
+    "lead": [
+      "Hermione Jean Granger est née le 19 septembre 1979 d'une mère et d'un père Moldus étant dentistes.",
+      "Hermione est une élève brillante, une jeune fille généreuse et très sensible.",
+      "Elle est très studieuse et adore lire."
     ],
     "minor": false
   },
@@ -260,6 +275,11 @@
         "name": "Lily Potter II"
       }
     ],
+    "lead": [
+      "Ginevra Molly Potter (née Weasley) dite Ginny est le plus jeune enfant, ainsi que la seule fille, d'Arthur et Molly Weasley.",
+      "Elle est aussi la première fille dans la famille Weasley depuis sept générations.",
+      "Elle entre à Poudlard en 1992 dans la maison Gryffondor."
+    ],
     "minor": false
   },
   {
@@ -314,6 +334,10 @@
         "relation": "sœur",
         "name": "Ginny Weasley"
       }
+    ],
+    "lead": [
+      "Fred Weasley est l'un des jumeaux d'Arthur et Molly Weasley.",
+      "Après ses études à l'école de magie de Poudlard de 1989 à 1996, il ouvre sa boutique sur le Chemin de Traverse, Weasley, Farces pour sorciers facétieux, avec son jumeau George."
     ],
     "minor": false
   },
@@ -380,6 +404,10 @@
         "relation": "fille",
         "name": "Roxanne Weasley"
       }
+    ],
+    "lead": [
+      "George Weasley est l'un des jumeaux d'Arthur et Molly Weasley.",
+      "Après ses études à l'école de magie de Poudlard de 1989 à 1996, il ouvre sa boutique sur le Chemin de Traverse, Weasley, Farces pour sorciers facétieux, avec son jumeau Fred."
     ],
     "minor": false
   },
@@ -450,6 +478,11 @@
         "relation": "fille",
         "name": "Lucy Weasley"
       }
+    ],
+    "lead": [
+      "Percy Ignatius Weasley dit Percy Weasley est le troisième fils d'Arthur et Molly Weasley.",
+      "Après ses études à Poudlard de 1987 à 1994 dans la maison Gryffondor, il intègre le ministère de la Magie.",
+      "Il ne croit pas Harry Potter lors de la renaissance de Voldemort et suit les lignes du ministère, ce qui provoque une rupture avec sa famille."
     ],
     "minor": false
   },
@@ -524,6 +557,11 @@
         "name": "Louis Weasley"
       }
     ],
+    "lead": [
+      "William Arthur Weasley dit Bill est le fils aîné d'Arthur et Molly Weasley.",
+      "Après ses études dans la maison Gryffondor, il travaille comme conjureur de sorts pour la banque Gringotts, tout d'abord en Égypte puis en Angleterre lorsque l'Ordre du Phénix se reforme à la renaissance de Voldemort en 1995.",
+      "Il rencontre Fleur Delacour et ils se fiancent rapidement."
+    ],
     "minor": false
   },
   {
@@ -580,6 +618,11 @@
         "relation": "sœur",
         "name": "Ginny Weasley"
       }
+    ],
+    "lead": [
+      "Charles Weasley, dit Charlie, est le deuxième fils d'Arthur et Molly Weasley.",
+      "Après ses études à Poudlard dans la maison Gryffondor, il part étudier les dragons en Roumanie.",
+      "Il rejoint l'Ordre du Phénix lorsqu'il se reforme après la renaissance de Voldemort."
     ],
     "minor": false
   },
@@ -643,6 +686,11 @@
         "relation": "frère",
         "name": "Fabian Prewett"
       }
+    ],
+    "lead": [
+      "Molly Weasley née Prewett est une sorcière de Sang-Pur, l'épouse d'Arthur Weasley et la mère de sept enfants.",
+      "Elle est la sœur de Fabian et Gideon Prewett, deux membres de l'Ordre du Phénix tués lors de la première guerre des sorciers par des Mangemorts.",
+      "Elle est membre du deuxième Ordre du Phénix et participe à la bataille de Poudlard où elle tue la Mangemort Bellatrix Lestrange."
     ],
     "minor": false
   },
@@ -709,6 +757,11 @@
         "name": "Cedrella Weasley"
       }
     ],
+    "lead": [
+      "Arthur Weasley est un sorcier de Sang-Pur, fils de Septimus et Cedrella Weasley née Black.",
+      "Il est l'époux de Molly Weasley et père de sept enfants.",
+      "Après ses études à Poudlard dans la maison Gryffondor, il travaille au ministère de la Magie et est un farouche défenseur de l'égalité des droits entre sorciers et Moldus."
+    ],
     "minor": false
   },
   {
@@ -749,6 +802,11 @@
         "name": "Harry Potter"
       }
     ],
+    "lead": [
+      "James Potter surnommé Cornedrue est le père de Harry Potter, ainsi que le mari de Lily Evans.",
+      "Adolescent, il est l’élève le plus populaire de Poudlard avec Sirius Black.",
+      "Il est aussi très bon en Quidditch."
+    ],
     "minor": false
   },
   {
@@ -784,6 +842,11 @@
         "name": "Harry Potter"
       }
     ],
+    "lead": [
+      "Lily Potter, née Evans était une sorcière née-Moldue, la fille cadette de Mr et Mrs Evans et la sœur de Pétunia Dursley.",
+      "Elle a appris qu'elle était sorcière quand elle était une enfant, par un garçon vivant à proximité, Severus Rogue.",
+      "Elle a fréquenté le collège Poudlard de 1971 à 1978 et a été envoyée dans la maison Gryffondor."
+    ],
     "minor": false
   },
   {
@@ -814,6 +877,11 @@
         "relation": "sœur",
         "name": "Marge Dursley"
       }
+    ],
+    "lead": [
+      "Vernon Dursley est l'oncle de Harry Potter.",
+      "Il est le mari de Pétunia et le père de Dudley.",
+      "Il déteste tout ce qui concerne la magie, mais il déteste encore plus son neveu Harry, qui est pour lui une source de problèmes."
     ],
     "minor": false
   },
@@ -857,6 +925,11 @@
         "name": "Lily Potter"
       }
     ],
+    "lead": [
+      "Pétunia Dursley née Evans est la sœur aînée de Lily Potter.",
+      "Lors de l'entrée de sa sœur à Poudlard, la jeune Pétunia est jalouse de l'attention particulière que ses parents lui portent.",
+      "Elle écrit une lettre à Albus Dumbledore, alors directeur de Poudlard, pour qu'elle puisse entrer dans l'école et suivre des cours même en étant une Moldue mais le directeur décline cette demande."
+    ],
     "minor": false
   },
   {
@@ -891,6 +964,11 @@
         "name": "Pétunia Dursley"
       }
     ],
+    "lead": [
+      "Dudley Dursley est le fils de Vernon et Pétunia Dursley et le cousin de Harry Potter.",
+      "Il était un enfant très gâté et il est devenu très capricieux.",
+      "Il a souvent tourmenté Harry et était le chef d'une bande qui intimidait les plus faibles."
+    ],
     "minor": false
   },
   {
@@ -915,6 +993,11 @@
         "relation": "frère",
         "name": "Vernon Dursley"
       }
+    ],
+    "lead": [
+      "Marjorie Eileen Dursley dite Marge est la sœur ainée de Vernon Dursley.",
+      "Elle adore les chiens (elle en possède d'ailleurs douze), ainsi que son neveu Dudley.",
+      "Quant à Harry, elle n'hésite pas à le juger sévèrement en le comparant à un chien ayant une tare."
     ],
     "minor": false
   },
@@ -950,6 +1033,11 @@
         "relation": "parrain",
         "name": "Harry Potter"
       }
+    ],
+    "lead": [
+      "Edward \"Ted\" Remus Lupin dit Teddy est né en avril 1998.",
+      "Il est le fils de Remus Lupin et Nymphadora Tonks, décédés lors de la bataille de Poudlard.",
+      "Il a hérité des talents de Métamorphomage de sa mère."
     ],
     "minor": false
   },
@@ -997,6 +1085,11 @@
         "name": "Ariana Dumbledore"
       }
     ],
+    "lead": [
+      "Albus Perceval Wulfric Brian Dumbledore (1881 - 30 juin 1997), est l'un des plus puissants sorciers de tous les temps, le directeur de l'école de sorcellerie Poudlard.",
+      "Avant cette nomination en remplacement du professeur Dippet, il était professeur de métamorphose.",
+      "Albus Dumbledore s'est rendu célèbre en battant le mage noir Grindelwald en 1945 et en découvrant les douze propriétés du sang de dragon."
+    ],
     "minor": false
   },
   {
@@ -1040,6 +1133,11 @@
         "name": "Robert McGonagall Jr."
       }
     ],
+    "lead": [
+      "Minerva McGonagall est directrice de Poudlard.",
+      "Elle est également professeure de métamorphose, et a aussi été directrice-adjointe de Poudlard.",
+      "C'était une des collègues et amies proches d'Albus Dumbledore."
+    ],
     "minor": false
   },
   {
@@ -1077,6 +1175,11 @@
         "name": "Eileen Prince"
       }
     ],
+    "lead": [
+      "Severus Rogue (9 janvier 1960 - 2 mai 1998) est professeur de potions de 1981 à 1996, professeur de défense contre les forces du Mal de 1996 à 1997, directeur de la maison Serpentard de 1981 à 1997 et également directeur de l'école Poudlard entre 1997 et 1998.",
+      "Rogue a joué un rôle décisif dans la guerre contre Voldemort, même si cela resta secret pendant de longues années.",
+      "En effet, la nature de sa loyauté exacte (envers Voldemort ou envers Dumbledore) est une question cruciale de la saga, résolue seulement lors du septième tome."
+    ],
     "minor": false
   },
   {
@@ -1109,6 +1212,11 @@
         "name": "Fridluva"
       }
     ],
+    "lead": [
+      "Rubeus Hagrid est né le 6 décembre 1928, d'un humain sorcier et de la géante Fridluva, laquelle abandonna sa famille trois ans plus tard.",
+      "Il est donc un demi-géant.",
+      "Les géants sont très mal perçus dans le monde des sorciers, c'est pour cette raison qu'il dissimule le fait qu'il en soit un, même partiellement."
+    ],
     "minor": false
   },
   {
@@ -1129,6 +1237,11 @@
     "actor": "Warwick Davis",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Filius Flitwick est professeur de sortilèges et directeur de Serdaigle à Poudlard.",
+      "C'est un vieux sorcier minuscule qui doit se mettre debout sur une pile de livres pour que sa tête dépasse de son bureau.",
+      "Il a la tignasse blanche et une petite voix aiguë."
+    ],
     "minor": false
   },
   {
@@ -1151,6 +1264,10 @@
     "actor": "Miriam Margolyes",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Pomona Chourave est professeure de botanique à Poudlard.",
+      "Elle est également directrice de la maison Poufsouffle."
+    ],
     "minor": false
   },
   {
@@ -1174,6 +1291,10 @@
     "actor": "Jim Broadbent",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Horace Eugene Flaccus Slughorn est un professeur de potions et directeur de la maison Serpentard.",
+      "Il est à l'origine de la création du club de Slug."
+    ],
     "minor": false
   },
   {
@@ -1194,6 +1315,11 @@
     "actor": "Emma Thompson",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Sibylle Patricia Trelawney est le professeur de divination à Poudlard.",
+      "On pourrait croire qu'elle n'a aucun don pour la divination mais au premier cours qu'elle a donné à la classe de Harry, elle a fait plusieurs prédictions qui se sont réalisées.",
+      "Certaines prédictions qu'elle a faites se révèlent être d'une importance capitale."
+    ],
     "minor": false
   },
   {
@@ -1236,6 +1362,10 @@
         "name": "Ted Lupin"
       }
     ],
+    "lead": [
+      "Remus John Lupin, surnommé Lunard, est un puissant sorcier, loup-garou et membre des deux Ordres du Phénix.",
+      "Il meurt lors de la bataille de Poudlard."
+    ],
     "minor": false
   },
   {
@@ -1256,6 +1386,11 @@
     "actor": "Kenneth Branagh",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Gilderoy Lockhart, Ordre de Merlin, troisième classe, membre honoraire de la Ligue de Défense contre les Forces du Mal et cinq fois lauréat du sourire le plus charmeur élu par Sorcière-Hebdo, est un sorcier ayant étudié à Poudlard et ayant appartenu à la maison Serdaigle.",
+      "Plus tard, il devient un célèbre auteur reconnu pour les nombreux exploits qu'il vante dans ses best sellers.",
+      "Il s'agit en réalité d'un escroc, ses récits étant en réalité des mérites d'autres sorciers à qui il a demandé quelques renseignements avant de leur infliger un Sortilège d'Amnésie."
+    ],
     "minor": false
   },
   {
@@ -1276,6 +1411,10 @@
     "actor": "Ian Hart",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Quirinus Quirrell était un professeur de Poudlard.",
+      "Il a enseigné l'étude des Moldus puis la défense contre les forces du Mal."
+    ],
     "minor": false
   },
   {
@@ -1308,6 +1447,11 @@
         "name": "Ellen Cracknell"
       }
     ],
+    "lead": [
+      "Dolores Jane Ombrage est une sous-secrétaire d'État auprès du ministre de la Magie, Cornelius Fudge.",
+      "Elle est professeure de défense contre les forces du Mal du 1995 à juin 1996.",
+      "Issue de la bureaucratie du ministère de la Magie, c'est un personnage borné et particulièrement pervers."
+    ],
     "minor": false
   },
   {
@@ -1333,6 +1477,11 @@
     "actor": "Brendan Gleeson",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Alastor Maugrey surnommé Fol Œil était un ancien membre du ministère de la Magie.",
+      "Il fut admis dans l'élite des Aurors et devint contre les Mangemorts le plus puissant et le plus efficace des Aurors que le ministère ait jamais connu.",
+      "On raconte qu'il aurait rempli à lui tout seul la moitié des geôles d'Azkaban."
+    ],
     "minor": false
   },
   {
@@ -1355,6 +1504,9 @@
     "actor": "David Bradley",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Argus Rusard est le concierge de Poudlard."
+    ],
     "minor": false
   },
   {
@@ -1377,6 +1529,9 @@
     "actor": "Gemma Jones",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Pompom Pomfresh est l'infirmière de Poudlard à la fin du."
+    ],
     "minor": false
   },
   {
@@ -1399,6 +1554,9 @@
     "actor": "Zoë Wanamaker",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Madame Renée Bibine est professeure de vol ainsi qu'arbitre de Quidditch à Poudlard."
+    ],
     "minor": false
   },
   {
@@ -1419,6 +1577,9 @@
     "actor": "Jason Anthony",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Cuthbert Binns est un professeur de Poudlard qui enseigne l'histoire de la magie."
+    ],
     "minor": false
   },
   {
@@ -1443,6 +1604,9 @@
     "actor": "Ray Fearon",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Firenze est un centaure qui vit dans la Forêt interdite avant d'être exilé et de devenir professeur de divination de Poudlard."
+    ],
     "minor": false
   },
   {
@@ -1465,6 +1629,9 @@
     "actor": "Apple Brook",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Wilhelmina Gobe-Planche est professeur suppléant de soins aux créatures magiques à Poudlard."
+    ],
     "minor": false
   },
   {
@@ -1485,6 +1652,9 @@
     "actor": "Carolyn Pickles",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Charity Burbage est professeur d'étude des Moldus à Poudlard."
+    ],
     "minor": false
   },
   {
@@ -1510,6 +1680,10 @@
         "name": "Alecto Carrow"
       }
     ],
+    "lead": [
+      "Amycus Carrow est un Mangemort comme sa sœur Alecto.",
+      "Il est présent en haut de la tour d'astronomie lorsque Albus Dumbledore est tué."
+    ],
     "minor": false
   },
   {
@@ -1534,6 +1708,11 @@
         "relation": "frère",
         "name": "Amycus Carrow"
       }
+    ],
+    "lead": [
+      "Alecto Carrow est une Mangemort, comme son frère Amycus.",
+      "Elle est présente en haut de la tour d'astronomie lorsque Albus Dumbledore est tué.",
+      "Durant la deuxième guerre, elle est devenue professeur d'étude des Moldus à Poudlard, sous la direction de Severus Rogue."
     ],
     "minor": false
   },
@@ -1595,6 +1774,11 @@
         "name": "Phineas Black II"
       }
     ],
+    "lead": [
+      "Phineas Nigellus Black est un sorcier de Sang-Pur, le frère de Sirius I, Elladora et Iola et l'époux d'Ursula Flint.",
+      "Le couple a cinq enfants : Sirius II, Arcturus Black, Belvina, Cygnus II et Phineas II.",
+      "Il est directeur de Poudlard à la fin du."
+    ],
     "minor": false
   },
   {
@@ -1634,6 +1818,11 @@
         "name": "Scorpius Hyperion Malefoy"
       }
     ],
+    "lead": [
+      "Drago Malefoy est né le 5 juin 1980 et est le fils unique de Lucius Malefoy et de Narcissa Malefoy.",
+      "Il est l'unique héritier de la famille Malefoy.",
+      "C'est un élève de Poudlard, de la maison Serpentard."
+    ],
     "minor": false
   },
   {
@@ -1670,6 +1859,10 @@
         "relation": "épouse",
         "name": "Hannah Abbot"
       }
+    ],
+    "lead": [
+      "Neville Londubat est un élève de Gryffondor à Poudlard.",
+      "Ses parents Frank et Alice Londubat ont été torturés par des Mangemorts et il a donc été élevé par sa grand-mère, Augusta."
     ],
     "minor": false
   },
@@ -1714,6 +1907,11 @@
         "name": "Lysander Dragonneau"
       }
     ],
+    "lead": [
+      "Luna Dragonneau (née Lovegood), est la fille de Xenophilius et Pandora Lovegood.",
+      "Elle entre à Poudlard en 1992 dans la maison Serdaigle.",
+      "Elle est membre de l'armée de Dumbledore."
+    ],
     "minor": false
   },
   {
@@ -1747,6 +1945,9 @@
         "name": "Moldu"
       }
     ],
+    "lead": [
+      "Cho Chang est une élève de Serdaigle, membre de l'armée de Dumbledore."
+    ],
     "minor": false
   },
   {
@@ -1777,6 +1978,10 @@
         "name": "Mère de Cedric Diggory"
       }
     ],
+    "lead": [
+      "Cedric Diggory est le fils d'Amos Diggory.",
+      "Il est un élève de Poufsouffle, capitaine et attrapeur de l'équipe de Quidditch de Poufsouffle."
+    ],
     "minor": false
   },
   {
@@ -1806,6 +2011,9 @@
         "name": "Mère de Seamus Finnigan"
       }
     ],
+    "lead": [
+      "Seamus Finnigan est élève de Gryffondor à Poudlard, de la même année que Harry Potter."
+    ],
     "minor": false
   },
   {
@@ -1826,6 +2034,9 @@
     "actor": "Alfred Enoch",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Dean Thomas est un élève de Gryffondor à Poudlard, de la même année que Harry Potter."
+    ],
     "minor": false
   },
   {
@@ -1848,6 +2059,9 @@
     "actor": "Kathleen Cauley",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Lavande Brown est une élève de Poudlard de la maison Gryffondor de la même année que Harry Potter."
+    ],
     "minor": false
   },
   {
@@ -1868,6 +2082,11 @@
     "actor": "Sitara Shah",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Parvati Patil est une élève de Gryffondor passionnée de divination, tout comme sa meilleure amie Lavande Brown.",
+      "Elle va au bal de Noël avec Harry Potter en 1994 tandis que sa sœur Padma y va avec Ron Weasley.",
+      "Bien que les deux sœurs soient jumelles, elles ne sont pas dans la même maison : Parvati est à Gryffondor alors que Padma est à Serdaigle."
+    ],
     "minor": false
   },
   {
@@ -1888,6 +2107,11 @@
     "actor": "Afshan Azad",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Padma Patil est, contrairement à sa sœur jumelle Parvati, une élève de Serdaigle.",
+      "Elle accompagne Ron Weasley au bal de Noël à l'occasion du Tournoi des Trois Sorciers lors de sa quatrième année et tout comme sa sœur, elle est présentée comme étant particulièrement jolie.",
+      "À sa cinquième année, Padma devient préfète de sa maison et elle rejoint l'armée de Dumbledore pour apprendre des sortilèges de défense contre Lord Voldemort."
+    ],
     "minor": false
   },
   {
@@ -1910,6 +2134,11 @@
         "relation": "père",
         "name": "Crabbe"
       }
+    ],
+    "lead": [
+      "Vincent Crabbe est un élève de Serpentard.",
+      "Avec son ami Gregory Goyle, il joue le rôle de garde-du-corps de Drago Malefoy.",
+      "Son père est un Mangemort."
     ],
     "minor": false
   },
@@ -1938,6 +2167,10 @@
         "name": "Mère de Gregory Goyle"
       }
     ],
+    "lead": [
+      "Gregory Goyle est élève à Serpentard et ami de Drago Malefoy.",
+      "Avec son ami Vincent Crabbe, il joue le rôle de garde du corps de Drago."
+    ],
     "minor": false
   },
   {
@@ -1956,6 +2189,11 @@
     "actor": "Katherine Nicholson",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Pansy Parkinson est une sorcière, qui a intégré Poudlard la même année que Harry Potter.",
+      "Elle a été envoyée à Serpentard.",
+      "Pansy a été préfète de sa maison en 1995 et membre de l'éphémère brigade inquisitoriale durant sa cinquième année."
+    ],
     "minor": false
   },
   {
@@ -1976,6 +2214,11 @@
     "actor": "Sean Biggerstaff",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Olivier Dubois était le gardien et le capitaine de l'équipe de Quidditch de Gryffondor.",
+      "Il a fréquenté l'école Poudlard de 1987 à 1994.",
+      "Il était connu pour sa détermination et ses compétences sur le terrain."
+    ],
     "minor": false
   },
   {
@@ -2009,6 +2252,11 @@
         "name": "Roxanne Weasley"
       }
     ],
+    "lead": [
+      "Angelina Johnson est une élève de Gryffondor de 1989 à 1996.",
+      "C'est une excellente joueuse de Quidditch et est poursuiveuse dans l'équipe de Quidditch de Gryffondor.",
+      "Elle est également très amie avec Alicia Spinnet et Katie Bell."
+    ],
     "minor": false
   },
   {
@@ -2029,6 +2277,11 @@
     "actor": "Emily Dale",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Katie Bell est élève à Poudlard dans la maison Gryffondor.",
+      "Elle est poursuiveuse de l'équipe de Quidditch de Gryffondor et membre de l'armée de Dumbledore.",
+      "Elle est très amie avec Angelina Johnson et Alicia Spinnet."
+    ],
     "minor": false
   },
   {
@@ -2055,6 +2308,10 @@
         "relation": "père",
         "name": "Père de Lee Jordan"
       }
+    ],
+    "lead": [
+      "Lee Jordan est un élève de Gryffondor, ami de Fred et George Weasley.",
+      "Il commente les matchs de Quidditch à Poudlard."
     ],
     "minor": false
   },
@@ -2087,6 +2344,11 @@
         "name": "Dennis Crivey"
       }
     ],
+    "lead": [
+      "Colin Crivey était un élève de Poudlard de la maison Gryffondor, né-Moldu et frère de Dennis.",
+      "Il se promenait souvent avec un appareil photo et était en admiration devant Harry Potter, lui demandant des autographes.",
+      "Il était membre de l'armée de Dumbledore."
+    ],
     "minor": false
   },
   {
@@ -2109,6 +2371,9 @@
     "actor": "Louis Doyle",
     "patronus": "Sanglier",
     "family": [],
+    "lead": [
+      "Ernest Macmillan est un sorcier de Sang-Pur ayant étudié à Poudlard dans la maison Poufsouffle."
+    ],
     "minor": false
   },
   {
@@ -2129,6 +2394,9 @@
     "actor": "Edward Randell",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Justin Finch-Fletchley est un élève de Poufsouffle."
+    ],
     "minor": false
   },
   {
@@ -2160,6 +2428,9 @@
         "name": "Neville Londubat"
       }
     ],
+    "lead": [
+      "Hannah Abbot est une sorcière de Sang-Mêlé."
+    ],
     "minor": false
   },
   {
@@ -2178,6 +2449,10 @@
     "actor": "Anna Shaffer",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Romilda Vane est une élève de Poudlard de la maison Gryffondor.",
+      "Elle a été répartie en 1993, deux années après Harry Potter."
+    ],
     "minor": false
   },
   {
@@ -2201,6 +2476,11 @@
         "name": "Père de Cormac McLaggen"
       }
     ],
+    "lead": [
+      "Cormac McLaggen est un sorcier et élève de Poudlard de la maison Gryffondor de 1990 à 1997.",
+      "Durant sa septième année, il devient un membre du club de Slug et un remplaçant de l'équipe de Quidditch de Gryffondor.",
+      "Il accompagne Hermione Granger lors de la fête de Noël du club de Slug."
+    ],
     "minor": false
   },
   {
@@ -2219,6 +2499,9 @@
     "actor": "Louis Cordice",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Blaise Zabini est un élève de Serpentard, ayant une mère célèbre pour sa beauté et s'étant mariée sept fois, et dont tous les maris sont morts mystérieusement en lui laissant une grosse somme d'argent."
+    ],
     "minor": false
   },
   {
@@ -2237,6 +2520,9 @@
     "actor": "Jamie Yeates",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Marcus Flint est un élève de Serpentard, capitaine et poursuiveur de l'équipe de Quidditch de Serpentard."
+    ],
     "minor": false
   },
   {
@@ -2262,6 +2548,11 @@
     "actor": "Shirley Henderson",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Myrtle Elizabeth Warren, surnommée Mimi Geignarde, est une ancienne élève de Poudlard de la maison Serdaigle.",
+      "Elle a été tuée au cours de sa scolarité en croisant le regard du Basilic qui habite la Chambre des Secrets.",
+      "Elle hante désormais les toilettes des filles du deuxième étage."
+    ],
     "minor": false
   },
   {
@@ -2286,6 +2577,11 @@
     "actor": "John Cleese",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Sir Nicholas de Mimsy-Porpington dit Nick Quasi-Sans-Tête, est le fantôme de la maison Gryffondor.",
+      "Il est décédé le 31 octobre 1492 : sa tête fut coupée, sans pour autant tomber du cou.",
+      "Revenu à Poudlard en tant que fantôme, son vœu le plus cher est de faire partie du club des Chasseurs sans tête mais cela ne peut se réaliser à cause de ce morceau de peau qui attache sa tête à son cou."
+    ],
     "minor": false
   },
   {
@@ -2306,6 +2602,11 @@
     "actor": "Rik Mayall",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Peeves est l'esprit frappeur de Poudlard.",
+      "C'est l'esprit frappeur le plus célèbre et le plus perturbateur de toute la Grande-Bretagne.",
+      "Il a la voix criarde, le regard noir et méchant et une grande bouche."
+    ],
     "minor": false
   },
   {
@@ -2328,6 +2629,11 @@
     "actor": "Terence Bayler",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Le Baron Sanglant est le fantôme de la maison Serpentard.",
+      "Il vécut au temps des fondateurs, où il était élève à Serpentard.",
+      "Son histoire est étroitement liée à celle de la Dame Grise."
+    ],
     "minor": false
   },
   {
@@ -2354,6 +2660,11 @@
         "name": "Rowena Serdaigle"
       }
     ],
+    "lead": [
+      "La Dame Grise est le fantôme de la maison Serdaigle.",
+      "Son histoire est étroitement liée à celle du Baron Sanglant.",
+      "Elle fut la fille de Rowena Serdaigle, l'une des quatre fondateurs de Poudlard."
+    ],
     "minor": false
   },
   {
@@ -2374,6 +2685,9 @@
     "actor": "Simon Fisher-Becker",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Le Moine Gras, aussi appelé Gros Moine ou Gros moine, est le surnom donné au fantôme de la maison Poufsouffle à Poudlard."
+    ],
     "minor": false
   },
   {
@@ -2394,6 +2708,11 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Godric Gryffondor est l'un des quatre fondateurs de Poudlard.",
+      "Il a donné son nom à l'une des quatre maisons de l'école.",
+      "Il a été le duelliste le plus accompli de son époque, un fervent partisan de la lutte contre la discrimination envers les Moldus et le premier propriétaire du célèbre Choixpeau magique ainsi que de l'Épée de Gryffondor."
+    ],
     "minor": false
   },
   {
@@ -2416,6 +2735,11 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Salazar Serpentard co-fondateur et professeur de Poudlard, l'école de sorcellerie, est un sorcier de Sang-Pur qui vécut durant l'époque médiévale.",
+      "Il est connu comme étant l'un des quatre fondateurs de Poudlard et donna son nom à l'une des quatre maisons de l'école.",
+      "Serpentard possédait la capacité de parler aux serpents, le Fourchelang, ce qui le rendit très célèbre et on lui donna le surnom de \"langue de serpent\", d'où le choix également du serpent comme symbole de sa maison."
+    ],
     "minor": false
   },
   {
@@ -2441,6 +2765,11 @@
         "name": "Helena Serdaigle"
       }
     ],
+    "lead": [
+      "Rowena Serdaigle est l'un des quatre fondateurs de Poudlard.",
+      "Elle a donné son nom à l'une des quatre maisons de l'école.",
+      "Elle a été la plus brillante sorcière de son époque mais elle eut le cœur brisé par sa fille, Helena, qui lui vola son diadème, ce qui contribua à sa disparition précoce."
+    ],
     "minor": false
   },
   {
@@ -2461,6 +2790,11 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Helga Poufsouffle est l'un des quatre fondateurs de Poudlard.",
+      "Elle a donné son nom à l'une des quatre maisons de l'école.",
+      "Particulièrement renommée pour ses sorts relatifs à l'alimentation, on lui doit de nombreuses recettes traditionnellement servies lors des banquets de Poudlard."
+    ],
     "minor": false
   },
   {
@@ -2502,6 +2836,11 @@
         "name": "Harry Potter"
       }
     ],
+    "lead": [
+      "Sirius Black, surnommé Patmol était un sorcier de Sang-Pur, le fils d'Orion et Walburga et le frère de Regulus.",
+      "Lors de ses études à Poudlard de 1971 à 1978, il est devenu l'ami de James Potter, Remus Lupin et Peter Pettigrow et ils formèrent tous les quatre le groupe des Maraudeurs.",
+      "Il fut le parrain de Harry Potter."
+    ],
     "minor": false
   },
   {
@@ -2528,6 +2867,11 @@
     "actor": "Timothy Spall",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Peter Pettigrew surnommé Queudver, est un sorcier et ancien membre de l'Ordre du Phénix devenu serviteur de Lord Voldemort.",
+      "Il trahit le camp de Dumbledore peu avant la fin de la Première guerre des sorciers mais ne fait que révéler des informations au Seigneur des Ténèbres.",
+      "Il semblerait qu'il ne devienne Mangemort qu'au cours de l'entre-deux-guerres, aux alentours de l'été 1994."
+    ],
     "minor": false
   },
   {
@@ -2562,6 +2906,9 @@
         "relation": "frère",
         "name": "Sirius Black"
       }
+    ],
+    "lead": [
+      "Regulus Arcturus Black, connu aussi par ses initiales R.A.B., était un sorcier de Sang-Pur, le fils d'Orion et Walburga et le frère cadet de Sirius."
     ],
     "minor": false
   },
@@ -2604,6 +2951,10 @@
         "name": "Ted Lupin"
       }
     ],
+    "lead": [
+      "Nymphadora Tonks est la fille de Ted Tonks, un né-Moldu, et d'Andromeda Tonks née Black.",
+      "Elle est Métamorphomage et membre de l'Ordre du Phénix."
+    ],
     "minor": false
   },
   {
@@ -2627,6 +2978,11 @@
     "actor": "George Harris",
     "patronus": "Lynx",
     "family": [],
+    "lead": [
+      "Kingsley Shacklebolt est un puissant sorcier, employé haut placé au sein du ministère de la Magie.",
+      "Il est l'un des Aurors du ministère de la Magie, mais rejoint l'Ordre du Phénix en 1995 après avoir été convaincu du retour de Voldemort.",
+      "Il effectue un travail d'infiltration au sein du ministère mais alimente également l'Ordre du Phénix en informations."
+    ],
     "minor": false
   },
   {
@@ -2650,6 +3006,9 @@
     "actor": "Andy Linden",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Mondingus Fletcher est membre de l'Ordre du Phénix."
+    ],
     "minor": false
   },
   {
@@ -2672,6 +3031,10 @@
     "actor": "Kathryn Hunter",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Arabella Dorine Figg est une Cracmol habitant à Little Whinging, dans la rue voisine de celle des Dursley, Wisteria Walk.",
+      "Elle est l'agent de liaison d'Albus Dumbledore entre le monde magique et le monde moldu et commercialise avec grand succès des croisements de chats et de Fléreurs."
+    ],
     "minor": false
   },
   {
@@ -2696,6 +3059,10 @@
     "actor": "Peter Cartwright",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Elphias Doge était un ami proche d'Albus Dumbledore.",
+      "Il est conseiller spécial auprès du Magenmagot et membre de l'Ordre du Phénix."
+    ],
     "minor": false
   },
   {
@@ -2740,6 +3107,10 @@
         "name": "Croyance Bellebosse"
       }
     ],
+    "lead": [
+      "Abelforth Dumbledore est le frère cadet du directeur de Poudlard, Albus Dumbledore.",
+      "Il est membre de l'Ordre du Phénix et est le barman de La Tête de Sanglier."
+    ],
     "minor": false
   },
   {
@@ -2774,6 +3145,11 @@
         "relation": "frère",
         "name": "Abelforth Dumbledore"
       }
+    ],
+    "lead": [
+      "Ariana Dumbledore est une Obscuriale et l'unique fille de Perceval et Kendra Dumbledore.",
+      "C'est également la petite sœur d'Abelforth et d'Albus Dumbledore.",
+      "Elle meurt accidentellement lors d'une bataille entre Gellert Grindelwald, Abelforth et Albus Dumbledore."
     ],
     "minor": false
   },
@@ -2811,6 +3187,9 @@
         "name": "Augusta Londubat"
       }
     ],
+    "lead": [
+      "Frank Londubat était Auror et membre de l'Ordre du Phénix."
+    ],
     "minor": false
   },
   {
@@ -2843,6 +3222,9 @@
         "name": "Neville Londubat"
       }
     ],
+    "lead": [
+      "Alice Londubat est Auror et membre de l'Ordre du Phénix."
+    ],
     "minor": false
   },
   {
@@ -2867,6 +3249,10 @@
         "relation": "fils",
         "name": "Frank Londubat"
       }
+    ],
+    "lead": [
+      "Augusta Londubat est la mère de Frank et la grand-mère de Neville.",
+      "Elle éleve son petit-fils après que ses parents furent torturés par Barty Croupton Jr., Bellatrix Lestrange, son époux Rodolphus Lestrange et son frère Rabastan Lestrange."
     ],
     "minor": false
   },
@@ -2913,6 +3299,11 @@
         "name": "Narcissa Malefoy"
       }
     ],
+    "lead": [
+      "Andromeda Tonks née Black est une sorcière de sang pur, la sœur de Bellatrix Lestrange et Narcissa Malefoy et l'épouse de Ted Tonks.",
+      "Elle a été reniée de la famille Black et effacée de la tapisserie pour avoir épousé un né-Moldu.",
+      "Le couple a par la suite eu une fille, Nymphadora Tonks."
+    ],
     "minor": false
   },
   {
@@ -2941,6 +3332,10 @@
         "relation": "fille",
         "name": "Nymphadora Tonks"
       }
+    ],
+    "lead": [
+      "Ted Tonks est un sorcier né-moldu, mari d'Andromeda et père de Nymphadora.",
+      "Considéré comme impur par la famille Black, leur mariage a provoqué l'effacement d'Andromeda de la tapisserie de la famille Black."
     ],
     "minor": false
   },
@@ -2978,6 +3373,10 @@
         "name": "Merope Gaunt"
       }
     ],
+    "lead": [
+      "Tom Elvis Jedusor est le véritable nom de Lord Voldemort, sorcier de sang mêlé.",
+      "Il fut l'un des plus dangereux sorciers de tous les temps."
+    ],
     "minor": false
   },
   {
@@ -3012,6 +3411,11 @@
         "relation": "fils",
         "name": "Drago Malefoy"
       }
+    ],
+    "lead": [
+      "Lucius Malefoy est l'un des Mangemorts de Lord Voldemort.",
+      "Il est issu d'une noble famille de Sang-Pur et il considère les Moldus et les Nés-Moldus comme des êtres inférieurs.",
+      "Il est l'époux de Narcissa, le père de Drago et le grand-père de Scorpius Malefoy."
     ],
     "minor": false
   },
@@ -3059,6 +3463,11 @@
         "name": "Andromeda Tonks"
       }
     ],
+    "lead": [
+      "Narcissa Malefoy, née Black, est l'épouse de Lucius et la mère de Drago.",
+      "Elle est l'alliée de Voldemort mais n'est pas à proprement parler une Mangemort car elle ne porte pas la Marque des Ténèbres.",
+      "Mais par dessus tout, sa loyauté va vers son époux et son fils."
+    ],
     "minor": false
   },
   {
@@ -3102,6 +3511,11 @@
         "name": "Andromeda Tonks"
       }
     ],
+    "lead": [
+      "Bellatrix Lestrange, née Black, est une Mangemort engagée au service de Voldemort.",
+      "Elle combat à ses côtés pendant les deux guerres qui ont secoué la communauté magique et s'est illustrée par la violence et la cruauté de ses actes, se bâtissant une réputation à craindre.",
+      "Elle croit profondément à la pureté du sang et aux valeurs suprémacistes des Mangemorts, mais puise surtout la force de ses convictions en son fanatisme sans limites pour son maître Voldemort."
+    ],
     "minor": false
   },
   {
@@ -3134,6 +3548,10 @@
         "name": "Mère de Barty Croupton Jr."
       }
     ],
+    "lead": [
+      "Bartemius Croupton Junior, dit Barty Croupton Jr. est le fils de Barty Croupton.",
+      "Il fait de bonnes études mais s'enrôle chez les Mangemorts."
+    ],
     "minor": false
   },
   {
@@ -3152,6 +3570,11 @@
     "actor": "Dave Legeno",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Fenrir Greyback est un loup-garou, allié de Voldemort.",
+      "Partisan de la supériorité de sa race sur les sorciers classiques, il aime mordre les sorciers, surtout les enfants.",
+      "Une de ses victimes les plus connues n'est autre que Remus Lupin dont le père l'avait offensé."
+    ],
     "minor": false
   },
   {
@@ -3172,6 +3595,11 @@
     "actor": "Arben Bajraktaraj",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Antonin Dolohov est un fidèle Mangemort de Lord Voldemort.",
+      "Il tue froidement les frères Gideon et Fabian Prewett, de puissants sorciers, lors de la première guerre des sorciers, suite à quoi il est envoyé à la prison d’Azkaban.",
+      "Il s'enfuit d'Azkaban lors de l'évasion massive de janvier 1996 et participe quelques mois plus tard à la bataille du Département des mystères."
+    ],
     "minor": false
   },
   {
@@ -3193,6 +3621,10 @@
     "actor": "Peter Best",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Walden Macnair est un Mangemort, ami de Lucius Malefoy.",
+      "Il est employé jusqu'en 1996 à la Commission d'Examen des Créatures dangereuses du ministère de la Magie."
+    ],
     "minor": false
   },
   {
@@ -3214,6 +3646,11 @@
     "actor": "Peter Mullan",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Corban Yaxley est un Mangemort.",
+      "Lors de la deuxième guerre des sorciers, il devient directeur du Département de la justice magique du ministère de la Magie.",
+      "Il participe à la bataille de Poudlard, lors de laquelle il se fait battre par Lee Jordan et George Weasley."
+    ],
     "minor": false
   },
   {
@@ -3234,6 +3671,11 @@
     "actor": "Pedja Bjelac",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Igor Karkaroff est le directeur de l'école de Durmstrang.",
+      "Il a purgé une peine à Azkaban mais s'est libéré en donnant les noms de ses camarades Mangemorts.",
+      "Il sera tué pour sa trahison par Tom Jedusor."
+    ],
     "minor": false
   },
   {
@@ -3269,6 +3711,9 @@
         "name": "Tom Jedusor"
       }
     ],
+    "lead": [
+      "Merope Gaunt est la mère de Tom Elvis Jedusor."
+    ],
     "minor": false
   },
   {
@@ -3296,6 +3741,11 @@
         "name": "Épouse de Cornelius Fudge"
       }
     ],
+    "lead": [
+      "Cornelius Oswald Fudge est un ancien ministre de la Magie.",
+      "Il a été nommé en 1990, succédant ainsi à Millicent Bagnold.",
+      "Mais après plusieurs années de situation politique stable, il est confronté au retour de Voldemort, qu’il préfère nier, et choisit de mener une importante campagne de propagande et de désinformation, visant à discréditer ses détracteurs."
+    ],
     "minor": false
   },
   {
@@ -3316,6 +3766,11 @@
     "actor": "Bill Nighy",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Rufus Scrimgeour est l'ancien directeur du Bureau des Aurors.",
+      "Ce sorcier devient ministre de la Magie succédant à Cornelius Fudge après l'annonce du retour de Voldemort en 1996.",
+      "Alors qu'il semble résolu à vaincre Voldemort, il commet les mêmes erreurs que Fudge : créer une image de sécurité et de situation bien en main, alors que ses véritables efforts laissent à désirer."
+    ],
     "minor": false
   },
   {
@@ -3334,6 +3789,11 @@
     "actor": "Guy Henry",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Pius Thicknesse est un fonctionnaire travaillant au ministère de la Magie.",
+      "C'est également une marionnette au service de Voldemort car il a été soumis au sortilège de l'Imperium par Corban Yaxley.",
+      "Il devient ministre de la Magie après la chute du ministère et l'assassinat du ministre Rufus Scrimgeour par Voldemort."
+    ],
     "minor": false
   },
   {
@@ -3366,6 +3826,10 @@
         "relation": "fils",
         "name": "Barty Croupton Jr."
       }
+    ],
+    "lead": [
+      "Bartemius Croupton Sr., dit Barty Croupton travaillait au ministère de la Magie où il dirigeait le Département de la justice magique puis le Département de la coopération magique internationale.",
+      "Il était un des supérieurs de Percy Weasley."
     ],
     "minor": false
   },
@@ -3400,6 +3864,11 @@
         "name": "Otto Verpey"
       }
     ],
+    "lead": [
+      "Ludovic Verpey dit Ludo est l'ancien chef du Département des jeux et sports magiques.",
+      "Il est également ancien joueur professionnel de Quidditch.",
+      "Il était très populaire alors qu'il était batteur pour les Frelons de Wimbourne et pour l'équipe de Quidditch d'Angleterre."
+    ],
     "minor": false
   },
   {
@@ -3429,6 +3898,10 @@
         "name": "Cedric Diggory"
       }
     ],
+    "lead": [
+      "Amos Diggory est le père de Cedric.",
+      "Il travaille au Département de contrôle et de régulation des créatures magiques."
+    ],
     "minor": false
   },
   {
@@ -3451,6 +3924,9 @@
     "actor": "Jessica Stevenson",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Mafalda Hopkrik est une sorcière qui travaille comme assistante du directeur au Service des usages abusifs de la magie du ministère de la Magie."
+    ],
     "minor": false
   },
   {
@@ -3469,6 +3945,11 @@
     "actor": "Miranda Richardson",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Rita Skeeter est une journaliste travaillant pour La Gazette du sorcier.",
+      "Elle est connue pour sa manie de déformer tous ses textes à son avantage.",
+      "Elle rédige ses articles grâce à une Plume à Papote."
+    ],
     "minor": false
   },
   {
@@ -3520,6 +4001,11 @@
         "name": "Louis Weasley"
       }
     ],
+    "lead": [
+      "Fleur Isabelle Delacour est une sorcière française avec des origines vélanes.",
+      "Elle est élève de Beauxbâtons et fait partie de la délégation envoyée à Poudlard pour le Tournoi des Trois Sorciers.",
+      "Elle devient la championne de son école durant l'année 1994-1995."
+    ],
     "minor": false
   },
   {
@@ -3551,6 +4037,9 @@
         "name": "Fleur Delacour"
       }
     ],
+    "lead": [
+      "Gabrielle Delacour est la petite sœur de Fleur et la fille de Monsieur et Madame Delacour."
+    ],
     "minor": false
   },
   {
@@ -3580,6 +4069,11 @@
         "name": "Mère de Viktor Krum"
       }
     ],
+    "lead": [
+      "Viktor Krum est un sorcier bulgare.",
+      "Inscrit à l'école de Durmstrang, il est célèbre pour son poste d'attrapeur au sein de l'équipe de Quidditch de Bulgarie.",
+      "Il est l'un des champions du Tournoi des Trois Sorciers de 1994."
+    ],
     "minor": false
   },
   {
@@ -3598,6 +4092,11 @@
     "actor": "Frances de la Tour",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Olympe Maxime est la directrice de l'Académie de magie de Beauxbâtons.",
+      "Son moyen de transport préféré lorsqu'elle voyage avec ses élèves est un grand carrosse tiré par des palominos ailés, qu'elle élève elle-même.",
+      "Elle est réputée pour sa grande taille car elle a du sang de géant, même si elle se refuse à le croire."
+    ],
     "minor": false
   },
   {
@@ -3619,6 +4118,10 @@
     "actor": "Jamie Campbell Bower",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Gellert Grindelwald est l'un des sorciers les plus connus de son temps mais également l'un des plus dangereux et des plus puissants.",
+      "Il a tué de nombreuses personnes à travers l'Europe mais n'a jamais réussi à conquérir la Grande-Bretagne, probablement à cause d'Albus Dumbledore."
+    ],
     "minor": false
   },
   {
@@ -3639,6 +4142,11 @@
     "actor": "Hazel Douglas",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Bathilda Tourdesac était une historienne reconnue dans le monde de la magie.",
+      "Elle est l'autrice du livre Histoire de la magie, qui est un manuel utilisé à Poudlard.",
+      "Elle vivait à Godric's Hollow, à proximité de la maison des Potter avant que Voldemort ne les tue..."
+    ],
     "minor": false
   },
   {
@@ -3666,6 +4174,11 @@
         "name": "Luna Lovegood"
       }
     ],
+    "lead": [
+      "Xenophilius Lovegood est le rédacteur en chef ainsi que l'éditeur du Chicaneur, un journal loufoque et complètement farfelu, s'inspirant en grande partie de faits réels qu'il se réapproprie par la suite.",
+      "C'est également le père de Luna Lovegood.",
+      "Il s'occupe seul de sa fille depuis la mort tragique de son épouse."
+    ],
     "minor": false
   },
   {
@@ -3688,6 +4201,11 @@
         "relation": "père",
         "name": "Gervais Ollivander"
       }
+    ],
+    "lead": [
+      "Garrick Ollivander est un fabricant de baguettes très réputé en Grande-Bretagne, à l'instar de Mykew Gregorovitch en Europe de l'Est.",
+      "Il est responsable de la boutique familiale qui se situe sur le Chemin de Traverse, à Londres.",
+      "Tous les élèves de Poudlard vont chez lui pour acheter leur baguette."
     ],
     "minor": false
   },
@@ -3712,6 +4230,9 @@
         "name": "Pernelle Flamel"
       }
     ],
+    "lead": [
+      "Nicolas Flamel est un alchimiste français qui a fabriqué la Pierre philosophale, une pierre permettant de transformer n'importe quel métal en or et de rendre immortel grâce à l'élixir de longue vie."
+    ],
     "minor": false
   },
   {
@@ -3732,6 +4253,9 @@
     "actor": "Julie Christie",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Madame Rosmerta est la propriétaire du pub Les Trois Balais, à Pré-au-Lard."
+    ],
     "minor": false
   },
   {
@@ -3753,6 +4277,9 @@
     "actor": "Lee Ingleby",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Stanley Rocade, dit Stan, est le contrôleur du Magicobus."
+    ],
     "minor": false
   },
   {
@@ -3771,6 +4298,11 @@
     "actor": "Toby Jones",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Dobby est un elfe de maison contraint à servir la famille Malefoy.",
+      "Il deviendra l'ami de Harry Potter et lui sera fidèle jusqu'à sa mort.",
+      "Il est habillé avec une taie d'oreiller car c'est le signe distinctif des elfes de maison."
+    ],
     "minor": false
   },
   {
@@ -3791,6 +4323,11 @@
     "actor": "Timothy Bateson",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Kreattur est un elfe de maison ayant vécu au 12, square Grimmaurd et ayant servi la famille Black.",
+      "Il est relativement âgé et méprise les opposants aux Sang-Pur.",
+      "Après la mort de Sirius Black, dernier membre de la famille, Kreattur appartient à Harry Potter, qui l'envoie travailler dans les cuisines de Poudlard."
+    ],
     "minor": false
   },
   {
@@ -3811,6 +4348,11 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Winky est une elfe de maison ayant servi la famille Croupton.",
+      "Elle fut choquée lorsque son maître Barty Croupton Sr. la libéra.",
+      "Inconsolable, la pauvre Winky noie son chagrin dans la bièraubeurre, une boisson dont elle devient dépendante."
+    ],
     "minor": false
   },
   {
@@ -3831,6 +4373,11 @@
     "actor": "Verne Troyer",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Gripsec est un gobelin de Gringotts.",
+      "Durant la deuxième guerre des sorciers, il est en fuite avec Gornuk puis est fait prisonnier au manoir des Malefoy.",
+      "Après avoir été libéré par le trio, il accepte d'aider Harry Potter à entrer dans la banque en échange de l'épée de Gryffondor."
+    ],
     "minor": false
   },
   {
@@ -3857,6 +4404,11 @@
         "name": "Fridluva"
       }
     ],
+    "lead": [
+      "Graup est un géant et demi-frère du demi-géant Rubeus Hagrid.",
+      "Contrairement aux autres membres de son espèce, Graup est un géant très gentil et affectueux, bien qu'il soit assez maladroit avec les autres.",
+      "Il est la seule famille restante de Hagrid."
+    ],
     "minor": false
   },
   {
@@ -3880,6 +4432,11 @@
         "name": "Mosag"
       }
     ],
+    "lead": [
+      "Aragog est une Acromentule mâle apportée par Rubeus Hagrid à Poudlard.",
+      "Soupçonné d'être le Monstre de la Chambre des Secrets, il doit s'enfuir dans la Forêt interdite.",
+      "Hagrid lui présente une femelle, Mosag."
+    ],
     "minor": false
   },
   {
@@ -3902,6 +4459,11 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Il vécut avec Rubeus Hagrid ainsi qu'avec beaucoup d'autres hippogriffes, mais fut plus tard condamné à mort.",
+      "Après avoir échappé à l'exécution en 1994, il fut mis aux soins de Sirius Black.",
+      "Après la mort de Sirius, Buck fut redonné à Rubeus Hagrid et renommé Ventdebout pour sa sécurité."
+    ],
     "minor": false
   },
   {
@@ -3920,6 +4482,11 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Nagini est une femme Maledictus.",
+      "Plusieurs années plus tard, n'ayant plus son enveloppe humaine, elle accompagne Voldemort sous sa forme de serpent avec lequel elle communique en Fourchelang.",
+      "Son venin est tel que les morsures qu'elle inflige ne peuvent se refermer, ses victimes se vident donc de leur sang."
+    ],
     "minor": false
   },
   {
@@ -3940,6 +4507,11 @@
     "actor": "Gizmo",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Hedwige est la chouette Harfang blanche de Harry Potter.",
+      "Elle lui a été offerte par Rubeus Hagrid pour son onzième anniversaire.",
+      "Harry l'a baptisée d'après un nom trouvé dans son livre d'histoire de la magie."
+    ],
     "minor": false
   },
   {
@@ -3960,6 +4532,11 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Fumseck est le phénix d'Albus Dumbledore.",
+      "Il a la taille d'un cygne, de couleur rouge et or.",
+      "À la fin de sa vie, il s'enflamme et se consume puis renait de ses cendres."
+    ],
     "minor": false
   },
   {
@@ -3980,6 +4557,10 @@
     "actor": "Oliver",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Pattenrond est l'animal de compagnie, mi-Fléreur, mi-chat, d'Hermione Granger.",
+      "Particulièrement intelligent, il comprend la véritable nature de Croûtard, de son vrai nom Peter Pettigrow, et tente à maintes reprises de l'apporter à Sirius Black."
+    ],
     "minor": false
   },
   {
@@ -4000,6 +4581,10 @@
     "actor": "Cornelius",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Miss Teigne est la chatte d'Argus Rusard.",
+      "Elle a été pétrifiée quand elle a aperçu le Basilic à travers une flaque d'eau, près des toilettes des filles et a été réanimée avec le philtre de mandragore."
+    ],
     "minor": false
   },
   {
@@ -4020,6 +4605,9 @@
     "actor": "Gunner",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Crockdur est le chien de Rubeus Hagrid."
+    ],
     "minor": false
   },
   {
@@ -4040,6 +4628,11 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Touffu est un chien à trois têtes ayant appartenu à Rubeus Hagrid.",
+      "La grande faiblesse de Touffu est de s'endormir à la moindre note de musique.",
+      "Son rôle à Poudlard durant l'année 1991 - 1992 est de surveiller la Pierre philosophale."
+    ],
     "minor": false
   },
   {
@@ -4060,6 +4653,11 @@
     "actor": "Leilah Sutherland",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Alicia Spinnet est poursuiveuse de l'équipe de Quidditch de Gryffondor.",
+      "Elle est très amie avec Angelina Johnson et Katie Bell, deux autres poursuiveuses de l'équipe.",
+      "En 1995, elle rejoint l'armée de Dumbledore."
+    ],
     "minor": true
   },
   {
@@ -4091,6 +4689,9 @@
         "name": "Colin Crivey"
       }
     ],
+    "lead": [
+      "Dennis Crivey est le frère cadet de Colin Crivey."
+    ],
     "minor": true
   },
   {
@@ -4111,6 +4712,10 @@
     "actor": "Eleanor Columbus",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Susan Bones est une élève de Poufsouffle.",
+      "La plupart des membres de sa famille ont été assassinés par Voldemort et ses Mangemorts dont son oncle Edgar en 1981 et sa tante Amelia, la directrice du Département de la justice magique, en 1996."
+    ],
     "minor": true
   },
   {
@@ -4137,6 +4742,10 @@
         "relation": "père",
         "name": "Père de Zacharias Smith"
       }
+    ],
+    "lead": [
+      "Zacharias Smith est un élève de Poufsouffle dans les et poursuiveur de l'équipe de Quidditch de Poufsouffle.",
+      "Il est également membre de l'armée de Dumbledore mais il ne participe pas à la bataille de Poudlard."
     ],
     "minor": true
   },
@@ -4167,6 +4776,11 @@
         "name": "Mère de Marietta Edgecombe"
       }
     ],
+    "lead": [
+      "Marietta Edgecombe est une élève de Serdaigle.",
+      "Elle est amie avec Cho Chang et est intégrée contre son gré à l'armée de Dumbledore.",
+      "Lorsque sa mère risque de perdre son travail au ministère de la Magie à cause de son implication dans l'armée de Dumbledore, Marietta les trahit auprès de Dolores Ombrage."
+    ],
     "minor": true
   },
   {
@@ -4187,6 +4801,9 @@
     "actor": "Ryan Nelson",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Michael Corner est un élève de Serdaigle."
+    ],
     "minor": true
   },
   {
@@ -4207,6 +4824,10 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Terry Boot est un élève de Poudlard, envoyé à Serdaigle en 1991.",
+      "Pendant sa deuxième année, il participe au club de duel de Gilderoy Lockhart, et pendant sa cinquième année, il rejoint l’Armée de Dumbledore."
+    ],
     "minor": true
   },
   {
@@ -4229,6 +4850,9 @@
         "relation": "père",
         "name": "Nott"
       }
+    ],
+    "lead": [
+      "Theodore Nott est un élève de Serpentard."
     ],
     "minor": true
   },
@@ -4259,6 +4883,11 @@
         "name": "Bellatrix Lestrange"
       }
     ],
+    "lead": [
+      "Rodolphus Lestrange est l'un des fidèles Mangemorts de Voldemort.",
+      "Il est un de ceux qui ont torturé Frank et Alice Londubat avec le sortilège Doloris, acte pour lequel il est condamné à vie à la prison d'Azkaban.",
+      "Grâce à l'intervention des Détraqueurs, il s'est échappé avec son épouse Bellatrix et son frère Rabastan."
+    ],
     "minor": true
   },
   {
@@ -4280,6 +4909,9 @@
     "actor": "Richard Trinder",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Augustus Rookwood est un Mangemort et un Langue-de-plomb du Département des mystères du ministère de la Magie."
+    ],
     "minor": true
   },
   {
@@ -4300,6 +4932,9 @@
     "actor": "Rod Hunt",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Thorfinn Rowle est l'un des Mangemorts de Voldemort."
+    ],
     "minor": true
   },
   {
@@ -4325,6 +4960,9 @@
         "name": "Edgar Bones"
       }
     ],
+    "lead": [
+      "Amelia Susan Bones était une sorcière qui dirigeait le Département de la justice magique du ministère de la Magie."
+    ],
     "minor": true
   },
   {
@@ -4345,6 +4983,11 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Bertha Jorkins était une employée du ministère de la Magie.",
+      "Elle a notamment travaillé au Département de la coopération magique internationale avec Barty Croupton Sr. et travaille au moment de sa disparition au Département des jeux et sports magiques avec Ludo Verpey.",
+      "Deux évènements très importants sont alors organisés par son service : la Coupe du Monde de Quidditch et le Tournoi des Trois Sorciers."
+    ],
     "minor": true
   },
   {
@@ -4365,6 +5008,9 @@
     "actor": "David Brett",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Dedalus Diggle est un membre de l'Ordre du Phénix."
+    ],
     "minor": true
   },
   {
@@ -4385,6 +5031,10 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Sturgis Podmore est un membre de l'Ordre du Phénix.",
+      "Il habite au 2, Laburnum Gardens à Clapham, un quartier de Londres."
+    ],
     "minor": true
   },
   {
@@ -4405,6 +5055,11 @@
     "actor": "Brigitte Millar",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Emmeline Vance était une sorcière membre de l'Ordre du Phénix.",
+      "Elle était très talentueuse et sa mort fut un coup dur pour les membres de l'Ordre.",
+      "Elle est une des rares sorcières, s'opposant à Voldemort, à avoir survécu à la première guerre des sorciers."
+    ],
     "minor": true
   },
   {
@@ -4431,6 +5086,11 @@
         "relation": "sœur",
         "name": "Merope Gaunt"
       }
+    ],
+    "lead": [
+      "Morfin Gaunt est l'oncle de Tom Jedusor, le fils d'Elvis Gaunt et le frère de Merope Gaunt.",
+      "Il sait parler le Fourchelang.",
+      "Il possédait deux serpents, un qu'il a cloué à sa porte, un autre qu'il a gardé."
     ],
     "minor": true
   },
@@ -4469,6 +5129,11 @@
         "name": "Tom Jedusor"
       }
     ],
+    "lead": [
+      "Tom Jedusor Sr. est le père de Voldemort.",
+      "Moldu, ses parents Thomas et Mary vivaient à Little Hangleton et possédaient le luxueux manoir des \"Jeu du sort\".",
+      "Tom, arrogant et vaniteux, snobait la famille Gaunt, une famille de sorciers qui vivait non loin."
+    ],
     "minor": true
   },
   {
@@ -4487,6 +5152,11 @@
     "actor": "Eric Sykes",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Frank Bryce est le jardinier des Jedusor.",
+      "Il vit seul dans une maisonnette délabrée située dans le domaine qui entoure leur manoir à Little Hangleton.",
+      "Il a été tué par Voldemort sous le regard de Queudver."
+    ],
     "minor": true
   },
   {
@@ -4521,6 +5191,9 @@
         "relation": "fille",
         "name": "Ariana Dumbledore"
       }
+    ],
+    "lead": [
+      "Kendra Dumbledore est l'épouse de Perceval Dumbledore et la mère d'Ariana, Abelforth et Albus Dumbledore."
     ],
     "minor": true
   },
@@ -4569,6 +5242,11 @@
         "name": "Regulus Black"
       }
     ],
+    "lead": [
+      "Walburga Black était une sorcière de sang pur, la fille de Pollux Black et Irma Crabbe et la sœur d'Alphard et Cygnus III.",
+      "Elle a épousé Orion Black, son cousin au second degré.",
+      "Le couple a eu deux fils : Sirius l'aîné et Regulus le cadet."
+    ],
     "minor": true
   },
   {
@@ -4587,6 +5265,9 @@
     "actor": "Sally Mortemore",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Irma Pince est la bibliothécaire de l'école de Poudlard."
+    ],
     "minor": true
   },
   {
@@ -4607,6 +5288,11 @@
     "actor": "Alfred Burke",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Armando Dippet est un ancien directeur de Poudlard.",
+      "Il est notamment directeur dans les, lorsque Tom Jedusor ouvre pour la première fois la Chambre des Secrets.",
+      "Craignant la fermeture de l'école, il doit prendre des mesures arbitraires, comme le renvoi de Rubeus Hagrid."
+    ],
     "minor": true
   },
   {
@@ -4627,6 +5313,10 @@
     "actor": null,
     "patronus": null,
     "family": [],
+    "lead": [
+      "Florian Fortarôme est un marchand de glaces, très appréciées par ses consommateurs.",
+      "Il les vend dans son propre salon qui se situe sur le Chemin de Traverse."
+    ],
     "minor": true
   },
   {
@@ -4645,6 +5335,11 @@
     "actor": "Rade Serbedzija",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Mykew Gregorovitch était un fabricant de baguettes.",
+      "Très réputé en Europe de l'Est, on retrouve parmi ses clients le joueur de Quidditch Viktor Krum.",
+      "Il fut le détenteur de la Baguette de Sureau jusqu'au moment où elle fut volée par Gellert Grindelwald."
+    ],
     "minor": true
   },
   {
@@ -4663,6 +5358,9 @@
     "actor": "Jason Piper",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Bane est un centaure qui vit dans la Forêt interdite."
+    ],
     "minor": true
   },
   {
@@ -4684,6 +5382,10 @@
     "actor": "Elizabeth Spriggs",
     "patronus": null,
     "family": [],
+    "lead": [
+      "La grosse dame est le portrait qui garde l'entrée de la salle commune de Gryffondor.",
+      "Elle est agressée par Sirius Black durant la troisième année de Harry Potter."
+    ],
     "minor": true
   },
   {
@@ -4702,6 +5404,10 @@
     "actor": "Zeus",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Errol est la chouette de la famille Weasley.",
+      "Il est très vieux et maladroit."
+    ],
     "minor": true
   },
   {
@@ -4723,6 +5429,9 @@
     "actor": "Mars",
     "patronus": null,
     "family": [],
+    "lead": [
+      "Coquecigrue dit Coq est le hibou de Ron Weasley."
+    ],
     "minor": true
   },
   {
@@ -4752,6 +5461,10 @@
         "relation": "mère",
         "name": "Astoria Greengrass"
       }
+    ],
+    "lead": [
+      "Scorpius Hyperion Malefoy est le fils de Drago Malefoy et Astoria Greengrass.",
+      "Il entre à Poudlard la même année que Rose Weasley et Albus Potter."
     ],
     "minor": true
   },
@@ -4794,6 +5507,10 @@
         "name": "Neville Londubat"
       }
     ],
+    "lead": [
+      "Albus Severus Potter est le second fils de Harry Potter et Ginny Weasley.",
+      "Il se nomme ainsi en l'honneur d'Albus Dumbledore et de Severus Rogue."
+    ],
     "minor": true
   },
   {
@@ -4827,6 +5544,11 @@
         "relation": "frère",
         "name": "Hugo Granger-Weasley"
       }
+    ],
+    "lead": [
+      "Rose Granger-Weasley est la fille de Ron Weasley et Hermione Granger.",
+      "Elle a un petit frère nommé Hugo.",
+      "Rose entre à Poudlard la même année que son cousin Albus Potter et que Scorpius Malefoy, le fils de Drago Malefoy et d'Astoria Greengrass."
     ],
     "minor": true
   }
