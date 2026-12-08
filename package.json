@@ -15,7 +15,8 @@
     "citations:hollow-knight": "tsx scripts/hollow-knight-citations.ts",
     "wiki:clash-royale": "tsx scripts/clash-royale.ts",
     "wiki:harry-potter": "tsx scripts/harry-potter.ts",
-    "wiki:game-of-thrones": "tsx scripts/game-of-thrones.ts"
+    "wiki:game-of-thrones": "tsx scripts/game-of-thrones.ts",
+    "wiki:mcu": "tsx scripts/mcu.ts"
   },
   "dependencies": {
     "next": "16.5.1",

@@ -322,6 +322,8 @@ export function leadSentences(wikitext: string, max = 3): string[] {
     .filter((l) => l && !/^[*:#|!;]/.test(l));
   const prose = paragraphs
     .join(" ")
+    // « (russe : Дрейков) », « (عامر خان) » : le nom dans une autre écriture.
+    .replace(/\s*\([^()]*[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}][^()]*\)/gu, "")
     .replace(/\(\s*[-–,;]?\s*\)/g, "")
     .replace(/\s+([,.)])/g, "$1")
     .replace(/\(\s+/g, "(")

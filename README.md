@@ -124,6 +124,17 @@ npm run wiki:game-of-thrones -- --offline  # sans réseau, à partir du cache
 - `src/universes/game-of-thrones/overrides.ts` : les corrections. Les personnages vus dans au moins 8 épisodes sont en mode normal, ceux d'au moins 2 en hardcore ; `known: true` remonte un personnage culte en mode normal (Robert, Viserys, Oberyn…).
 - **Mode Description** : comme pour Harry Potter, sans les phrases qui parlent de la série elle-même (saisons, acteur).
 
+**MCU** : les personnages viennent du [Wiki Univers Cinématographique Marvel](https://marvel-cinematic-universe.fandom.com/fr) en français (introduction des pages : espèce, genre, groupes, statut, films, acteur). Seuls ceux qui apparaissent vraiment dans un film sont gardés ; deux films ou plus pour le mode normal.
+
+```bash
+npm run wiki:mcu               # met à jour characters.json (reprend où il s'était arrêté si le réseau coupe)
+npm run wiki:mcu -- --offline  # sans réseau, à partir du cache
+```
+
+- `src/universes/mcu/characters.json` : généré par le script, ne pas modifier à la main.
+- `src/universes/mcu/overrides.ts` : les corrections.
+- **À chaque nouveau film** : l'ajouter avec sa date de sortie dans `FILMS` (`scripts/mcu.ts`), puis relancer le script (les films pas encore sortis sont ignorés).
+
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
 
 ## Ajouter un univers au mode Classique
@@ -147,7 +158,8 @@ npm run wiki:game-of-thrones -- --offline  # sans réseau, à partir du cache
 - [ ] Pharloom dans le mode Carte, répliques de Silksong (pas encore sur le wiki français)
 - [x] Harry Potter : Classique, Description, Quiz
 - [x] Game of Thrones : Classique, Description, Quiz
-- [ ] Autres univers : Outer Wilds, Clair Obscur, MCU
+- [x] MCU : Classique, Description, Quiz
+- [ ] Autres univers : Outer Wilds, Clair Obscur
 - [ ] Plus tard : comptes, classements, version anglaise
 
 ## Droits

@@ -19,6 +19,9 @@ import { hollowKnightCitation } from "./hollow-knight/citation";
 import { hollowKnightClassic } from "./hollow-knight/classique";
 import { hollowKnightQuiz } from "./hollow-knight/quiz";
 import { hollowKnightZoom } from "./hollow-knight/zoom";
+import { mcuClassic } from "./mcu/classique";
+import { mcuDescription } from "./mcu/description";
+import { mcuQuiz } from "./mcu/quiz";
 
 /** Le mode Zoom de Clash Royale n'apparaît que si les images des cartes ont été importées. */
 const crZoom = clashRoyaleZoom.entities.length >= 20 ? clashRoyaleZoom : undefined;
@@ -108,8 +111,12 @@ export const UNIVERSES: readonly Universe[] = [
     tagline: "Héros, vilains et films du MCU.",
     accent: "#ec4b4b",
     owner: "Marvel Studios",
-    modes: {},
-    planned: ["classique", "zoom", "citation", "quiz"],
+    sources: [{ label: "Wiki Univers Cinématographique Marvel", url: "https://marvel-cinematic-universe.fandom.com/fr", license: "CC BY-SA 3.0" }],
+    modes: { classique: true, description: true, quiz: true },
+    planned: ["classique", "description", "quiz", "zoom", "citation"],
+    classique: mcuClassic,
+    description: mcuDescription,
+    quiz: mcuQuiz,
   },
   {
     id: "game-of-thrones",
