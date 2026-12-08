@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import { PageSkeleton } from "@/components/PageSkeleton";
 import { getMode, type ModeId } from "@/modes";
 import { ClassicGame } from "@/modes/classic/ClassicGame";
+import { SilhouetteGame } from "@/modes/silhouette/SilhouetteGame";
 import { getUniverse, UNIVERSES } from "@/universes";
 
 type Params = PageProps<"/[universe]/[mode]">["params"];
@@ -45,6 +46,9 @@ async function ModeContent({ params }: { params: Params }) {
   let game: React.ReactNode = null;
   if (mode.id === "classique" && universe.classique) {
     game = <ClassicGame universeId={universe.id} universeName={universe.name} config={universe.classique} />;
+  }
+  if (mode.id === "silhouette" && universe.silhouette) {
+    game = <SilhouetteGame universeId={universe.id} universeName={universe.name} config={universe.silhouette} />;
   }
   if (!game) notFound();
 

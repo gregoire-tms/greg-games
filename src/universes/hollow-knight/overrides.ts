@@ -27,11 +27,15 @@ export interface Override {
    * Sans valeur, c'est le classement du script d'import qui s'applique (champ `hardcore` de wiki.json).
    */
   hardcore?: boolean;
+  /** false : pas de mode Silhouette pour ce personnage (image du wiki inutilisable : décor, comptoir…). */
+  silhouette?: false;
 }
 
 const WARRIOR_DREAM: Override = { addRoles: ["Esprit guerrier"] };
 /** PNJ « secondaires » pour le wiki, mais que tout joueur connaît. */
 const KNOWN: Override = { hardcore: false };
+/** Image du wiki prise dans un décor : la silhouette ne ressemble pas au personnage. */
+const NO_SILHOUETTE: Override = { silhouette: false };
 
 export const OVERRIDES: Record<string, Override> = {
   // — Jeux —
@@ -42,13 +46,13 @@ export const OVERRIDES: Record<string, Override> = {
   "zote-the-mighty": { zones: ["Various"] },
   "last-stag": { zones: ["Various"] },
   "bell-eater": { zones: ["Various"] }, // dans les Bellways
-  "the-hunter": { zones: ["Greenpath"] },
+  "the-hunter": { zones: ["Greenpath"], silhouette: false }, // dans son buisson
   "blue-child-joni": { zones: ["Howling Cliffs"], hardcore: false },
   "fluke-hermit": { zones: ["Royal Waterways"] },
   nymm: { zones: ["Dirtmouth"] },
   "the-traitors-child": { zones: ["Queen's Gardens"] },
   beastlings: { zones: ["Various"] }, // dans les Bellways
-  "conductor-ballador": { zones: ["High Halls"] },
+  "conductor-ballador": { zones: ["High Halls"], silhouette: false }, // sous une arche
   "flea-caravan": { zones: ["The Marrow", "Greymoor", "Blasted Steps", "Putrified Ducts"] },
   thistlewind: { zones: ["Resting Grounds"] }, // Clairière des Esprits
 
@@ -79,4 +83,12 @@ export const OVERRIDES: Record<string, Override> = {
   revek: KNOWN,
   pilby: KNOWN,
   eva: KNOWN,
+
+  // — Mode Silhouette : images du wiki prises dans un décor —
+  frey: NO_SILHOUETTE, // derrière un comptoir
+  "relic-seeker-lemm": NO_SILHOUETTE,
+  creige: NO_SILHOUETTE,
+  iselda: NO_SILHOUETTE,
+  pebb: NO_SILHOUETTE, // sur des rochers
+  skynx: NO_SILHOUETTE, // dans un halo noir
 };

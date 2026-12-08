@@ -1,7 +1,8 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { entityPool, validateClassicConfig } from "@/modes/classic/compare";
+import { validateClassicConfig } from "@/modes/classic/compare";
+import { entityPool } from "@/modes/shared/search";
 import { UNIVERSES } from ".";
 
 describe("univers", () => {
@@ -28,11 +29,26 @@ describe("univers", () => {
         expect(entityPool(classique.entities, false).length).toBeGreaterThanOrEqual(20);
       });
 
-      it(`${universe.name} : chaque image existe dans public/`, () => {
+      it(`${universe.name} : chaque image du mode Classique existe dans public/`, () => {
         const missing = classique.entities
           .filter((e) => e.image && !existsSync(join(process.cwd(), "public", e.image)))
           .map((e) => e.image);
         expect(missing).toEqual([]);
+      });
+    }
+
+    const silhouette = universe.silhouette;
+    if (silhouette) {
+      it(`${universe.name} : le mode Silhouette a assez de personnages et des ids uniques`, () => {
+        const ids = silhouette.entities.map((e) => e.id);
+        expect(new Set(ids).size).toBe(ids.length);
+        expect(entityPool(silhouette.entities, false).length).toBeGreaterThanOrEqual(20);
+      });
+
+      it(`${universe.name} : chaque silhouette existe dans public/ sans dévoiler la réponse`, () => {
+        const files = silhouette.entities.flatMap((e) => [e.silhouette, e.full, e.image ?? ""]).filter(Boolean);
+        expect(files.filter((f) => !existsSync(join(process.cwd(), "public", f)))).toEqual([]);
+        expect(silhouette.entities.filter((e) => e.silhouette.includes(e.id)).map((e) => e.id)).toEqual([]);
       });
     }
   }

@@ -2,24 +2,24 @@
 
 import { useId, useMemo, useRef, useState } from "react";
 import { Avatar } from "@/components/Avatar";
-import { normalize, searchEntities } from "./compare";
-import type { Entity } from "./types";
+import { normalize, searchEntities } from "./search";
+import type { GuessEntity } from "./types";
 
-interface Props {
-  entities: readonly Entity[];
+interface Props<E extends GuessEntity> {
+  entities: readonly E[];
   excludeIds: ReadonlySet<string>;
   entityLabel: string;
-  onSelect: (entity: Entity) => void;
+  onSelect: (entity: E) => void;
 }
 
 /** Le nom affiché + l'alias qui a matché, si c'est grâce à lui qu'on trouve l'entité. */
-function matchedAlias(entity: Entity, query: string): string | null {
+function matchedAlias(entity: GuessEntity, query: string): string | null {
   const q = normalize(query);
   if (!q || normalize(entity.name).includes(q)) return null;
   return entity.aliases?.find((a) => normalize(a).includes(q)) ?? null;
 }
 
-export function GuessInput({ entities, excludeIds, entityLabel, onSelect }: Props) {
+export function GuessInput<E extends GuessEntity>({ entities, excludeIds, entityLabel, onSelect }: Props<E>) {
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(0);
   const [open, setOpen] = useState(false);
@@ -29,7 +29,7 @@ export function GuessInput({ entities, excludeIds, entityLabel, onSelect }: Prop
   const results = useMemo(() => searchEntities(entities, query, excludeIds), [entities, query, excludeIds]);
   const showList = open && results.length > 0;
 
-  function choose(entity: Entity) {
+  function choose(entity: E) {
     onSelect(entity);
     setQuery("");
     setActive(0);

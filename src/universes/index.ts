@@ -1,6 +1,8 @@
 import type { ModeId } from "@/modes";
 import type { ClassicConfig } from "@/modes/classic/types";
+import type { SilhouetteConfig } from "@/modes/silhouette/types";
 import { hollowKnightClassic } from "./hollow-knight/classique";
+import { hollowKnightSilhouette } from "./hollow-knight/silhouette";
 
 export interface Universe {
   /** Utilisé dans l'URL : /hollow-knight */
@@ -18,6 +20,7 @@ export interface Universe {
   modes: Partial<Record<ModeId, true>>;
   planned: readonly ModeId[];
   classique?: ClassicConfig;
+  silhouette?: SilhouetteConfig;
 }
 
 export const UNIVERSES: readonly Universe[] = [
@@ -29,9 +32,10 @@ export const UNIVERSES: readonly Universe[] = [
     accent: "#a9c4e8",
     owner: "Team Cherry",
     sources: [{ label: "Hollow Knight Wiki", url: "https://hollowknight.wiki", license: "CC BY-SA 3.0" }],
-    modes: { classique: true },
-    planned: ["classique", "image", "citation", "carte", "quiz"],
+    modes: { classique: true, silhouette: true },
+    planned: ["classique", "silhouette", "citation", "carte", "quiz"],
     classique: hollowKnightClassic,
+    silhouette: hollowKnightSilhouette,
   },
   {
     id: "clash-royale",

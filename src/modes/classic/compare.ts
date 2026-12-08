@@ -7,6 +7,7 @@ import type {
   Entity,
   Verdict,
 } from "./types";
+import { normalize } from "@/modes/shared/search";
 
 function asList(value: AttributeValue): readonly string[] {
   return Array.isArray(value) ? value : [String(value)];
@@ -63,44 +64,6 @@ export function compareEntities(
     const { verdict, direction } = compareAttribute(def, g, target.attrs[def.key]);
     return { key: def.key, verdict, direction, display: formatValue(def, g), values: Array.isArray(g) ? g : [formatValue(def, g)] };
   });
-}
-
-/** Minuscules, sans accents ni ponctuation : « Zote le Puissant » → « zote le puissant ». */
-export function normalize(text: string): string {
-  return text
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim();
-}
-
-/** Les entités jouables : toutes en mode hardcore, sans les plus obscures sinon. */
-export function entityPool(entities: readonly Entity[], hardcore: boolean): readonly Entity[] {
-  return hardcore ? entities : entities.filter((e) => !e.hardcoreOnly);
-}
-
-/** Les entités dont le nom ou un alias contient la recherche, celles qui commencent par elle en premier. */
-export function searchEntities(
-  entities: readonly Entity[],
-  query: string,
-  excludeIds: ReadonlySet<string> = new Set(),
-  limit = 8,
-): Entity[] {
-  const q = normalize(query);
-  if (!q) return [];
-  const scored: { entity: Entity; score: number }[] = [];
-  for (const entity of entities) {
-    if (excludeIds.has(entity.id)) continue;
-    const names = [entity.name, ...(entity.aliases ?? [])].map(normalize);
-    if (names.some((n) => n.startsWith(q))) scored.push({ entity, score: 0 });
-    else if (names.some((n) => n.split(" ").some((w) => w.startsWith(q)))) scored.push({ entity, score: 1 });
-    else if (names.some((n) => n.includes(q))) scored.push({ entity, score: 2 });
-  }
-  return scored
-    .sort((a, b) => a.score - b.score || a.entity.name.localeCompare(b.entity.name, "fr"))
-    .slice(0, limit)
-    .map((s) => s.entity);
 }
 
 /** Liste les problèmes d'un jeu de données (utilisé par les tests). */

@@ -1,5 +1,5 @@
 /* eslint-disable @next/next/no-img-element -- petites vignettes locales, pas besoin de next/image ici */
-import type { Entity } from "@/modes/classic/types";
+import type { GuessEntity } from "@/modes/shared/types";
 
 function initials(name: string): string {
   const words = name.replace(/^(The|Le|La|Les)\s+/i, "").split(/\s+/);
@@ -9,7 +9,7 @@ function initials(name: string): string {
     .join("");
 }
 
-export function Avatar({ entity, size = 36 }: { entity: Entity; size?: number }) {
+export function Avatar({ entity, size = 36 }: { entity: GuessEntity; size?: number }) {
   const style = { width: size, height: size };
   if (entity.image) {
     return (

@@ -1,3 +1,5 @@
+import type { GuessEntity } from "@/modes/shared/types";
+
 /**
  * Mode « Classique » : le joueur propose un nom, et chaque attribut de sa
  * proposition est comparé à celui de la réponse (vert / orange / rouge + flèches).
@@ -26,17 +28,8 @@ export interface AttributeDef {
 
 export type AttributeValue = string | number | readonly string[];
 
-export interface Entity {
-  /** Identifiant stable (ne jamais le changer : il sert au défi du jour et aux sauvegardes). */
-  id: string;
-  name: string;
-  /** Autres noms acceptés dans la recherche (nom FR/EN, surnom…). */
-  aliases?: readonly string[];
+export interface Entity extends GuessEntity {
   attrs: Record<string, AttributeValue>;
-  /** Image optionnelle, chemin depuis /public (ex. "/universes/hollow-knight/hornet.webp"). */
-  image?: string;
-  /** Personnage obscur, générique ou anonyme : n'apparaît qu'en mode hardcore. */
-  hardcoreOnly?: boolean;
 }
 
 export interface ClassicConfig {

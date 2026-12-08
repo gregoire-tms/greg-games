@@ -5,14 +5,19 @@
  *   npm run wiki:hollow-knight -- --force → retélécharge toutes les images
  *
  * Résultat : src/universes/hollow-knight/wiki.json (relu et corrigé à la main
- * dans overrides.ts) et public/universes/hollow-knight/<id>.png.
+ * dans overrides.ts) et, dans public/universes/hollow-knight/ :
+ *   <id>.png                    vignette (recherche, tableau des essais)
+ *   silhouettes/<empreinte>.png silhouette du mode Silhouette (nom illisible : ne dévoile pas la réponse)
+ *   full/<id>.webp              la même image en couleurs, montrée en fin de partie
  */
+import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
 import { readdir, unlink, writeFile } from "node:fs/promises";
 import { extname, join } from "node:path";
 import {
   categoryMembers,
   download,
+  fetchBytes,
   guessGender,
   imageUrls,
   leadLinks,
@@ -24,6 +29,7 @@ import {
   type Gender,
   type Wiki,
 } from "./lib/mediawiki";
+import { makeSilhouette } from "./lib/silhouette";
 
 const WIKI: Wiki = { api: "https://hollowknight.wiki/mw/api.php" };
 const OUT_JSON = "src/universes/hollow-knight/wiki.json";
@@ -111,6 +117,8 @@ interface Entry {
   /** Réservé au mode hardcore, et pourquoi. */
   hardcore: string | null;
   image: string | null;
+  /** Mode Silhouette : null si le wiki n'a pas d'image détourée en pied. */
+  silhouette: { mask: string; full: string } | null;
 }
 
 const stripGame = (title: string) => title.replace(/ \((Hollow Knight|Silksong)\)$/, "");
@@ -245,6 +253,8 @@ async function main() {
   const enNames = new Map<string, number>();
   for (const d of drafts.values()) enNames.set(stripGame(d.base), (enNames.get(stripGame(d.base)) ?? 0) + 1);
   const imageFiles = new Map<string, string>();
+  /** Image principale de la page (en pied, détourée) : source des silhouettes. */
+  const silhouetteFiles = new Map<string, string>();
   for (const d of drafts.values()) {
     // Même nom dans les deux jeux (ex. Mask Maker) : on garde « (Silksong) » pour les distinguer.
     const ambiguous = (enNames.get(stripGame(d.base)) ?? 0) > 1;
@@ -299,6 +309,7 @@ async function main() {
     const file =
       index.icon.get(d.base) ?? [...d.titles].map((t) => (d.games.has("Hollow Knight") ? hkIndex : ssIndex).icon.get(t)).find(Boolean) ?? page?.pageImage;
     if (file) imageFiles.set(id, file);
+    if (page?.pageImage) silhouetteFiles.set(id, page.pageImage);
 
     entries.push({
       id,
@@ -316,6 +327,7 @@ async function main() {
       apparition,
       hardcore: hardcoreReason(d),
       image: null,
+      silhouette: null,
     });
   }
 
@@ -331,9 +343,39 @@ async function main() {
     entry.image = `${IMG_URL}/${entry.id}${ext}`;
   }
 
+  console.log(`Silhouettes : ${silhouetteFiles.size} à vérifier…`);
+  const rejected: string[] = [];
+  const sourceUrls = await imageUrls(WIKI, [...silhouetteFiles.values()], 400);
+  for (const entry of entries) {
+    const file = silhouetteFiles.get(entry.id);
+    const url = file ? sourceUrls.get(file) : undefined;
+    if (!url) continue;
+    // Nom illisible pour la silhouette : la réponse ne doit pas apparaître dans l'adresse de l'image.
+    const hash = createHash("sha256").update(`gg-silhouette:${entry.id}`).digest("hex").slice(0, 12);
+    const out = { mask: `silhouettes/${hash}.png`, full: `full/${entry.id}.webp` };
+    const dest = { mask: join(IMG_DIR, out.mask), full: join(IMG_DIR, out.full) };
+    if (FORCE || !existsSync(dest.mask) || !existsSync(dest.full)) {
+      const reason = await makeSilhouette(await fetchBytes(url), dest);
+      if (reason) {
+        rejected.push(`${entry.id} (${reason})`);
+        continue;
+      }
+    }
+    entry.silhouette = { mask: `${IMG_URL}/${out.mask}`, full: `${IMG_URL}/${out.full}` };
+  }
+
   // Supprime les images des personnages qui ne sont plus dans la liste.
-  const keep = new Set(entries.map((e) => e.image?.split("/").pop()));
-  for (const file of await readdir(IMG_DIR)) if (!keep.has(file)) await unlink(join(IMG_DIR, file));
+  const keep = new Set(
+    entries.flatMap((e) => [e.image, e.silhouette?.mask, e.silhouette?.full]).filter(Boolean).map((p) => p!.slice(IMG_URL.length + 1)),
+  );
+  for (const sub of ["", "silhouettes", "full"]) {
+    const dir = join(IMG_DIR, sub);
+    if (!existsSync(dir)) continue;
+    for (const file of await readdir(dir, { withFileTypes: true })) {
+      const rel = sub ? `${sub}/${file.name}` : file.name;
+      if (file.isFile() && !keep.has(rel)) await unlink(join(dir, file.name));
+    }
+  }
 
   entries.sort((a, b) => a.id.localeCompare(b.id));
   await writeFile(OUT_JSON, JSON.stringify(entries, null, 2) + "\n");
@@ -344,6 +386,10 @@ async function main() {
   missing("Sans zone", entries.filter((e) => e.zones.length === 0));
   missing("Genre inconnu", entries.filter((e) => e.gender === "Inconnu"));
   missing("Sans image", entries.filter((e) => !e.image));
+  missing("Sans silhouette", entries.filter((e) => !e.silhouette));
+  if (rejected.length) console.log(`
+Images refusées pour les silhouettes :
+  ${rejected.join(", ")}`);
   console.log(`
 Mode normal : ${entries.filter((e) => !e.hardcore).length} · mode hardcore : ${entries.length}`);
 }

@@ -136,12 +136,17 @@ export async function imageUrls(wiki: Wiki, files: readonly string[], size = 160
   return out;
 }
 
-export async function download(url: string, dest: string): Promise<void> {
+export async function fetchBytes(url: string): Promise<Buffer> {
   await sleep(100);
   const res = await fetch(url, { headers: { "User-Agent": USER_AGENT } });
   if (!res.ok) throw new Error(`HTTP ${res.status} en téléchargeant ${url}`);
+  return Buffer.from(await res.arrayBuffer());
+}
+
+export async function download(url: string, dest: string): Promise<void> {
+  const bytes = await fetchBytes(url);
   await mkdir(dirname(dest), { recursive: true });
-  await writeFile(dest, Buffer.from(await res.arrayBuffer()));
+  await writeFile(dest, bytes);
 }
 
 // ————— Lecture du wikitexte —————
