@@ -14,8 +14,14 @@
     "year": 2021,
     "target": "air-ground",
     "evolution": true,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/archer-queen.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/5409d192e32c.webp",
+      "focus": {
+        "x": 0.57,
+        "y": 0.357
+      }
+    },
     "description": "Elle est rapide, mortelle et insaisissable. Attention à ses carreaux d'arbalète et ne clignez pas trop des yeux : vous risqueriez de la rater !"
   },
   {
@@ -58,8 +64,14 @@
     "year": 2016,
     "target": "air-ground",
     "evolution": false,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/arrows.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/f103f1121370.webp",
+      "focus": {
+        "x": 0.57,
+        "y": 0.43
+      }
+    },
     "description": "Arrose de flèches une large zone, infligeant des dégâts à tous les ennemis touchés. Dégâts réduits sur les tours couronnées."
   },
   {
@@ -127,8 +139,14 @@
     "year": 2017,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/bandit.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/d3351eaaa5e1.webp",
+      "focus": {
+        "x": 0.57,
+        "y": 0.577
+      }
+    },
     "description": "La voleuse fonce sur sa cible et lui assène un coup très fort. Quand elle charge, elle ne peut pas être touchée. Son masque dissimule son identité... et lui donne beaucoup de classe !"
   },
   {
@@ -146,8 +164,14 @@
     "year": 2018,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/barbarian-barrel.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/a74a780c1bff.webp",
+      "focus": {
+        "x": 0.306,
+        "y": 0.503
+      }
+    },
     "description": "Il roule sur tout ce qui se trouve sur son passage en infligeant des dégâts, puis un barbare en sort quand il se brise. Comment s'est-il faufilé là-dedans ?"
   },
   {
@@ -284,8 +308,14 @@
     "year": 2017,
     "target": "buildings",
     "evolution": true,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/battle-ram.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/4cb41f64cb39.webp",
+      "focus": {
+        "x": 0.309,
+        "y": 0.503
+      }
+    },
     "description": "Deux barbares utilisant un tronc comme bélier pour charger le bâtiment le plus proche. Ils infligent des dégâts importants s'ils atteignent leur cible, puis attaquent l'épée à la main."
   },
   {
@@ -303,8 +333,14 @@
     "year": 2025,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/berserker.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/384db378a0a1.webp",
+      "focus": {
+        "x": 0.529,
+        "y": 0.577
+      }
+    },
     "description": null
   },
   {
@@ -322,8 +358,14 @@
     "year": 2016,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/bomb-tower.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/5337142f36a9.webp",
+      "focus": {
+        "x": 0.309,
+        "y": 0.76
+      }
+    },
     "description": "Bâtiment défensif équipé d'un bombardier. Inflige des dégâts de zone à tout ce qui est assez bête pour l'approcher."
   },
   {
@@ -341,8 +383,14 @@
     "year": 2016,
     "target": "ground",
     "evolution": true,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/bomber.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/d6bae281bea6.webp",
+      "focus": {
+        "x": 0.705,
+        "y": 0.466
+      }
+    },
     "description": "Petit squelette sans grande protection qui lance des bombes. Inflige des dégâts de zone capables d'anéantir une nuée d'ennemis."
   },
   {
@@ -385,8 +433,14 @@
     "year": 2016,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/bowler.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/5952d463606c.webp",
+      "focus": {
+        "x": 0.574,
+        "y": 0.614
+      }
+    },
     "description": "Ce gros bonhomme bleu apprécie les choses simples de la vie : l'élixir noir et le lancer de rochers. Ses énormes cailloux roulent sur leur cible, puis poursuivent leur course pour frapper toute autre cible sur leur chemin."
   },
   {
@@ -429,8 +483,14 @@
     "year": 2017,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/cannon-cart.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/e6ccf366d76e.webp",
+      "focus": {
+        "x": 0.482,
+        "y": 0.54
+      }
+    },
     "description": "Un canon sur roues ? Je parie qu'ils ne l'ont pas vu venir ! Il perd ses roues lorsque son bouclier est brisé."
   },
   {
@@ -448,8 +508,14 @@
     "year": 2016,
     "target": "air-ground",
     "evolution": false,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/clone.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/c5e5e49244f8.webp",
+      "focus": {
+        "x": 0.662,
+        "y": 0.394
+      }
+    },
     "description": "Copie toutes les troupes alliées de la zone cible. Les troupes clonées sont fragiles, mais tout aussi efficaces que les originales. N'affecte pas les bâtiments."
   },
   {
@@ -467,8 +533,14 @@
     "year": 2016,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/dark-prince.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/076146932239.webp",
+      "focus": {
+        "x": 0.353,
+        "y": 0.394
+      }
+    },
     "description": "Le prince ténébreux inflige des dégâts de zone et laisse son gourdin à pointes s'exprimer à sa place... parce que quand il parle, on a l'impression qu'il a un seau sur la tête."
   },
   {
@@ -486,8 +558,14 @@
     "year": 2017,
     "target": "air-ground",
     "evolution": true,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/dart-goblin.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/bd983d3c6e12.webp",
+      "focus": {
+        "x": 0.574,
+        "y": 0.283
+      }
+    },
     "description": "Court vite, tire loin et mâche du chewing-gum. Son secret pour souffler des fléchettes la bouche pleine de chewing-gum magique ? Des années de leçons de didgeridoo."
   },
   {
@@ -555,8 +633,14 @@
     "year": 2020,
     "target": "buildings",
     "evolution": true,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/electro-giant.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/391afa6cc768.webp",
+      "focus": {
+        "x": 0.529,
+        "y": 0.21
+      }
+    },
     "description": "Grâce à son Zap Pack dernier cri, l'électro-géant étourdit et inflige des dégâts aux ennemis qui s'approchent de trop près en les électrocutant.\n\nAttention, quiconque critique son style sera zappé."
   },
   {
@@ -712,8 +796,14 @@
     "year": 2016,
     "target": "air-ground",
     "evolution": false,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/fire-spirit.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/0b29c92cb2d8.webp",
+      "focus": {
+        "x": 0.617,
+        "y": 0.503
+      }
+    },
     "description": "L'esprit de feu nourrit une passion brûlante pour les câlins trop chaleureux. Ce serait adorable s'il ne mettait pas le feu à tout ce qu'il touche."
   },
   {
@@ -731,8 +821,14 @@
     "year": 2016,
     "target": "air-ground",
     "evolution": false,
-    "image": null,
-    "closeup": null,
+    "image": "/universes/clash-royale/cards/fireball.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/b69496d7d80a.webp",
+      "focus": {
+        "x": 0.309,
+        "y": 0.394
+      }
+    },
     "description": "Et bim, une boule de feu. Incinère une petite zone, infligeant des dégâts élevés. Dégâts réduits sur les tours couronnées."
   },
   {
