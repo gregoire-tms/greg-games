@@ -71,12 +71,17 @@ export const clashRoyaleClassic: ClassicConfig = {
   entityLabel: "carte",
   entityFeminine: true,
   attributes: [
-    { key: "elixir", label: "Élixir", type: "number" },
-    { key: "rarete", label: "Rareté", type: "ordinal", order: RARITIES },
-    { key: "type", label: "Type", type: "exact" },
-    { key: "cible", label: "Cible", type: "multi" },
-    { key: "arene", label: "Arène", type: "ordinal", order: ARENAS },
-    { key: "sortie", label: "Sortie", type: "number" },
+    { key: "elixir", label: "Élixir", type: "number", help: "ce que coûte la carte." },
+    { key: "rarete", label: "Rareté", type: "ordinal", order: RARITIES, help: "de Commune à Champion (↑ : plus rare)." },
+    { key: "type", label: "Type", type: "exact", help: "troupe, sort ou bâtiment." },
+    {
+      key: "cible",
+      label: "Cible",
+      type: "multi",
+      help: "ce que la carte attaque : le sol, les airs, ou seulement les bâtiments. « Aucune » : sorts sans dégâts et bâtiments qui n'attaquent pas (ils produisent des troupes ou de l'élixir). Orange : en partie la même cible.",
+    },
+    { key: "arene", label: "Arène", type: "ordinal", order: ARENAS, help: "l'arène où on débloque la carte (↑ : plus loin dans le jeu)." },
+    { key: "sortie", label: "Sortie", type: "number", help: "l'année où la carte est arrivée dans le jeu." },
   ],
   entities,
 };

@@ -104,6 +104,25 @@ export function GuessTable({
   );
 }
 
+/** Ce que veulent dire les colonnes (celles qui ont une explication). */
+export function AttributeHelp({ attributes }: { attributes: ClassicConfig["attributes"] }) {
+  const explained = attributes.filter((a) => a.help);
+  if (explained.length === 0) return null;
+  return (
+    <details className="mx-auto max-w-xl text-sm text-muted">
+      <summary className="cursor-pointer text-center hover:text-fg">Ce que veulent dire les colonnes</summary>
+      <dl className="mt-3 space-y-1.5 rounded-xl border border-line bg-card/60 p-4">
+        {explained.map((a) => (
+          <div key={a.key}>
+            <dt className="inline font-semibold text-fg">{a.label} : </dt>
+            <dd className="inline">{a.help}</dd>
+          </div>
+        ))}
+      </dl>
+    </details>
+  );
+}
+
 export function Legend() {
   const items = [
     { className: "bg-correct", label: "Juste" },

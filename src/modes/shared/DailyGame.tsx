@@ -13,6 +13,7 @@ import { ReportButton } from "./ReportButton";
 import { entityPool } from "./search";
 import { buildShareText } from "./share";
 import { currentStreak, EMPTY_STATS, recordWin, type Stats } from "./stats";
+import { useCopy } from "./useCopy";
 import type { GuessEntity } from "./types";
 
 /** Ce que voit un mode de la partie en cours, pour dessiner son plateau. */
@@ -187,7 +188,7 @@ function Round<E extends GuessEntity>({
   });
   const [free, setFree] = useState<GameState>(() => newFreeGame(pool));
   const [stats, setStats] = useState<Stats>(() => loadJSON(statsStorageKey, EMPTY_STATS));
-  const [copied, setCopied] = useState<"ok" | "error" | null>(null);
+  const [copied, copy] = useCopy();
 
   useEffect(() => saveJSON(dailyStorageKey, daily), [dailyStorageKey, daily]);
   useEffect(() => saveJSON(statsStorageKey, stats), [statsStorageKey, stats]);
@@ -217,23 +218,18 @@ function Round<E extends GuessEntity>({
     }
   }
 
-  async function share() {
-    const text = buildShareText({
-      universeName,
-      modeName: mode.name,
-      dayKey,
-      guessCount: guesses.length,
-      lines: shareLines(round),
-      url: window.location.href,
-      hardcore,
-    });
-    try {
-      await navigator.clipboard.writeText(text);
-      setCopied("ok");
-    } catch {
-      setCopied("error");
-    }
-    setTimeout(() => setCopied(null), 2500);
+  function share() {
+    return copy(
+      buildShareText({
+        universeName,
+        modeName: mode.name,
+        dayKey,
+        guessCount: guesses.length,
+        lines: shareLines(round),
+        url: window.location.href,
+        hardcore,
+      }),
+    );
   }
 
   const count = pool.length;

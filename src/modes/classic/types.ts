@@ -24,6 +24,8 @@ export interface AttributeDef {
   order?: readonly string[];
   /** Suffixe affiché après un nombre (ex. « élixir »). */
   unit?: string;
+  /** Ce que veut dire la colonne, si ce n'est pas évident (affiché sous le tableau). */
+  help?: string;
 }
 
 export type AttributeValue = string | number | readonly string[];

@@ -58,11 +58,17 @@ const entities: Entity[] = wiki.flatMap((entry): Entity[] => {
 export const hollowKnightClassic: ClassicConfig = {
   entityLabel: "personnage",
   attributes: [
-    { key: "jeux", label: "Jeu", type: "multi" },
-    { key: "roles", label: "Rôle", type: "multi" },
-    { key: "zones", label: "Zones", type: "multi" },
+    { key: "jeux", label: "Jeu", type: "multi", help: "Hollow Knight, Silksong, ou les deux." },
+    { key: "roles", label: "Rôle", type: "multi", help: "boss, marchand, maître du clou… (orange : au moins un rôle en commun)." },
+    { key: "zones", label: "Zones", type: "multi", help: "où on rencontre le personnage (orange : au moins une zone en commun)." },
     { key: "genre", label: "Genre", type: "exact" },
-    { key: "apparition", label: "Apparition", type: "ordinal", order: APPARITIONS },
+    {
+      key: "apparition",
+      label: "Apparition",
+      type: "ordinal",
+      order: APPARITIONS,
+      help: "le jeu ou la mise à jour gratuite où le personnage est apparu, dans l'ordre de sortie (Hollow Knight, ses 4 extensions, puis Silksong).",
+    },
   ],
   entities,
 };

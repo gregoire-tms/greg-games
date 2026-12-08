@@ -2,7 +2,7 @@
 
 import { DailyGame } from "@/modes/shared/DailyGame";
 import { compareEntities } from "./compare";
-import { GuessTable, Legend } from "./GuessTable";
+import { AttributeHelp, GuessTable, Legend } from "./GuessTable";
 import { classicShareLines } from "./share";
 import type { ClassicConfig } from "./types";
 
@@ -27,6 +27,7 @@ export function ClassicGame({
         <>
           <GuessTable config={config} guesses={guesses} target={target} />
           <Legend />
+          <AttributeHelp attributes={config.attributes} />
         </>
       )}
       shareLines={({ target, guesses }) => classicShareLines(guesses.map((g) => compareEntities(config, g, target)))}
