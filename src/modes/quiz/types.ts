@@ -6,7 +6,10 @@
  */
 
 export interface QuizQuestion {
-  /** Stable : sert au défi du jour et aux sauvegardes. */
+  /**
+   * Stable : sert au défi du jour et aux sauvegardes. De la forme « type:sujet »
+   * (« cout:knight ») : une partie mélange les types de questions.
+   */
   id: string;
   prompt: string;
   /** Une réplique affichée en grand. */

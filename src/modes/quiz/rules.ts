@@ -6,6 +6,9 @@ import type { QuizQuestion } from "./types";
 export const QUESTIONS = 10;
 
 /** Les choix dans l'ordre affiché : mélangés, mais toujours dans le même ordre pour une question. */
+/** Le type d'une question, d'après son id « type:sujet ». */
+export const questionType = (q: QuizQuestion) => q.id.split(":")[0];
+
 export function choicesOf(q: QuizQuestion): string[] {
   const all = [q.answer, ...q.wrong];
   // Des nombres (élixir, année…) : dans l'ordre, c'est plus lisible et ça ne dévoile rien.

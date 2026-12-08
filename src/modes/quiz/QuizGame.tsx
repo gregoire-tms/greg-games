@@ -8,7 +8,7 @@ import { SeriesEnd } from "@/modes/shared/SeriesEnd";
 import { buildShareText } from "@/modes/shared/share";
 import { useCopy } from "@/modes/shared/useCopy";
 import { quoted } from "@/modes/citation/reveal";
-import { choicesOf, isRight, QUESTIONS, quizShareLines, quizVerdict } from "./rules";
+import { choicesOf, isRight, QUESTIONS, questionType, quizShareLines, quizVerdict } from "./rules";
 import type { QuizConfig, QuizQuestion } from "./types";
 
 interface Props {
@@ -41,6 +41,7 @@ function Game({ universeId, universeName, config }: Props) {
     items: config.questions,
     count: QUESTIONS,
     score: (q, choice) => (isRight(q, choice) ? 1 : 0),
+    group: questionType,
   });
   const { tab, setTab, dayKey, list, answers, points, total, revealing, finished, index, item: question } = series;
   const [copied, copy] = useCopy();

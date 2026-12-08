@@ -91,6 +91,35 @@ export function pickDailySet<T>(items: readonly T[], salt: string, dayKey: strin
   return order.slice(position * count, position * count + count).map((i) => items[i]);
 }
 
+/**
+ * Tire `count` éléments variés, dans un ordre mélangé selon `seed` : au plus
+ * `cap` par groupe (type de question…), pour qu'un groupe très nombreux ne
+ * prenne pas toute la partie. S'il n'y a pas assez de groupes, la limite monte
+ * d'un cran jusqu'à en avoir assez.
+ */
+export function pickVaried<T>(
+  items: readonly T[],
+  groupOf: (item: T) => string,
+  seed: number,
+  count: number,
+  cap = Math.max(1, Math.floor(count / 5)),
+): T[] {
+  const order = seededShuffle(items, seed);
+  const wanted = Math.min(count, items.length);
+  const taken = new Set<T>();
+  const perGroup = new Map<string, number>();
+  for (let limit = cap; taken.size < wanted; limit++) {
+    for (const item of order) {
+      if (taken.size === wanted) break;
+      const n = perGroup.get(groupOf(item)) ?? 0;
+      if (taken.has(item) || n >= limit) continue;
+      taken.add(item);
+      perGroup.set(groupOf(item), n + 1);
+    }
+  }
+  return order.filter((item) => taken.has(item));
+}
+
 /** Millisecondes avant minuit à Paris (le prochain défi). */
 export function msUntilNextDay(date: Date = new Date()): number {
   const parts = new Intl.DateTimeFormat("en-GB", {

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { getDayKey, pickDailySet } from "@/lib/daily";
+import { getDayKey, hashString, pickDailySet, pickVaried } from "@/lib/daily";
 import { randomSample } from "@/lib/random";
 import { loadJSON, saveJSON } from "@/lib/storage";
 import type { Tab } from "./GameTabs";
@@ -38,6 +38,7 @@ export function useSeries<I extends { id: string }, A>({
   items,
   count,
   score,
+  group,
 }: {
   /** « univers:mode » : tirage du défi du jour et clés de sauvegarde. */
   salt: string;
@@ -46,6 +47,8 @@ export function useSeries<I extends { id: string }, A>({
   count: number;
   /** Points d'une réponse. */
   score: (item: I, answer: A) => number;
+  /** Si donné : des parties variées, avec peu d'éléments du même groupe (type de question…). */
+  group?: (item: I) => string;
 }) {
   const dailyKey = `gg:${salt}:daily`;
   const statsKey = `gg:${salt}:stats`;
@@ -58,9 +61,13 @@ export function useSeries<I extends { id: string }, A>({
     if (saved && saved.dayKey === dayKey && Array.isArray(saved.ids) && Array.isArray(saved.answers) && saved.ids.every((id) => byId.has(id))) {
       return saved;
     }
-    return { dayKey, ids: pickDailySet(items, salt, dayKey, count).map((i) => i.id), answers: [], shown: 0 };
+    const picked = group ? pickVaried(items, group, hashString(`${salt}:${dayKey}`), count) : pickDailySet(items, salt, dayKey, count);
+    return { dayKey, ids: picked.map((i) => i.id), answers: [], shown: 0 };
   });
-  const newFree = (): SeriesState<A> => ({ ids: randomSample(items, count).map((i) => i.id), answers: [], shown: 0 });
+  const newFree = (): SeriesState<A> => {
+    const picked = group ? pickVaried(items, group, Math.floor(Math.random() * 2 ** 32), count) : randomSample(items, count);
+    return { ids: picked.map((i) => i.id), answers: [], shown: 0 };
+  };
   const [free, setFree] = useState<SeriesState<A>>(newFree);
   const [stats, setStats] = useState<SeriesStats>(() => ({ ...EMPTY_SERIES_STATS, ...loadJSON(statsKey, EMPTY_SERIES_STATS) }));
 
