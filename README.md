@@ -148,6 +148,8 @@ npm run wiki:clair-obscur -- --offline  # sans réseau, à partir du cache
 
 **Outer Wilds** : le système solaire est petit, donc le Quiz est écrit à la main dans `src/universes/outer-wilds/quiz.ts`, avec les noms de la version française (Âtrebois, Cravité, Léviathe…) vérifiés sur le [Wiki Outer Wilds](https://outer-wilds.fandom.com/fr) français. Pas de mode Classique pour l'instant : les villageois d'Âtrebois auraient tous les mêmes attributs.
 
+- **Mode Description** : deviner un lieu (planète, station, lieu de l'Étranger…) d'après les premières phrases de sa page sur le wiki français. `npm run wiki:outer-wilds` met à jour `places.json` ; la liste des lieux est dans `scripts/outer-wilds.ts`.
+
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
 
 ## Ajouter un univers au mode Classique
@@ -168,11 +170,12 @@ npm run wiki:clair-obscur -- --offline  # sans réseau, à partir du cache
 - [x] Mode Carte (Hallownest)
 - [x] Mode Citation (répliques du wiki français)
 - [x] Mode Quiz (questions fabriquées à partir des données + culture générale)
-- [ ] Pharloom dans le mode Carte, répliques de Silksong (pas encore sur le wiki français)
+- [x] Répliques de Silksong dans le mode Citation (celles du wiki français)
+- [ ] Pharloom dans le mode Carte : hollowknight.wiki a maintenant une carte propre (« Silksong Full Map Clean.png ») et plus de 600 paires capture / extrait « Mapshot SS » ; il reste à généraliser `scripts/hollow-knight-carte.ts` et le mode Carte à plusieurs cartes
 - [x] Harry Potter : Classique, Description, Quiz
 - [x] Game of Thrones : Classique, Description, Quiz
 - [x] MCU : Classique, Description, Quiz
-- [x] Outer Wilds : Quiz
+- [x] Outer Wilds : Description (lieux), Quiz
 - [x] Clair Obscur : Classique (Nevrons), Description (Pictos), Quiz
 - [ ] Plus de modes : Citation (Clair Obscur, Outer Wilds), Zoom (dès qu'on a des images)
 - [ ] Plus tard : comptes, classements, version anglaise

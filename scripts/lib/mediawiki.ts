@@ -296,7 +296,7 @@ export function plainText(text: string): string {
   let out = text.replace(/<!--[\s\S]*?-->/g, "").replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g, "");
   for (let i = 0; i < 5; i++) out = out.replace(/\{\{[^{}]*\}\}/g, "");
   return out
-    .replace(/\[\[(?:File|Image|Category):[^\]]*\]\]/gi, "")
+    .replace(/\[\[(?:File|Image|Category|Fichier|Catégorie):[^\]]*\]\]/gi, "")
     .replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1")
     .replace(/<[^>]+>/g, "")
     .replace(/'{2,}/g, "");

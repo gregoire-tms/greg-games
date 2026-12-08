@@ -25,6 +25,7 @@ import { hollowKnightZoom } from "./hollow-knight/zoom";
 import { mcuClassic } from "./mcu/classique";
 import { mcuDescription } from "./mcu/description";
 import { mcuQuiz } from "./mcu/quiz";
+import { outerWildsDescription } from "./outer-wilds/description";
 import { outerWildsQuiz } from "./outer-wilds/quiz";
 
 /** Le mode Zoom de Clash Royale n'apparaît que si les images des cartes ont été importées. */
@@ -96,8 +97,9 @@ export const UNIVERSES: readonly Universe[] = [
     accent: "#f0884a",
     owner: "Mobius Digital",
     sources: [{ label: "Wiki Outer Wilds", url: "https://outer-wilds.fandom.com/fr", license: "CC BY-SA 3.0" }],
-    modes: { quiz: true },
-    planned: ["quiz", "classique", "carte"],
+    modes: { description: true, quiz: true },
+    planned: ["description", "quiz", "classique", "carte"],
+    description: outerWildsDescription,
     quiz: outerWildsQuiz,
   },
   {

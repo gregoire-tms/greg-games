@@ -1,0 +1,309 @@
+[
+  {
+    "id": "soleil",
+    "wiki": "Le Soleil",
+    "name": "Le Soleil",
+    "type": "Étoile",
+    "echoes": false,
+    "lead": [
+      "Le Soleil est le centre du système solaire et le corps céleste autour duquel tous les autres objets astronomiques orbitent."
+    ]
+  },
+  {
+    "id": "sablieres",
+    "wiki": "Les Sablières",
+    "name": "Les Sablières",
+    "type": "Planète",
+    "echoes": false,
+    "lead": [
+      "Les Sablières sont un système binaire de planètes, orbitant l'une autour de l'autre.",
+      "La Sablière Rouge est en grande partie un désert rocheux, divisé en deux moitiés par un large canyon situé sur l'équateur, et la Sablière Noire est presque entièrement faite de sable, qui recouvre un noyau noir et rocheux.",
+      "Les deux planètes orbitent très près du Soleil.",
+      "L'attraction gravitationnelle des deux planètes entre elles varie, résultant en un phénomène naturel où le sable passe de l'une à l'autre en vingt minutes environ, créant l'effet de sablier."
+    ]
+  },
+  {
+    "id": "atrebois",
+    "wiki": "Âtrebois",
+    "name": "Âtrebois",
+    "type": "Planète",
+    "echoes": false,
+    "lead": [
+      "Âtrebois est la planète natale des Âtriens et la planète où le joueur entame son voyage.",
+      "Sa composition est principalement rocheuse, et elle est agrémentée de forêts, de montagnes et de cascades.",
+      "La surface a peu de variations en dehors des plaines vertes, des montagnes et des larges cratères, dont l'un forme l'emplacement du village."
+    ]
+  },
+  {
+    "id": "rocaille",
+    "wiki": "La Rocaille",
+    "name": "La Rocaille",
+    "type": "Lune",
+    "echoes": false,
+    "lead": [
+      "La Rocaille est le seul satellite naturel d'Âtrebois.",
+      "Elle est quasiment stérile et possède un terrain assez plat, sauf une zone parsemée de cratères.",
+      "Il y a quelques cratères larges où le joueur peut trouver quelques informations, mais également le premier Traceur Oculaire de l'Œil trouvable dans le jeu.",
+      "A proximité sont également présentes les premières mentions de l'Œil de l'Univers dans les textes Nomai."
+    ]
+  },
+  {
+    "id": "cravite",
+    "wiki": "Cravité",
+    "name": "Cravité",
+    "type": "Planète",
+    "echoes": false,
+    "lead": [
+      "Cravité est la troisième planète sur les six qui constituent le système solaire de Outer Wilds.",
+      "Elle est caractérisée par une croûte fragile et rocheuse, entourant un grand trou noir faisant office de noyau.",
+      "Des bombardements réguliers provenant du satellite de la planète entraînent la croûte à se briser petit à petit tout au long de la boucle, les morceaux tombant dans le trou noir.",
+      "Cravité abrite de nombreuses structures Nomai, à la fois au-dessus et en-dessous de la surface, incluant l'énorme Cité Suspendue, la Tour du Savoir Quantique, l'Observatoire Sud, un Canon Gravitationnel, et la Forge du trou noir utilisée par les Nomai pour fabriquer les générateurs de distorsion nécessaires au Projet Sablière Noire."
+    ]
+  },
+  {
+    "id": "lanterne",
+    "wiki": "La Lanterne",
+    "name": "La Lanterne",
+    "type": "Lune",
+    "echoes": false,
+    "lead": [
+      "La Lanterne est une lune assez petite mais volcanique qui orbite autour de Cravité."
+    ]
+  },
+  {
+    "id": "leviathe",
+    "wiki": "Léviathe",
+    "name": "Léviathe",
+    "type": "Planète",
+    "echoes": false,
+    "lead": [
+      "Léviathe est une planète semblable à une géante gazeuse, constituée de différentes couches de fluides et de cinq petites îles à la surface.",
+      "En plus d'une météo agitée et d'une atmosphère dense, d'énormes cyclones se forment et voyagent à la surface de l'eau.",
+      "La planète possède également un noyau de corail, entouré d'un fluide très dense."
+    ]
+  },
+  {
+    "id": "sombronces",
+    "wiki": "Sombronces",
+    "name": "Sombronces",
+    "type": "Planète",
+    "echoes": false,
+    "lead": [
+      "Sombronces est un énorme réseau de ronces tordues et de passages de téléportation.",
+      "C'est le résidu d'une cinquième planète, infectée et envahie il y a longtemps par la croissance d'une plante capable de déformer l'espace.",
+      "Elle est la seule planète hébergeant une faune hostile, les Cœlacanthes.",
+      "Elle est la planète la plus éloignée du soleil."
+    ]
+  },
+  {
+    "id": "intrus",
+    "wiki": "L'Intrus",
+    "name": "L'Intrus",
+    "type": "Comète",
+    "echoes": false,
+    "lead": [
+      "L'Intrus est une comète effectuant une orbite elliptique autour du Soleil.",
+      "Il est relativement petit, mais il est assez simple d'atterrir dessus.",
+      "Dû au manque de gravité à l'intérieur de l'Intrus, il est recommandé de l'explorer lorsqu'il se situe à l'aphélie de son ellipse, le point le plus éloigné du Soleil sur son orbite, afin d'éviter d'être attiré par l'attraction du Soleil.",
+      "C'est l'objet céleste le plus récent dans le système solaire, et est également à l'origine de la Matière Fantôme répandue dans le système."
+    ]
+  },
+  {
+    "id": "lune-quantique",
+    "wiki": "Lune quantique",
+    "name": "La Lune quantique",
+    "type": "Lune",
+    "echoes": false,
+    "lead": [
+      "La Lune quantique est un objet céleste en état de superposition quantique permanent.",
+      "Elle existe en orbite autour de six grand corps astraux différents à la fois, jusqu'à ce qu'elle soit observée par un observateur conscient."
+    ]
+  },
+  {
+    "id": "oeil-de-l-univers",
+    "wiki": "Œil de l 'Univers",
+    "name": "L'Œil de l'Univers",
+    "type": "Mystère",
+    "echoes": false,
+    "lead": [
+      "L'Œil de l'Univers est un astre plus vieux que l'univers, se situant sur une orbite lointaine autour du Soleil.",
+      "En apprendre plus sur l'Œil de l'Univers et découvrir les informations et l'équipement nécessaire pour l'atteindre représentent le but premier du jeu."
+    ]
+  },
+  {
+    "id": "station-solaire",
+    "wiki": "Station solaire",
+    "name": "La Station solaire",
+    "type": "Construction",
+    "echoes": false,
+    "lead": [
+      "La station solaire est une ancienne station Nomai située sur une orbite très proche du Soleil, et par conséquent qui orbite à une vitesse élevée pour ne pas y tomber."
+    ]
+  },
+  {
+    "id": "station-du-trou-blanc",
+    "wiki": "Station du trou blanc",
+    "name": "La Station du trou blanc",
+    "type": "Construction",
+    "echoes": false,
+    "lead": [
+      "La station du trou blanc est une station spatiale immobile située près du trou blanc lié au trou noir de Cravité.",
+      "Elle a été conçue afin de ramener à la surface de Cravité les personnes qui sont tombées dans le trou noir, grâce à sa plateforme de distorsion.",
+      "La station est composée de deux étages : l'étage où se situe la plateforme de distorsion ainsi que quelques écrits Nomai, et l'étage inférieur comprenant les contrôles de la station pour lancer ou arrêter sa rotation sur elle-même.",
+      "Après avoir commencé sa rotation, la tour se retrouve forcément alignée avec Cravité, ce qui active la plateforme."
+    ]
+  },
+  {
+    "id": "lance-sonde-orbital",
+    "wiki": "Lance-sonde orbital",
+    "name": "Le Lance-sonde orbital",
+    "type": "Construction",
+    "echoes": false,
+    "lead": [
+      "Le Lance-sonde Orbital est un énorme satellite artificiel Nomai en orbite autour de Léviathe.",
+      "Il a été créé pour lancer une sonde depuis cette orbite, à très grande vitesse.",
+      "Le Lance-sonde tire au début de chaque boucle dans une direction aléatoire et est détruit, mais la plupart de ses morceaux restent en orbite autour de Léviathe."
+    ]
+  },
+  {
+    "id": "projet-sabliere-noire",
+    "wiki": "Projet Sablière Noire",
+    "name": "Le Projet Sablière Noire",
+    "type": "Construction",
+    "echoes": false,
+    "lead": [
+      "Le Projet Sablière Noire est un dispositif construit par les Nomai, situé au cœur même de la Sablière Noire.",
+      "Le dispositif est entièrement fonctionnel et est alimenté par un Générateur de Distorsion Avancé.",
+      "Il est révélé que le dispositif est à l'origine de la boucle temporelle dans laquelle se trouve le joueur.",
+      "Lorsque le Soleil explose en supernova, le Projet Sablière Noire s'active et envoie les souvenirs du personnage du joueur 22 minutes dans le passé."
+    ]
+  },
+  {
+    "id": "vaisseau",
+    "wiki": "Vaisseau",
+    "name": "Le Vaisseau",
+    "type": "Construction",
+    "echoes": false,
+    "lead": [
+      "Le Vaisseau, connu aussi sous le nom de Vaisseau d'Escall, est un ancien vaisseau spatial Nomai capable de voyager entre les galaxies par distorsion, et qui a permis l'arrivée des Nomai dans le système solaire.",
+      "Il s'est crashé dans Sombronces en voyageant à la poursuite du signal de l'OEil de l'Univers.",
+      "Des informations concernant le Vaisseau sont éparpillées dans le système solaire, dans les ruines Nomai et les Capsules de sauvetage."
+    ]
+  },
+  {
+    "id": "observatoire",
+    "wiki": "Observatoire",
+    "name": "L'Observatoire",
+    "type": "Construction",
+    "echoes": false,
+    "lead": [
+      "L'Observatoire est un lieu de recherche scientifique servant également de musée et appartenant au Village d'Âtrebois.",
+      "Il contient de nombreux artéfacts liés à l'espace.",
+      "Le joueur est obligé d'y passer au début du jeu pour récupérer les codes de lancement."
+    ]
+  },
+  {
+    "id": "etranger",
+    "wiki": "L'Étranger",
+    "name": "L'Étranger",
+    "type": "Construction",
+    "echoes": true,
+    "lead": [
+      "L'Étranger est un grand vaisseau en forme d'anneau rotatif dissimulé dans le système solaire, abritant le contenu du DLC \"Echoes of the Eye\".",
+      "Il a été construit par les Étrangers, une espèce antérieure aux Nomaï.",
+      "La seule façon de le trouver initialement est de le voir éclipser le Soleil depuis un angle précis."
+    ]
+  },
+  {
+    "id": "plaines-fluviales",
+    "wiki": "Plaines Fluviales",
+    "name": "Les Plaines Fluviales",
+    "type": "Lieu de l'Étranger",
+    "echoes": true,
+    "lead": [
+      "Les Plaines Fluviales est un lieu situé sur l'Étranger.",
+      "C'est un endroit au niveau assez bas par rapport au niveau de l'eau sur l'Étranger et il est situé près de l'entrée."
+    ]
+  },
+  {
+    "id": "gorge-cachee",
+    "wiki": "Gorge Cachée",
+    "name": "La Gorge Cachée",
+    "type": "Lieu de l'Étranger",
+    "echoes": true,
+    "lead": [
+      "La Gorge Cachée est un lieu situé sur l'Étranger.",
+      "C'est une gorge qui suit une déviation vers la droite de la rivière par rapport à son flot principal, nécessitant de piloter le radeau pour naviguer sans se laisser mener par le courant."
+    ]
+  },
+  {
+    "id": "reservoir",
+    "wiki": "Réservoir",
+    "name": "Le Réservoir",
+    "type": "Lieu de l'Étranger",
+    "echoes": true,
+    "lead": [
+      "Le Réservoir est un lieu situé dans l'Étranger.",
+      "Il s'agit d'une énorme réserve d'eau retenue par le Barrage.",
+      "Des bâtiments en bois ont été bâtis sur chaque rive."
+    ]
+  },
+  {
+    "id": "iles-cendrees",
+    "wiki": "Îles Cendrées",
+    "name": "Les Îles Cendrées",
+    "type": "Lieu de l'Étranger",
+    "echoes": true,
+    "lead": [
+      "Les Îles Cendrées est un lieu situé sur l'Étranger.",
+      "C'est un endroit principalement aquatique constitué de quelques îles rocheuses connectées à des bâtiments sur pilotis."
+    ]
+  },
+  {
+    "id": "crique-etoilee",
+    "wiki": "Crique Étoilée",
+    "name": "La Crique Étoilée",
+    "type": "Monde des rêves",
+    "echoes": true,
+    "lead": [
+      "La Crique Étoilée est un endroit lié à l'Étranger, situé dans le monde des rêves.",
+      "C'est une zone résidentielle constituée d'un lac, de maisons en bois sur pilotis, de deux caves et d'une alarme au centre entourée de bougies et gardant un escalier descendant en colimaçon.",
+      "Elle est accessible depuis la zone des Îles Cendrées sur l'Étranger."
+    ]
+  },
+  {
+    "id": "foret-nebuleuse",
+    "wiki": "Forêt Nébuleuse",
+    "name": "La Forêt Nébuleuse",
+    "type": "Monde des rêves",
+    "echoes": true,
+    "lead": [
+      "La Forêt Nébuleuse est un endroit lié à l'Étranger, situé dans le monde des rêves.",
+      "C'est un endroit sombre à mi-chemin entre le marais et la forêt, composé de plusieurs îles, de petites maisonnettes en bois et d'un plus grand chalet.",
+      "La Forêt est accessible depuis la zone des Plaines Fluviales sur l'Étranger."
+    ]
+  },
+  {
+    "id": "canyon-infini",
+    "wiki": "Canyon Infini",
+    "name": "Le Canyon Infini",
+    "type": "Monde des rêves",
+    "echoes": true,
+    "lead": [
+      "Le Canyon Infini est un endroit lié à l'Étranger, situé dans le monde des rêves.",
+      "C'est une zone qui s'étend sur les deux côtés d'un large canyon traversé par une rivière et dont l'un des côtés supporte notamment un grand manoir en bois éclairé de bougies et de lanternes.",
+      "Elle est accessible depuis la zone de la Gorge Cachée sur l'Étranger."
+    ]
+  },
+  {
+    "id": "lac-souterrain",
+    "wiki": "Lac souterrain",
+    "name": "Le Lac souterrain",
+    "type": "Monde des rêves",
+    "echoes": true,
+    "lead": [
+      "Le Lac Souterrain est un endroit lié à l'Étranger, situé dans le monde des rêves.",
+      "Il s'agit d'une grande grotte dans laquelle se situe un lac particulier ainsi que quatre points d'intérêt, dont le Coffre Scellé."
+    ]
+  }
+]

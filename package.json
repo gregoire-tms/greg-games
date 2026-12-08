@@ -17,7 +17,8 @@
     "wiki:harry-potter": "tsx scripts/harry-potter.ts",
     "wiki:game-of-thrones": "tsx scripts/game-of-thrones.ts",
     "wiki:mcu": "tsx scripts/mcu.ts",
-    "wiki:clair-obscur": "tsx scripts/clair-obscur.ts"
+    "wiki:clair-obscur": "tsx scripts/clair-obscur.ts",
+    "wiki:outer-wilds": "tsx scripts/outer-wilds.ts"
   },
   "dependencies": {
     "next": "16.5.1",
