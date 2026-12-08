@@ -24,9 +24,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/aged-pilgrim.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/86d5c83a395d.png",
-      "full": "/universes/hollow-knight/full/aged-pilgrim.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/f849eb472100.webp",
+      "focus": {
+        "x": 0.411,
+        "y": 0.587
+      }
     }
   },
   {
@@ -54,9 +57,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/alchemist-zylotol.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/5e52d4a6aa31.png",
-      "full": "/universes/hollow-knight/full/alchemist-zylotol.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/f767088c3770.webp",
+      "focus": {
+        "x": 0.293,
+        "y": 0.23
+      }
     }
   },
   {
@@ -84,9 +90,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/ballow.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/0f309c1a1d59.png",
-      "full": "/universes/hollow-knight/full/ballow.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/41f32f22b3b1.webp",
+      "focus": {
+        "x": 0.601,
+        "y": 0.77
+      }
     }
   },
   {
@@ -114,9 +123,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/bardoon.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a94d9aae611e.png",
-      "full": "/universes/hollow-knight/full/bardoon.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/581c735b8ced.webp",
+      "focus": {
+        "x": 0.147,
+        "y": 0.709
+      }
     }
   },
   {
@@ -144,7 +156,7 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/bay-hermit-crab.png",
-    "silhouette": null
+    "closeup": null
   },
   {
     "id": "beastlings",
@@ -166,9 +178,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/beastlings.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/acae2590d9e1.png",
-      "full": "/universes/hollow-knight/full/beastlings.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/4fde291e0eba.webp",
+      "focus": {
+        "x": 0.477,
+        "y": 0.251
+      }
     }
   },
   {
@@ -197,9 +212,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/bell-beast.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a6acb3798e6b.png",
-      "full": "/universes/hollow-knight/full/bell-beast.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/d38d2a5f9c42.webp",
+      "focus": {
+        "x": 0.11,
+        "y": 0.371
+      }
     }
   },
   {
@@ -222,9 +240,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/bell-eater.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/0cf915dbe054.png",
-      "full": "/universes/hollow-knight/full/bell-eater.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/43c637877c5d.webp",
+      "focus": {
+        "x": 0.405,
+        "y": 0.403
+      }
     }
   },
   {
@@ -252,9 +273,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/bell-hermit.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/ac953f151bf6.png",
-      "full": "/universes/hollow-knight/full/bell-hermit.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/d99bae0f9028.webp",
+      "focus": {
+        "x": 0.428,
+        "y": 0.623
+      }
     }
   },
   {
@@ -277,9 +301,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/blue-child-joni.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/277b973bd8be.png",
-      "full": "/universes/hollow-knight/full/blue-child-joni.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/3d552747c50e.webp",
+      "focus": {
+        "x": 0.46,
+        "y": 0.55
+      }
     }
   },
   {
@@ -311,9 +338,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/bretta.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/40286c668f88.png",
-      "full": "/universes/hollow-knight/full/bretta.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/bc16772face2.webp",
+      "focus": {
+        "x": 0.248,
+        "y": 0.77
+      }
     }
   },
   {
@@ -341,9 +371,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/broken-vessel.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/08d53d94ab33.png",
-      "full": "/universes/hollow-knight/full/broken-vessel.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/e8953457f636.webp",
+      "focus": {
+        "x": 0.623,
+        "y": 0.466
+      }
     }
   },
   {
@@ -375,9 +408,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/brooding-mawlek.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/f27964062787.png",
-      "full": "/universes/hollow-knight/full/brooding-mawlek.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/562bee6787c1.webp",
+      "focus": {
+        "x": 0.44,
+        "y": 0.208
+      }
     }
   },
   {
@@ -405,9 +441,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/broodling.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/b8b10c7002eb.png",
-      "full": "/universes/hollow-knight/full/broodling.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/bd1fdbf55be0.webp",
+      "focus": {
+        "x": 0.49,
+        "y": 0.367
+      }
     }
   },
   {
@@ -435,9 +474,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/broodmother.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/aafe2b539d1b.png",
-      "full": "/universes/hollow-knight/full/broodmother.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/3e04d03b2f77.webp",
+      "focus": {
+        "x": 0.436,
+        "y": 0.183
+      }
     }
   },
   {
@@ -473,9 +515,12 @@
     "apparition": "The Grimm Troupe",
     "hardcore": null,
     "image": "/universes/hollow-knight/brumm.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/ab7e9b9602c1.png",
-      "full": "/universes/hollow-knight/full/brumm.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/a6929781e986.webp",
+      "focus": {
+        "x": 0.867,
+        "y": 0.623
+      }
     }
   },
   {
@@ -511,9 +556,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/caretaker.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/704aa38a129c.png",
-      "full": "/universes/hollow-knight/full/caretaker.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ba2f175fa99e.webp",
+      "focus": {
+        "x": 0.44,
+        "y": 0.258
+      }
     }
   },
   {
@@ -545,9 +593,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/chapel-maid.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/06de34c2ba7c.png",
-      "full": "/universes/hollow-knight/full/chapel-maid.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/9e2ecfef11b3.webp",
+      "focus": {
+        "x": 0.257,
+        "y": 0.35
+      }
     }
   },
   {
@@ -575,7 +626,7 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/charm-lover-salubra.png",
-    "silhouette": null
+    "closeup": null
   },
   {
     "id": "cloth",
@@ -618,9 +669,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/cloth.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/1ef9b99251a4.png",
-      "full": "/universes/hollow-knight/full/cloth.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/48d66f38e847.webp",
+      "focus": {
+        "x": 0.55,
+        "y": 0.668
+      }
     }
   },
   {
@@ -648,9 +702,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/clover-dancers.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/54adbc49e9d3.png",
-      "full": "/universes/hollow-knight/full/clover-dancers.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/4e66613bc554.webp",
+      "focus": {
+        "x": 0.228,
+        "y": 0.293
+      }
     }
   },
   {
@@ -678,9 +735,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/cogwork-dancers.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/9393c8dbf6c5.png",
-      "full": "/universes/hollow-knight/full/cogwork-dancers.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/fed223ca4a41.webp",
+      "focus": {
+        "x": 0.811,
+        "y": 0.183
+      }
     }
   },
   {
@@ -708,9 +768,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/cogwork-statues.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/13022288aed2.png",
-      "full": "/universes/hollow-knight/full/cogwork-statues.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/2af7dd07db3b.webp",
+      "focus": {
+        "x": 0.676,
+        "y": 0.403
+      }
     }
   },
   {
@@ -733,9 +796,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/conductor-ballador.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/2b4efba70d72.png",
-      "full": "/universes/hollow-knight/full/conductor-ballador.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ed45b8836d77.webp",
+      "focus": {
+        "x": 0.367,
+        "y": 0.252
+      }
     }
   },
   {
@@ -763,9 +829,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/confessor-jiji.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/3075f2b3800b.png",
-      "full": "/universes/hollow-knight/full/confessor-jiji.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/53d6b3a6ec69.webp",
+      "focus": {
+        "x": 0.451,
+        "y": 0.697
+      }
     }
   },
   {
@@ -801,9 +870,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/cornifer.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/ce6446ef228f.png",
-      "full": "/universes/hollow-knight/full/cornifer.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/32510c6fd80a.webp",
+      "focus": {
+        "x": 0.733,
+        "y": 0.776
+      }
     }
   },
   {
@@ -831,9 +903,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/couriers-tipp-and-pill.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/d526ecd3a702.png",
-      "full": "/universes/hollow-knight/full/couriers-tipp-and-pill.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/38d06a9010bd.webp",
+      "focus": {
+        "x": 0.33,
+        "y": 0.587
+      }
     }
   },
   {
@@ -861,9 +936,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/crawfather.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/210d3fbd0abd.png",
-      "full": "/universes/hollow-knight/full/crawfather.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/f75b122016ba.webp",
+      "focus": {
+        "x": 0.513,
+        "y": 0.372
+      }
     }
   },
   {
@@ -891,9 +969,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/creige.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a03d02436c52.png",
-      "full": "/universes/hollow-knight/full/creige.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/02f6aa60b5c4.webp",
+      "focus": {
+        "x": 0.293,
+        "y": 0.322
+      }
     }
   },
   {
@@ -921,9 +1002,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/crull-and-benjin.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/7905b8627e90.png",
-      "full": "/universes/hollow-knight/full/crull-and-benjin.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/01eb7b963e21.webp",
+      "focus": {
+        "x": 0.44,
+        "y": 0.643
+      }
     }
   },
   {
@@ -951,9 +1035,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/crust-king-khann.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/ef4bfe4ceaa5.png",
-      "full": "/universes/hollow-knight/full/crust-king-khann.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/45b9b3980afd.webp",
+      "focus": {
+        "x": 0.546,
+        "y": 0.623
+      }
     }
   },
   {
@@ -981,9 +1068,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/crystal-guardian.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/2f6f287f6b4c.png",
-      "full": "/universes/hollow-knight/full/crystal-guardian.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/b24c2aefbba2.webp",
+      "focus": {
+        "x": 0.804,
+        "y": 0.587
+      }
     }
   },
   {
@@ -1011,9 +1101,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/dejected-pilgrim.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/225f57b6bd61.png",
-      "full": "/universes/hollow-knight/full/dejected-pilgrim.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/168bea2cc18a.webp",
+      "focus": {
+        "x": 0.157,
+        "y": 0.293
+      }
     }
   },
   {
@@ -1041,9 +1134,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/disgraced-chef-lugoli.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/b7ada9f47af0.png",
-      "full": "/universes/hollow-knight/full/disgraced-chef-lugoli.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ad77bbdcc0cf.webp",
+      "focus": {
+        "x": 0.623,
+        "y": 0.484
+      }
     }
   },
   {
@@ -1071,9 +1167,12 @@
     "apparition": "The Grimm Troupe",
     "hardcore": null,
     "image": "/universes/hollow-knight/divine.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/0dfa934b47de.png",
-      "full": "/universes/hollow-knight/full/divine.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/340a1ab63bec.webp",
+      "focus": {
+        "x": 0.733,
+        "y": 0.762
+      }
     }
   },
   {
@@ -1102,9 +1201,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/dung-defender.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/1d28cdf6dce9.png",
-      "full": "/universes/hollow-knight/full/dung-defender.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/2180e7d4e2d9.webp",
+      "focus": {
+        "x": 0.77,
+        "y": 0.648
+      }
     }
   },
   {
@@ -1132,9 +1234,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/elder-hu.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/d1164f30a6af.png",
-      "full": "/universes/hollow-knight/full/elder-hu.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/375691cfc6c5.webp",
+      "focus": {
+        "x": 0.66,
+        "y": 0.225
+      }
     }
   },
   {
@@ -1162,9 +1267,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/elderbug.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/afa3c5b880fc.png",
-      "full": "/universes/hollow-knight/full/elderbug.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/58934e85e611.webp",
+      "focus": {
+        "x": 0.5,
+        "y": 0.44
+      }
     }
   },
   {
@@ -1192,9 +1300,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/eternal-emilitia.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c3d27d8cc939.png",
-      "full": "/universes/hollow-knight/full/eternal-emilitia.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/d6d0813854b8.webp",
+      "focus": {
+        "x": 0.433,
+        "y": 0.367
+      }
     }
   },
   {
@@ -1222,9 +1333,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/eva.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/0d4efe07a0db.png",
-      "full": "/universes/hollow-knight/full/eva.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/c0b006bb79cb.webp",
+      "focus": {
+        "x": 0.759,
+        "y": 0.477
+      }
     }
   },
   {
@@ -1252,9 +1366,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/exhausted-pilgrim.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/3082b244a3f7.png",
-      "full": "/universes/hollow-knight/full/exhausted-pilgrim.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/710395c7e0e0.webp",
+      "focus": {
+        "x": 0.3,
+        "y": 0.587
+      }
     }
   },
   {
@@ -1282,9 +1399,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/false-knight.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/ca8c2461b567.png",
-      "full": "/universes/hollow-knight/full/false-knight.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/3d7e2947fb06.webp",
+      "focus": {
+        "x": 0.807,
+        "y": 0.523
+      }
     }
   },
   {
@@ -1312,9 +1432,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/father-of-the-flame.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/3148565839c9.png",
-      "full": "/universes/hollow-knight/full/father-of-the-flame.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/42f0ab76ca20.webp",
+      "focus": {
+        "x": 0.503,
+        "y": 0.367
+      }
     }
   },
   {
@@ -1342,9 +1465,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/fayforn.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/15ad137687a5.png",
-      "full": "/universes/hollow-knight/full/fayforn.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/3c20e0f9600d.webp",
+      "focus": {
+        "x": 0.147,
+        "y": 0.711
+      }
     }
   },
   {
@@ -1372,9 +1498,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/fearful-pilgrim.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/2597d63e9b0b.png",
-      "full": "/universes/hollow-knight/full/fearful-pilgrim.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/07246c092107.webp",
+      "focus": {
+        "x": 0.347,
+        "y": 0.44
+      }
     }
   },
   {
@@ -1402,9 +1531,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/first-sinner.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/0d2d2997a260.png",
-      "full": "/universes/hollow-knight/full/first-sinner.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/76b08e24aaa2.webp",
+      "focus": {
+        "x": 0.562,
+        "y": 0.11
+      }
     }
   },
   {
@@ -1432,9 +1564,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/flea.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/ec834637ba56.png",
-      "full": "/universes/hollow-knight/full/flea.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/026033cc2175.webp",
+      "focus": {
+        "x": 0.641,
+        "y": 0.22
+      }
     }
   },
   {
@@ -1457,9 +1592,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/flea-caravan.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/fd5a062fd38b.png",
-      "full": "/universes/hollow-knight/full/flea-caravan.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/a150f8a6730c.webp",
+      "focus": {
+        "x": 0.648,
+        "y": 0.367
+      }
     }
   },
   {
@@ -1499,9 +1637,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/fleamaster-mooshka.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/140a7ebe0493.png",
-      "full": "/universes/hollow-knight/full/fleamaster-mooshka.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/e4b5698b1c1e.webp",
+      "focus": {
+        "x": 0.589,
+        "y": 0.183
+      }
     }
   },
   {
@@ -1533,9 +1674,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/flick-the-fixer.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a8ccb001b7da.png",
-      "full": "/universes/hollow-knight/full/flick-the-fixer.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/4310203a54ef.webp",
+      "focus": {
+        "x": 0.822,
+        "y": 0.623
+      }
     }
   },
   {
@@ -1558,9 +1702,12 @@
     "apparition": "Godmaster",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/fluke-hermit.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/836a67adeba4.png",
-      "full": "/universes/hollow-knight/full/fluke-hermit.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/6f746f543f9a.webp",
+      "focus": {
+        "x": 0.333,
+        "y": 0.55
+      }
     }
   },
   {
@@ -1588,9 +1735,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/flukemarm.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/cfdfed2f9d2d.png",
-      "full": "/universes/hollow-knight/full/flukemarm.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/d24daa50cc87.webp",
+      "focus": {
+        "x": 0.246,
+        "y": 0.183
+      }
     }
   },
   {
@@ -1618,9 +1768,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/forebrothers-signis-and-gron.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/8dcdc47a7f1c.png",
-      "full": "/universes/hollow-knight/full/forebrothers-signis-and-gron.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/08d6a2236773.webp",
+      "focus": {
+        "x": 0.699,
+        "y": 0.403
+      }
     }
   },
   {
@@ -1648,9 +1801,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/forge-daughter.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/ede855171dd2.png",
-      "full": "/universes/hollow-knight/full/forge-daughter.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ac3654bb70b0.webp",
+      "focus": {
+        "x": 0.513,
+        "y": 0.561
+      }
     }
   },
   {
@@ -1678,9 +1834,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/fourth-chorus.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c61a0af4c761.png",
-      "full": "/universes/hollow-knight/full/fourth-chorus.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/4a01f72f9df7.webp",
+      "focus": {
+        "x": 0.378,
+        "y": 0.257
+      }
     }
   },
   {
@@ -1708,9 +1867,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/frey.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/d09991883c5e.png",
-      "full": "/universes/hollow-knight/full/frey.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/16d183011ee4.webp",
+      "focus": {
+        "x": 0.587,
+        "y": 0.581
+      }
     }
   },
   {
@@ -1738,9 +1900,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/galien.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/312bf112116f.png",
-      "full": "/universes/hollow-knight/full/galien.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/1fcb82135258.webp",
+      "focus": {
+        "x": 0.363,
+        "y": 0.477
+      }
     }
   },
   {
@@ -1769,9 +1934,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/garmond-and-zaza.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/ce5590abfb2a.png",
-      "full": "/universes/hollow-knight/full/garmond-and-zaza.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/04ef3d10ec1b.webp",
+      "focus": {
+        "x": 0.585,
+        "y": 0.733
+      }
     }
   },
   {
@@ -1807,9 +1975,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/gilly.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/2a6109717704.png",
-      "full": "/universes/hollow-knight/full/gilly.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/de966f30dde7.webp",
+      "focus": {
+        "x": 0.528,
+        "y": 0.367
+      }
     }
   },
   {
@@ -1837,9 +2008,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/god-tamer.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/121a3b00ae78.png",
-      "full": "/universes/hollow-knight/full/god-tamer.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/8225650138d1.webp",
+      "focus": {
+        "x": 0.55,
+        "y": 0.318
+      }
     }
   },
   {
@@ -1867,9 +2041,12 @@
     "apparition": "Godmaster",
     "hardcore": null,
     "image": "/universes/hollow-knight/godseeker.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/3a09ebe7c8d7.png",
-      "full": "/universes/hollow-knight/full/godseeker.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/a77edf55e4a7.webp",
+      "focus": {
+        "x": 0.66,
+        "y": 0.575
+      }
     }
   },
   {
@@ -1897,9 +2074,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/gorb.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/8d3702d51b8a.png",
-      "full": "/universes/hollow-knight/full/gorb.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/3e532a5afa2c.webp",
+      "focus": {
+        "x": 0.39,
+        "y": 0.55
+      }
     }
   },
   {
@@ -1927,9 +2107,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/grand-mother-silk.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c819464874ba.png",
-      "full": "/universes/hollow-knight/full/grand-mother-silk.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/93effd12c57d.webp",
+      "focus": {
+        "x": 0.474,
+        "y": 0.513
+      }
     }
   },
   {
@@ -1957,9 +2140,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/great-conchflies.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/018dea929a26.png",
-      "full": "/universes/hollow-knight/full/great-conchflies.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/b4cb164e2e85.webp",
+      "focus": {
+        "x": 0.331,
+        "y": 0.807
+      }
     }
   },
   {
@@ -1987,9 +2173,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/great-gourmand.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/eb2415b078e3.png",
-      "full": "/universes/hollow-knight/full/great-gourmand.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/633eeab3807b.webp",
+      "focus": {
+        "x": 0.44,
+        "y": 0.665
+      }
     }
   },
   {
@@ -2029,9 +2218,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/green-prince.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/624503f86e8c.png",
-      "full": "/universes/hollow-knight/full/green-prince.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/47c7af9549b6.webp",
+      "focus": {
+        "x": 0.44,
+        "y": 0.826
+      }
     }
   },
   {
@@ -2059,7 +2251,7 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/grey-mourner.png",
-    "silhouette": null
+    "closeup": null
   },
   {
     "id": "grey-prince-zote",
@@ -2086,9 +2278,12 @@
     "apparition": "Hidden Dreams",
     "hardcore": null,
     "image": "/universes/hollow-knight/grey-prince-zote.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/6103e746ab6f.png",
-      "full": "/universes/hollow-knight/full/grey-prince-zote.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/f0aae8fc7fb8.webp",
+      "focus": {
+        "x": 0.33,
+        "y": 0.42
+      }
     }
   },
   {
@@ -2116,9 +2311,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/greyroot.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/6e153b23b16b.png",
-      "full": "/universes/hollow-knight/full/greyroot.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/10056112a986.webp",
+      "focus": {
+        "x": 0.403,
+        "y": 0.296
+      }
     }
   },
   {
@@ -2146,9 +2344,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/grindle.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/0ff856e2b9e4.png",
-      "full": "/universes/hollow-knight/full/grindle.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/57ac8a71d3c6.webp",
+      "focus": {
+        "x": 0.537,
+        "y": 0.367
+      }
     }
   },
   {
@@ -2188,9 +2389,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/grishkin.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/b8bc896a550d.png",
-      "full": "/universes/hollow-knight/full/grishkin.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/d639073229bc.webp",
+      "focus": {
+        "x": 0.11,
+        "y": 0.413
+      }
     }
   },
   {
@@ -2218,9 +2422,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/groal-the-great.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a4069aa90749.png",
-      "full": "/universes/hollow-knight/full/groal-the-great.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/abe09165e6e1.webp",
+      "focus": {
+        "x": 0.77,
+        "y": 0.199
+      }
     }
   },
   {
@@ -2248,9 +2455,12 @@
     "apparition": "Jeu de base",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/grub.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/495780ecfe76.png",
-      "full": "/universes/hollow-knight/full/grub.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/988866d48235.webp",
+      "focus": {
+        "x": 0.397,
+        "y": 0.55
+      }
     }
   },
   {
@@ -2278,7 +2488,7 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/grubfather.png",
-    "silhouette": null
+    "closeup": null
   },
   {
     "id": "gruz-mother",
@@ -2309,9 +2519,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/gruz-mother.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/114e6b3cf95f.png",
-      "full": "/universes/hollow-knight/full/gruz-mother.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/d5eee57a6f94.webp",
+      "focus": {
+        "x": 0.635,
+        "y": 0.22
+      }
     }
   },
   {
@@ -2339,9 +2552,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/gurr-the-outcast.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a3313fc84bc0.png",
-      "full": "/universes/hollow-knight/full/gurr-the-outcast.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/126909f20bde.webp",
+      "focus": {
+        "x": 0.88,
+        "y": 0.208
+      }
     }
   },
   {
@@ -2374,9 +2590,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/herrah-the-beast.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/214ac8bacb25.png",
-      "full": "/universes/hollow-knight/full/herrah-the-beast.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/cb98f6d66d7f.webp",
+      "focus": {
+        "x": 0.229,
+        "y": 0.733
+      }
     }
   },
   {
@@ -2404,9 +2623,12 @@
     "apparition": "Lifeblood",
     "hardcore": null,
     "image": "/universes/hollow-knight/hive-knight.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c513e6d00b89.png",
-      "full": "/universes/hollow-knight/full/hive-knight.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/51223df85014.webp",
+      "focus": {
+        "x": 0.449,
+        "y": 0.55
+      }
     }
   },
   {
@@ -2439,9 +2661,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/hive-queen-vespa.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/9d0defb8c289.png",
-      "full": "/universes/hollow-knight/full/hive-queen-vespa.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/2cfb788fb51b.webp",
+      "focus": {
+        "x": 0.789,
+        "y": 0.183
+      }
     }
   },
   {
@@ -2469,9 +2694,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/horned-pilgrim.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/2a2494a7ea37.png",
-      "full": "/universes/hollow-knight/full/horned-pilgrim.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/aa46fa36f365.webp",
+      "focus": {
+        "x": 0.247,
+        "y": 0.55
+      }
     }
   },
   {
@@ -2524,9 +2752,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/hornet.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/5af9e257b833.png",
-      "full": "/universes/hollow-knight/full/hornet.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/81c7a0a2bbd6.webp",
+      "focus": {
+        "x": 0.436,
+        "y": 0.697
+      }
     }
   },
   {
@@ -2554,7 +2785,7 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/humble-pilgrim.png",
-    "silhouette": null
+    "closeup": null
   },
   {
     "id": "huntress",
@@ -2581,9 +2812,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/huntress.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/1108eafc1014.png",
-      "full": "/universes/hollow-knight/full/huntress.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/6cb2e0b2ce97.webp",
+      "focus": {
+        "x": 0.66,
+        "y": 0.58
+      }
     }
   },
   {
@@ -2611,9 +2845,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/iselda.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/dea30e62c24a.png",
-      "full": "/universes/hollow-knight/full/iselda.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/c619998357a0.webp",
+      "focus": {
+        "x": 0.623,
+        "y": 0.294
+      }
     }
   },
   {
@@ -2649,9 +2886,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/jubilana.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/be40c3d305df.png",
-      "full": "/universes/hollow-knight/full/jubilana.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/8cd1c2632611.webp",
+      "focus": {
+        "x": 0.521,
+        "y": 0.623
+      }
     }
   },
   {
@@ -2691,9 +2931,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/kratt.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/0719f957595d.png",
-      "full": "/universes/hollow-knight/full/kratt.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/1e63148aa0f7.webp",
+      "focus": {
+        "x": 0.666,
+        "y": 0.697
+      }
     }
   },
   {
@@ -2730,9 +2973,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/lace.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/b77b4db2672c.png",
-      "full": "/universes/hollow-knight/full/lace.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/7e0ef57a73cb.webp",
+      "focus": {
+        "x": 0.183,
+        "y": 0.405
+      }
     }
   },
   {
@@ -2760,9 +3006,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/last-judge.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/451589824cfc.png",
-      "full": "/universes/hollow-knight/full/last-judge.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ae3111cc64a6.webp",
+      "focus": {
+        "x": 0.359,
+        "y": 0.44
+      }
     }
   },
   {
@@ -2785,9 +3034,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/last-stag.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a3255aed3ab1.png",
-      "full": "/universes/hollow-knight/full/last-stag.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/5101791d0684.webp",
+      "focus": {
+        "x": 0.843,
+        "y": 0.455
+      }
     }
   },
   {
@@ -2815,9 +3067,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/leg-eater.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/41af42087849.png",
-      "full": "/universes/hollow-knight/full/leg-eater.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/f8c599641927.webp",
+      "focus": {
+        "x": 0.503,
+        "y": 0.44
+      }
     }
   },
   {
@@ -2845,7 +3100,7 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/little-fool.png",
-    "silhouette": null
+    "closeup": null
   },
   {
     "id": "loam",
@@ -2872,9 +3127,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/loam.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/35959773cb0b.png",
-      "full": "/universes/hollow-knight/full/loam.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/79c9ab30c5bd.webp",
+      "focus": {
+        "x": 0.513,
+        "y": 0.265
+      }
     }
   },
   {
@@ -2902,9 +3160,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/loddie.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/de321b3cc195.png",
-      "full": "/universes/hollow-knight/full/loddie.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ec1e951ba18a.webp",
+      "focus": {
+        "x": 0.293,
+        "y": 0.413
+      }
     }
   },
   {
@@ -2932,9 +3193,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/loyal-mergwin.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/7cb382373522.png",
-      "full": "/universes/hollow-knight/full/loyal-mergwin.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ca0a32599d50.webp",
+      "focus": {
+        "x": 0.79,
+        "y": 0.587
+      }
     }
   },
   {
@@ -2962,9 +3226,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/lumble-the-lucky.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/d12049bd412d.png",
-      "full": "/universes/hollow-knight/full/lumble-the-lucky.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ed7cf09b0fe8.webp",
+      "focus": {
+        "x": 0.843,
+        "y": 0.428
+      }
     }
   },
   {
@@ -2987,9 +3254,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/lurien-the-watcher.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/872c70988e84.png",
-      "full": "/universes/hollow-knight/full/lurien-the-watcher.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ab22c48d214e.webp",
+      "focus": {
+        "x": 0.447,
+        "y": 0.11
+      }
     }
   },
   {
@@ -3017,9 +3287,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/mantis-lords.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/850acf3e184c.png",
-      "full": "/universes/hollow-knight/full/mantis-lords.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/f42cf97ca511.webp",
+      "focus": {
+        "x": 0.276,
+        "y": 0.367
+      }
     }
   },
   {
@@ -3047,9 +3320,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/marissa.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/19c1a19eecd1.png",
-      "full": "/universes/hollow-knight/full/marissa.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/eed9bb0cc860.webp",
+      "focus": {
+        "x": 0.415,
+        "y": 0.477
+      }
     }
   },
   {
@@ -3077,9 +3353,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/markoth.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/6a6b9ff1368a.png",
-      "full": "/universes/hollow-knight/full/markoth.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/89713dd8690b.webp",
+      "focus": {
+        "x": 0.533,
+        "y": 0.587
+      }
     }
   },
   {
@@ -3107,9 +3386,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/marmu.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/133195324aeb.png",
-      "full": "/universes/hollow-knight/full/marmu.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/1c48dd95b74a.webp",
+      "focus": {
+        "x": 0.184,
+        "y": 0.403
+      }
     }
   },
   {
@@ -3137,9 +3419,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/mask-maker.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/3a8c0ad96139.png",
-      "full": "/universes/hollow-knight/full/mask-maker.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/b6f709b10731.webp",
+      "focus": {
+        "x": 0.66,
+        "y": 0.73
+      }
     }
   },
   {
@@ -3167,9 +3452,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/mask-maker-silksong.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/9dcf4894126a.png",
-      "full": "/universes/hollow-knight/full/mask-maker-silksong.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/fda77d568dd3.webp",
+      "focus": {
+        "x": 0.403,
+        "y": 0.435
+      }
     }
   },
   {
@@ -3197,9 +3485,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/massive-moss-charger.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/4b502f441b9b.png",
-      "full": "/universes/hollow-knight/full/massive-moss-charger.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/dd146d00ca01.webp",
+      "focus": {
+        "x": 0.513,
+        "y": 0.242
+      }
     }
   },
   {
@@ -3227,9 +3518,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/midwife.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/41fa62f7c018.png",
-      "full": "/universes/hollow-knight/full/midwife.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/1e861ccd9c99.webp",
+      "focus": {
+        "x": 0.183,
+        "y": 0.748
+      }
     }
   },
   {
@@ -3261,9 +3555,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/millibelle-the-banker.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/68497341471c.png",
-      "full": "/universes/hollow-knight/full/millibelle-the-banker.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/8030dde98010.webp",
+      "focus": {
+        "x": 0.307,
+        "y": 0.33
+      }
     }
   },
   {
@@ -3317,9 +3614,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/mister-mushroom.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/9ec3e756945e.png",
-      "full": "/universes/hollow-knight/full/mister-mushroom.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/adea07d74f25.webp",
+      "focus": {
+        "x": 0.285,
+        "y": 0.733
+      }
     }
   },
   {
@@ -3342,9 +3642,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/monomon-the-teacher.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/785921a63d63.png",
-      "full": "/universes/hollow-knight/full/monomon-the-teacher.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/668ac80d07aa.webp",
+      "focus": {
+        "x": 0.547,
+        "y": 0.22
+      }
     }
   },
   {
@@ -3372,9 +3675,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/moorwing.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/9c89ef398393.png",
-      "full": "/universes/hollow-knight/full/moorwing.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/0d70a69af4bf.webp",
+      "focus": {
+        "x": 0.873,
+        "y": 0.44
+      }
     }
   },
   {
@@ -3402,9 +3708,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/mort.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/023ae5b576be.png",
-      "full": "/universes/hollow-knight/full/mort.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/a38250a7144b.webp",
+      "focus": {
+        "x": 0.697,
+        "y": 0.621
+      }
     }
   },
   {
@@ -3432,9 +3741,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/moss-druid.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a20ea5e6beca.png",
-      "full": "/universes/hollow-knight/full/moss-druid.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/9eede5562990.webp",
+      "focus": {
+        "x": 0.493,
+        "y": 0.403
+      }
     }
   },
   {
@@ -3466,9 +3778,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/moss-mother.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/28edcdf7daab.png",
-      "full": "/universes/hollow-knight/full/moss-mother.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/7c11563c0f62.webp",
+      "focus": {
+        "x": 0.756,
+        "y": 0.403
+      }
     }
   },
   {
@@ -3496,9 +3811,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/moss-prophet.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a2841bed709c.png",
-      "full": "/universes/hollow-knight/full/moss-prophet.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/6f70ce2778e1.webp",
+      "focus": {
+        "x": 0.582,
+        "y": 0.697
+      }
     }
   },
   {
@@ -3526,9 +3844,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/mottled-skarr.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c507019458d7.png",
-      "full": "/universes/hollow-knight/full/mottled-skarr.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/b3aaab43562f.webp",
+      "focus": {
+        "x": 0.408,
+        "y": 0.733
+      }
     }
   },
   {
@@ -3556,9 +3877,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/myla.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/1a0393b6b84e.png",
-      "full": "/universes/hollow-knight/full/myla.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/b742d1b3e363.webp",
+      "focus": {
+        "x": 0.392,
+        "y": 0.697
+      }
     }
   },
   {
@@ -3587,9 +3911,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/nailmaster-mato.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/1fd2fc68c60a.png",
-      "full": "/universes/hollow-knight/full/nailmaster-mato.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/3bd4326c73a3.webp",
+      "focus": {
+        "x": 0.257,
+        "y": 0.578
+      }
     }
   },
   {
@@ -3618,9 +3945,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/nailmaster-oro.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a6d8f92fdd52.png",
-      "full": "/universes/hollow-knight/full/nailmaster-oro.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/631c428a6029.webp",
+      "focus": {
+        "x": 0.44,
+        "y": 0.377
+      }
     }
   },
   {
@@ -3649,9 +3979,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/nailmaster-sheo.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/402ceb3eee69.png",
-      "full": "/universes/hollow-knight/full/nailmaster-sheo.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/1c9c204d3d3c.webp",
+      "focus": {
+        "x": 0.343,
+        "y": 0.44
+      }
     }
   },
   {
@@ -3687,9 +4020,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/nailsmith.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/d6c993cb9b90.png",
-      "full": "/universes/hollow-knight/full/nailsmith.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/3ab87f051c15.webp",
+      "focus": {
+        "x": 0.729,
+        "y": 0.623
+      }
     }
   },
   {
@@ -3717,9 +4053,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/no-eyes.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/7d36fb100bc8.png",
-      "full": "/universes/hollow-knight/full/no-eyes.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/7d0819fd224f.webp",
+      "focus": {
+        "x": 0.219,
+        "y": 0.477
+      }
     }
   },
   {
@@ -3747,9 +4086,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/nosk.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/85a19409137a.png",
-      "full": "/universes/hollow-knight/full/nosk.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/52985276b552.webp",
+      "focus": {
+        "x": 0.367,
+        "y": 0.428
+      }
     }
   },
   {
@@ -3793,9 +4135,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/nuu.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/b46106555b9d.png",
-      "full": "/universes/hollow-knight/full/nuu.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/c85b4c4e7699.webp",
+      "focus": {
+        "x": 0.587,
+        "y": 0.533
+      }
     }
   },
   {
@@ -3823,9 +4168,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/nyleth.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/10087bcab9f5.png",
-      "full": "/universes/hollow-knight/full/nyleth.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/729b3c5d8f8c.webp",
+      "focus": {
+        "x": 0.339,
+        "y": 0.513
+      }
     }
   },
   {
@@ -3848,9 +4196,12 @@
     "apparition": "The Grimm Troupe",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/nymm.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/f7345733b4d3.png",
-      "full": "/universes/hollow-knight/full/nymm.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/8a045bba4f6e.webp",
+      "focus": {
+        "x": 0.54,
+        "y": 0.33
+      }
     }
   },
   {
@@ -3878,9 +4229,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/oblobbles.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/3792054a4a04.png",
-      "full": "/universes/hollow-knight/full/oblobbles.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/9e56075d9207.webp",
+      "focus": {
+        "x": 0.305,
+        "y": 0.623
+      }
     }
   },
   {
@@ -3908,9 +4262,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/old-penitent.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/dfc36624e02f.png",
-      "full": "/universes/hollow-knight/full/old-penitent.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/f96f265a1f50.webp",
+      "focus": {
+        "x": 0.412,
+        "y": 0.513
+      }
     }
   },
   {
@@ -3938,9 +4295,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/palestag.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/588800fd8653.png",
-      "full": "/universes/hollow-knight/full/palestag.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/47c029f27d6b.webp",
+      "focus": {
+        "x": 0.26,
+        "y": 0.22
+      }
     }
   },
   {
@@ -3968,9 +4328,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/pavo.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/05aa70f58dfa.png",
-      "full": "/universes/hollow-knight/full/pavo.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/16b720c83099.webp",
+      "focus": {
+        "x": 0.473,
+        "y": 0.293
+      }
     }
   },
   {
@@ -3998,9 +4361,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/pebb.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/fc9cb48d9bd7.png",
-      "full": "/universes/hollow-knight/full/pebb.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/e7165bd001fb.webp",
+      "focus": {
+        "x": 0.66,
+        "y": 0.456
+      }
     }
   },
   {
@@ -4028,9 +4394,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/phantom.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a2ededdcdc04.png",
-      "full": "/universes/hollow-knight/full/phantom.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/5489af02a3d9.webp",
+      "focus": {
+        "x": 0.55,
+        "y": 0.54
+      }
     }
   },
   {
@@ -4062,9 +4431,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/pilby.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/aa7a38cc95b4.png",
-      "full": "/universes/hollow-knight/full/pilby.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/9fa448aad7d3.webp",
+      "focus": {
+        "x": 0.717,
+        "y": 0.513
+      }
     }
   },
   {
@@ -4092,9 +4464,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/pilgrim-preacher.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/091a72fd136a.png",
-      "full": "/universes/hollow-knight/full/pilgrim-preacher.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/049ae904fc67.webp",
+      "focus": {
+        "x": 0.824,
+        "y": 0.403
+      }
     }
   },
   {
@@ -4126,9 +4501,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/pinmaster-plinney.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/9a6445116d60.png",
-      "full": "/universes/hollow-knight/full/pinmaster-plinney.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/d0d3cfed6533.webp",
+      "focus": {
+        "x": 0.414,
+        "y": 0.477
+      }
     }
   },
   {
@@ -4160,9 +4538,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/pinstress.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c72a79f2f140.png",
-      "full": "/universes/hollow-knight/full/pinstress.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/957cda942784.webp",
+      "focus": {
+        "x": 0.465,
+        "y": 0.11
+      }
     }
   },
   {
@@ -4190,9 +4571,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/pious-isamor.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/191ed91a7482.png",
-      "full": "/universes/hollow-knight/full/pious-isamor.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/5b11bdbd84fd.webp",
+      "focus": {
+        "x": 0.257,
+        "y": 0.243
+      }
     }
   },
   {
@@ -4220,9 +4604,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/plasmified-zango.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/cce876f9dc93.png",
-      "full": "/universes/hollow-knight/full/plasmified-zango.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/285ecdcb7856.webp",
+      "focus": {
+        "x": 0.67,
+        "y": 0.33
+      }
     }
   },
   {
@@ -4250,9 +4637,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/pondcatcher-reed.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/7086c772bc9f.png",
-      "full": "/universes/hollow-knight/full/pondcatcher-reed.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/c94cf77a63a6.webp",
+      "focus": {
+        "x": 0.696,
+        "y": 0.66
+      }
     }
   },
   {
@@ -4280,9 +4670,12 @@
     "apparition": "Godmaster",
     "hardcore": null,
     "image": "/universes/hollow-knight/pure-vessel.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/03ec2f512555.png",
-      "full": "/universes/hollow-knight/full/pure-vessel.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/e23c445c5fdd.webp",
+      "focus": {
+        "x": 0.594,
+        "y": 0.44
+      }
     }
   },
   {
@@ -4310,9 +4703,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/quiet-pilgrim.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/ea4f0a746405.png",
-      "full": "/universes/hollow-knight/full/quiet-pilgrim.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/7a3faea6f788.webp",
+      "focus": {
+        "x": 0.4,
+        "y": 0.44
+      }
     }
   },
   {
@@ -4368,9 +4764,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/quirrel.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/95cfee22310b.png",
-      "full": "/universes/hollow-knight/full/quirrel.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/d44511a671cc.webp",
+      "focus": {
+        "x": 0.303,
+        "y": 0.147
+      }
     }
   },
   {
@@ -4398,9 +4797,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/raging-conchfly.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/39befa096113.png",
-      "full": "/universes/hollow-knight/full/raging-conchfly.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/7fd95d70c858.webp",
+      "focus": {
+        "x": 0.699,
+        "y": 0.807
+      }
     }
   },
   {
@@ -4428,9 +4830,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/relic-seeker-lemm.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/d1e52ae92dfd.png",
-      "full": "/universes/hollow-knight/full/relic-seeker-lemm.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/888493762438.webp",
+      "focus": {
+        "x": 0.587,
+        "y": 0.396
+      }
     }
   },
   {
@@ -4458,9 +4863,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/relic-seeker-scrounge.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/735619cf4e82.png",
-      "full": "/universes/hollow-knight/full/relic-seeker-scrounge.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/9f761367ab88.webp",
+      "focus": {
+        "x": 0.472,
+        "y": 0.367
+      }
     }
   },
   {
@@ -4488,9 +4896,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/revek.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/6bafd90b5318.png",
-      "full": "/universes/hollow-knight/full/revek.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/9d1f054fa2b4.webp",
+      "focus": {
+        "x": 0.342,
+        "y": 0.367
+      }
     }
   },
   {
@@ -4518,9 +4929,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/runt.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/52be49543916.png",
-      "full": "/universes/hollow-knight/full/runt.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/457860e65085.webp",
+      "focus": {
+        "x": 0.414,
+        "y": 0.403
+      }
     }
   },
   {
@@ -4552,9 +4966,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/savage-beastfly.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/bb4a5a9b56e9.png",
-      "full": "/universes/hollow-knight/full/savage-beastfly.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/5df63129dd5b.webp",
+      "focus": {
+        "x": 0.494,
+        "y": 0.77
+      }
     }
   },
   {
@@ -4582,7 +4999,7 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/scared-pilgrim.png",
-    "silhouette": null
+    "closeup": null
   },
   {
     "id": "seamstress",
@@ -4609,9 +5026,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/seamstress.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/80e32d736e96.png",
-      "full": "/universes/hollow-knight/full/seamstress.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/5578585bb553.webp",
+      "focus": {
+        "x": 0.33,
+        "y": 0.399
+      }
     }
   },
   {
@@ -4648,9 +5068,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/second-sentinel.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/e90d4206007a.png",
-      "full": "/universes/hollow-knight/full/second-sentinel.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/fac198224214.webp",
+      "focus": {
+        "x": 0.293,
+        "y": 0.223
+      }
     }
   },
   {
@@ -4678,9 +5101,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/seer.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/4e248f3d64b4.png",
-      "full": "/universes/hollow-knight/full/seer.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/37dd9b5646c0.webp",
+      "focus": {
+        "x": 0.738,
+        "y": 0.55
+      }
     }
   },
   {
@@ -4709,9 +5135,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/shakra.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/b5d819f13772.png",
-      "full": "/universes/hollow-knight/full/shakra.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/08c38a225663.webp",
+      "focus": {
+        "x": 0.55,
+        "y": 0.736
+      }
     }
   },
   {
@@ -4739,9 +5168,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/sherma.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c66c62967ba2.png",
-      "full": "/universes/hollow-knight/full/sherma.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/b453ac2f61a2.webp",
+      "focus": {
+        "x": 0.367,
+        "y": 0.697
+      }
     }
   },
   {
@@ -4770,9 +5202,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/shrine-guardian-seth.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/2314a1108234.png",
-      "full": "/universes/hollow-knight/full/shrine-guardian-seth.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ccb55a294c20.webp",
+      "focus": {
+        "x": 0.697,
+        "y": 0.33
+      }
     }
   },
   {
@@ -4800,9 +5235,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/sister-splinter.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/f96aeb28d3bd.png",
-      "full": "/universes/hollow-knight/full/sister-splinter.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/da7d51a45450.webp",
+      "focus": {
+        "x": 0.516,
+        "y": 0.77
+      }
     }
   },
   {
@@ -4830,9 +5268,12 @@
     "apparition": "Godmaster",
     "hardcore": null,
     "image": "/universes/hollow-knight/sisters-of-battle.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/ecf7992f6e58.png",
-      "full": "/universes/hollow-knight/full/sisters-of-battle.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/772229b4b641.webp",
+      "focus": {
+        "x": 0.435,
+        "y": 0.807
+      }
     }
   },
   {
@@ -4861,9 +5302,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/skarrsinger-karmelita.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/47fba21f441b.png",
-      "full": "/universes/hollow-knight/full/skarrsinger-karmelita.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/43d1868f48a6.webp",
+      "focus": {
+        "x": 0.292,
+        "y": 0.733
+      }
     }
   },
   {
@@ -4895,9 +5339,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/skull-tyrant.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/885dcbe0b4db.png",
-      "full": "/universes/hollow-knight/full/skull-tyrant.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/474fc94a1989.webp",
+      "focus": {
+        "x": 0.44,
+        "y": 0.221
+      }
     }
   },
   {
@@ -4925,9 +5372,12 @@
     "apparition": "Silksong",
     "hardcore": "mode Âme d'acier seulement",
     "image": "/universes/hollow-knight/skynx.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/a8aa1cac257e.png",
-      "full": "/universes/hollow-knight/full/skynx.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/cf916836cec7.webp",
+      "focus": {
+        "x": 0.44,
+        "y": 0.257
+      }
     }
   },
   {
@@ -4960,9 +5410,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/sly.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/e291e8dc05de.png",
-      "full": "/universes/hollow-knight/full/sly.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/307cd5d83830.webp",
+      "focus": {
+        "x": 0.559,
+        "y": 0.55
+      }
     }
   },
   {
@@ -4990,9 +5443,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/snail-shaman.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/00746e756891.png",
-      "full": "/universes/hollow-knight/full/snail-shaman.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/f2052118c297.webp",
+      "focus": {
+        "x": 0.643,
+        "y": 0.623
+      }
     }
   },
   {
@@ -5020,9 +5476,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/snail-shamans.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/cc1af932bb01.png",
-      "full": "/universes/hollow-knight/full/snail-shamans.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/2d21848f02e7.webp",
+      "focus": {
+        "x": 0.88,
+        "y": 0.408
+      }
     }
   },
   {
@@ -5050,9 +5509,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/solemn-pilgrim.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/57f06f412a08.png",
-      "full": "/universes/hollow-knight/full/solemn-pilgrim.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/a5ef6a77fd5c.webp",
+      "focus": {
+        "x": 0.223,
+        "y": 0.147
+      }
     }
   },
   {
@@ -5080,9 +5542,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/soul-master.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/8091aff98a30.png",
-      "full": "/universes/hollow-knight/full/soul-master.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/482d3642966a.webp",
+      "focus": {
+        "x": 0.513,
+        "y": 0.336
+      }
     }
   },
   {
@@ -5114,9 +5579,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/soul-warrior.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/7154619e48dc.png",
-      "full": "/universes/hollow-knight/full/soul-warrior.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/00ad604b5aa2.webp",
+      "focus": {
+        "x": 0.367,
+        "y": 0.156
+      }
     }
   },
   {
@@ -5144,9 +5612,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/sprintmaster-swift.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/17bcae8ed046.png",
-      "full": "/universes/hollow-knight/full/sprintmaster-swift.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/6cdef174ea49.webp",
+      "focus": {
+        "x": 0.661,
+        "y": 0.11
+      }
     }
   },
   {
@@ -5174,9 +5645,12 @@
     "apparition": "Silksong",
     "hardcore": "mode Âme d'acier seulement",
     "image": "/universes/hollow-knight/steel-seer-zi.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/e5465d970def.png",
-      "full": "/universes/hollow-knight/full/steel-seer-zi.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/9fff2eeefb10.webp",
+      "focus": {
+        "x": 0.364,
+        "y": 0.147
+      }
     }
   },
   {
@@ -5204,9 +5678,12 @@
     "apparition": "Jeu de base",
     "hardcore": "mode Âme d'acier seulement",
     "image": "/universes/hollow-knight/steel-soul-jinn.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/922196eec5f8.png",
-      "full": "/universes/hollow-knight/full/steel-soul-jinn.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ecca6fd07b8d.webp",
+      "focus": {
+        "x": 0.376,
+        "y": 0.403
+      }
     }
   },
   {
@@ -5234,9 +5711,12 @@
     "apparition": "Silksong",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/styx.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/6c98074fd559.png",
-      "full": "/universes/hollow-knight/full/styx.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/0d012066d8af.webp",
+      "focus": {
+        "x": 0.584,
+        "y": 0.66
+      }
     }
   },
   {
@@ -5264,9 +5744,12 @@
     "apparition": "Silksong",
     "hardcore": "mode Âme d'acier seulement",
     "image": "/universes/hollow-knight/sula.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/1540bcf8f090.png",
-      "full": "/universes/hollow-knight/full/sula.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/5c58e1fef04b.webp",
+      "focus": {
+        "x": 0.544,
+        "y": 0.477
+      }
     }
   },
   {
@@ -5294,9 +5777,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/summoned-saviour.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/e5d6dd1f2e0f.png",
-      "full": "/universes/hollow-knight/full/summoned-saviour.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/bba41fa3f615.webp",
+      "focus": {
+        "x": 0.19,
+        "y": 0.623
+      }
     }
   },
   {
@@ -5324,9 +5810,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/tall-pilgrim.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/abc1804fca7f.png",
-      "full": "/universes/hollow-knight/full/tall-pilgrim.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/fa1f4aafb1ca.webp",
+      "focus": {
+        "x": 0.7,
+        "y": 0.147
+      }
     }
   },
   {
@@ -5354,9 +5843,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/the-collector.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/57df360947bf.png",
-      "full": "/universes/hollow-knight/full/the-collector.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/4232249fe001.webp",
+      "focus": {
+        "x": 0.257,
+        "y": 0.53
+      }
     }
   },
   {
@@ -5384,9 +5876,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/the-hollow-knight.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/9e2717809da6.png",
-      "full": "/universes/hollow-knight/full/the-hollow-knight.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/a776426cd199.webp",
+      "focus": {
+        "x": 0.697,
+        "y": 0.543
+      }
     }
   },
   {
@@ -5410,9 +5905,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/the-hunter.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c548ae17e2e6.png",
-      "full": "/universes/hollow-knight/full/the-hunter.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/59169398c3c6.webp",
+      "focus": {
+        "x": 0.623,
+        "y": 0.206
+      }
     }
   },
   {
@@ -5440,9 +5938,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/the-radiance.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/430bb72d4dc2.png",
-      "full": "/universes/hollow-knight/full/the-radiance.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/4f4c56d8a627.webp",
+      "focus": {
+        "x": 0.271,
+        "y": 0.44
+      }
     }
   },
   {
@@ -5465,9 +5966,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/the-traitors-child.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/5795efba1fad.png",
-      "full": "/universes/hollow-knight/full/the-traitors-child.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/698481fabdc9.webp",
+      "focus": {
+        "x": 0.326,
+        "y": 0.403
+      }
     }
   },
   {
@@ -5495,9 +5999,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/the-unravelled.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/5d31e6ae7e13.png",
-      "full": "/universes/hollow-knight/full/the-unravelled.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/e2b78f714b20.webp",
+      "focus": {
+        "x": 0.44,
+        "y": 0.274
+      }
     }
   },
   {
@@ -5520,9 +6027,12 @@
     "apparition": "Jeu de base",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/thistlewind.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/5561c96dea22.png",
-      "full": "/universes/hollow-knight/full/thistlewind.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/68c005a7655a.webp",
+      "focus": {
+        "x": 0.663,
+        "y": 0.77
+      }
     }
   },
   {
@@ -5551,9 +6061,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/tiso.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/41cbdcfde9b0.png",
-      "full": "/universes/hollow-knight/full/tiso.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/dbde60134a82.webp",
+      "focus": {
+        "x": 0.3,
+        "y": 0.66
+      }
     }
   },
   {
@@ -5581,9 +6094,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/traitor-lord.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/81529e24386d.png",
-      "full": "/universes/hollow-knight/full/traitor-lord.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/02dfbe76fe5b.webp",
+      "focus": {
+        "x": 0.612,
+        "y": 0.257
+      }
     }
   },
   {
@@ -5612,9 +6128,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/trobbio.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/d83eb4fb22e8.png",
-      "full": "/universes/hollow-knight/full/trobbio.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/c9df20aa4607.webp",
+      "focus": {
+        "x": 0.284,
+        "y": 0.44
+      }
     }
   },
   {
@@ -5643,9 +6162,12 @@
     "apparition": "The Grimm Troupe",
     "hardcore": null,
     "image": "/universes/hollow-knight/troupe-master-grimm.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/309dff13a639.png",
-      "full": "/universes/hollow-knight/full/troupe-master-grimm.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/410e82278265.webp",
+      "focus": {
+        "x": 0.483,
+        "y": 0.147
+      }
     }
   },
   {
@@ -5673,9 +6195,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/tuk.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/63ac796caf69.png",
-      "full": "/universes/hollow-knight/full/tuk.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/10d2da78766a.webp",
+      "focus": {
+        "x": 0.548,
+        "y": 0.587
+      }
     }
   },
   {
@@ -5703,9 +6228,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/twelfth-architect.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c66ea3ea6220.png",
-      "full": "/universes/hollow-knight/full/twelfth-architect.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/c3f5aaee2175.webp",
+      "focus": {
+        "x": 0.367,
+        "y": 0.478
+      }
     }
   },
   {
@@ -5733,9 +6261,12 @@
     "apparition": "Jeu de base",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/unnamed-moth.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/41b7a052fb31.png",
-      "full": "/universes/hollow-knight/full/unnamed-moth.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ce00bbd00f7c.webp",
+      "focus": {
+        "x": 0.645,
+        "y": 0.77
+      }
     }
   },
   {
@@ -5763,9 +6294,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/unnamed-skarr.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/e39d99f66a48.png",
-      "full": "/universes/hollow-knight/full/unnamed-skarr.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/6e682bc9f60f.webp",
+      "focus": {
+        "x": 0.43,
+        "y": 0.623
+      }
     }
   },
   {
@@ -5793,9 +6327,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/uumuu.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/bead5668e22d.png",
-      "full": "/universes/hollow-knight/full/uumuu.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/8dd6173b7e03.webp",
+      "focus": {
+        "x": 0.642,
+        "y": 0.367
+      }
     }
   },
   {
@@ -5835,9 +6372,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/varga.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/2d4a3685ac42.png",
-      "full": "/universes/hollow-knight/full/varga.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/bd9678c1c2fe.webp",
+      "focus": {
+        "x": 0.403,
+        "y": 0.158
+      }
     }
   },
   {
@@ -5865,9 +6405,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/vaultkeeper-cardinius.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/10989e61903f.png",
-      "full": "/universes/hollow-knight/full/vaultkeeper-cardinius.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/3c214c0f17b9.webp",
+      "focus": {
+        "x": 0.293,
+        "y": 0.327
+      }
     }
   },
   {
@@ -5899,9 +6442,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/vengefly-king.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/310ff3a7ce87.png",
-      "full": "/universes/hollow-knight/full/vengefly-king.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/77ed2220cef2.webp",
+      "focus": {
+        "x": 0.587,
+        "y": 0.374
+      }
     }
   },
   {
@@ -5941,9 +6487,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/vog.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/01ebb01d66bc.png",
-      "full": "/universes/hollow-knight/full/vog.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/3b0f3edc91d7.webp",
+      "focus": {
+        "x": 0.623,
+        "y": 0.646
+      }
     }
   },
   {
@@ -5971,9 +6520,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/voltvyrm.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/2a0b43858226.png",
-      "full": "/universes/hollow-knight/full/voltvyrm.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/8725d46851c4.webp",
+      "focus": {
+        "x": 0.33,
+        "y": 0.597
+      }
     }
   },
   {
@@ -6001,9 +6553,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/watcher-at-the-edge.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c9603087c642.png",
-      "full": "/universes/hollow-knight/full/watcher-at-the-edge.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/9946006f6d06.webp",
+      "focus": {
+        "x": 0.482,
+        "y": 0.807
+      }
     }
   },
   {
@@ -6031,9 +6586,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/watcher-knight.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/9c0680196c12.png",
-      "full": "/universes/hollow-knight/full/watcher-knight.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/ca4061ba8d26.webp",
+      "focus": {
+        "x": 0.66,
+        "y": 0.626
+      }
     }
   },
   {
@@ -6061,9 +6619,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/weary-pilgrim.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/76ad867e5db6.png",
-      "full": "/universes/hollow-knight/full/weary-pilgrim.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/967ae0729341.webp",
+      "focus": {
+        "x": 0.513,
+        "y": 0.128
+      }
     }
   },
   {
@@ -6091,9 +6652,12 @@
     "apparition": "Hidden Dreams",
     "hardcore": null,
     "image": "/universes/hollow-knight/white-defender.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/d7a00a9ab8e0.png",
-      "full": "/universes/hollow-knight/full/white-defender.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/5c237931e91d.webp",
+      "focus": {
+        "x": 0.668,
+        "y": 0.477
+      }
     }
   },
   {
@@ -6126,9 +6690,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/white-lady.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/583510b66c47.png",
-      "full": "/universes/hollow-knight/full/white-lady.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/b0f45fecc042.webp",
+      "focus": {
+        "x": 0.513,
+        "y": 0.742
+      }
     }
   },
   {
@@ -6156,9 +6723,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/widow.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/7390804acd21.png",
-      "full": "/universes/hollow-knight/full/widow.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/a00ab7d89825.webp",
+      "focus": {
+        "x": 0.542,
+        "y": 0.147
+      }
     }
   },
   {
@@ -6186,9 +6756,12 @@
     "apparition": "Jeu de base",
     "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/willoh.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/5aff09cb7173.png",
-      "full": "/universes/hollow-knight/full/willoh.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/6f0a6fbb00ab.webp",
+      "focus": {
+        "x": 0.672,
+        "y": 0.183
+      }
     }
   },
   {
@@ -6216,9 +6789,12 @@
     "apparition": "Silksong",
     "hardcore": "générique ou anonyme",
     "image": "/universes/hollow-knight/worried-pilgrim.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c4a9982ca27f.png",
-      "full": "/universes/hollow-knight/full/worried-pilgrim.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/86be58f8dea6.webp",
+      "focus": {
+        "x": 0.147,
+        "y": 0.527
+      }
     }
   },
   {
@@ -6246,9 +6822,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/xero.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/c9a9f541442c.png",
-      "full": "/universes/hollow-knight/full/xero.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/d8d01e0336f8.webp",
+      "focus": {
+        "x": 0.508,
+        "y": 0.587
+      }
     }
   },
   {
@@ -6276,9 +6855,12 @@
     "apparition": "Silksong",
     "hardcore": null,
     "image": "/universes/hollow-knight/yarnaby.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/d9a777bdbbf1.png",
-      "full": "/universes/hollow-knight/full/yarnaby.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/8d778fe7b0e5.webp",
+      "focus": {
+        "x": 0.697,
+        "y": 0.56
+      }
     }
   },
   {
@@ -6302,9 +6884,12 @@
     "apparition": "Jeu de base",
     "hardcore": null,
     "image": "/universes/hollow-knight/zote-the-mighty.png",
-    "silhouette": {
-      "mask": "/universes/hollow-knight/silhouettes/9868a5a15136.png",
-      "full": "/universes/hollow-knight/full/zote-the-mighty.webp"
+    "closeup": {
+      "src": "/universes/hollow-knight/images/205d54d42248.webp",
+      "focus": {
+        "x": 0.513,
+        "y": 0.818
+      }
     }
   }
 ]

@@ -32,10 +32,10 @@ src/
 │   ├── [universe]/page.tsx   Page d'un univers : ses modes
 │   └── [universe]/[mode]/    Page d'un jeu
 ├── modes/
-│   ├── index.ts              Liste des modes (Classique, Silhouette, Citation…)
+│   ├── index.ts              Liste des modes (Classique, Zoom, Citation…)
 │   ├── shared/               Commun à tous les modes : défi du jour / illimité, hardcore, stats, partage, recherche
 │   ├── classic/              Mode Classique (générique)
-│   └── silhouette/           Mode Silhouette (générique)
+│   └── zoom/                 Mode Zoom (générique)
 ├── universes/
 │   ├── index.ts              Registre des univers (nom, couleur, modes dispo)
 │   └── hollow-knight/        Données de chaque univers
@@ -59,7 +59,7 @@ npm run wiki:hollow-knight -- --force  # retélécharge toutes les images
 - `src/universes/hollow-knight/wiki.json` : généré par le script, ne pas modifier à la main.
 - `src/universes/hollow-knight/overrides.ts` : les corrections manuelles (zones manquantes, genres, personnages à exclure…).
 - `public/universes/hollow-knight/` : une vignette par personnage, hébergée sur le site (pas de lien direct vers le wiki).
-- `public/universes/hollow-knight/silhouettes/` et `full/` : pour le mode Silhouette, fabriqués par le script (avec `sharp`) à partir de l'image principale de chaque page. La silhouette a un nom de fichier illisible pour ne pas dévoiler la réponse. Les images prises dans un décor (comptoir, buisson…) donnent de mauvaises silhouettes : on les retire avec `silhouette: false` dans `overrides.ts`.
+- `public/universes/hollow-knight/images/` : pour le mode Zoom, fabriqué par le script (avec `sharp`) à partir de l'image principale de chaque page : recadrée sur le personnage, avec un point de départ du zoom choisi sur une zone détaillée (stocké dans `wiki.json`). Le nom du fichier est illisible pour ne pas dévoiler la réponse.
 
 **Mode hardcore** : le script range chaque personnage en « connu » ou « hardcore » (champ `hardcore` de `wiki.json`, avec la raison). Tous les boss et les PNJ marchands, voyageurs, de quête et maîtres du clou sont en mode normal ; les PNJ « divers », les pèlerins, les personnages génériques ou anonymes et ceux du mode Âme d'acier sont réservés au mode hardcore. Pour corriger un classement : `hardcore: false` (ou `true`) dans `overrides.ts`. Chaque mode a son propre défi du jour et ses propres stats.
 
@@ -80,9 +80,9 @@ Le script affiche à la fin les personnages sans zone, sans image ou au genre in
 - [x] Setup : Next.js, TypeScript, Tailwind, tests, CI, déploiement
 - [x] Mode Classique générique + Hollow Knight & Silksong (import depuis le wiki, images)
 - [x] Mode hardcore (tous les personnages, même les plus obscurs)
-- [x] Mode Silhouette (Hollow Knight & Silksong)
+- [x] Mode Zoom (Hollow Knight & Silksong)
 - [ ] Clash Royale dans le mode Classique (valide que le moteur est vraiment générique)
-- [ ] Modes Citation, Image, Carte, Quiz
+- [ ] Modes Citation, Carte, Quiz
 - [ ] Autres univers : Outer Wilds, Clair Obscur, MCU, Game of Thrones, Harry Potter
 - [ ] Plus tard : comptes, classements, version anglaise
 

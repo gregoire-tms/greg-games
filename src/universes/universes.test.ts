@@ -37,18 +37,20 @@ describe("univers", () => {
       });
     }
 
-    const silhouette = universe.silhouette;
-    if (silhouette) {
-      it(`${universe.name} : le mode Silhouette a assez de personnages et des ids uniques`, () => {
-        const ids = silhouette.entities.map((e) => e.id);
+    const zoom = universe.zoom;
+    if (zoom) {
+      it(`${universe.name} : le mode Zoom a assez de personnages, des ids uniques et des points de zoom valides`, () => {
+        const ids = zoom.entities.map((e) => e.id);
         expect(new Set(ids).size).toBe(ids.length);
-        expect(entityPool(silhouette.entities, false).length).toBeGreaterThanOrEqual(20);
+        expect(entityPool(zoom.entities, false).length).toBeGreaterThanOrEqual(20);
+        const outside = zoom.entities.filter((e) => [e.focus.x, e.focus.y].some((v) => !(v >= 0 && v <= 1)));
+        expect(outside.map((e) => e.id)).toEqual([]);
       });
 
-      it(`${universe.name} : chaque silhouette existe dans public/ sans dévoiler la réponse`, () => {
-        const files = silhouette.entities.flatMap((e) => [e.silhouette, e.full, e.image ?? ""]).filter(Boolean);
+      it(`${universe.name} : chaque image du mode Zoom existe dans public/ sans dévoiler la réponse`, () => {
+        const files = zoom.entities.flatMap((e) => [e.picture, e.image ?? ""]).filter(Boolean);
         expect(files.filter((f) => !existsSync(join(process.cwd(), "public", f)))).toEqual([]);
-        expect(silhouette.entities.filter((e) => e.silhouette.includes(e.id)).map((e) => e.id)).toEqual([]);
+        expect(zoom.entities.filter((e) => e.picture.includes(e.id)).map((e) => e.id)).toEqual([]);
       });
     }
   }

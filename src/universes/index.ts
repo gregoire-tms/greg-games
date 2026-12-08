@@ -1,8 +1,8 @@
 import type { ModeId } from "@/modes";
 import type { ClassicConfig } from "@/modes/classic/types";
-import type { SilhouetteConfig } from "@/modes/silhouette/types";
+import type { ZoomConfig } from "@/modes/zoom/types";
 import { hollowKnightClassic } from "./hollow-knight/classique";
-import { hollowKnightSilhouette } from "./hollow-knight/silhouette";
+import { hollowKnightZoom } from "./hollow-knight/zoom";
 
 export interface Universe {
   /** Utilisé dans l'URL : /hollow-knight */
@@ -20,7 +20,7 @@ export interface Universe {
   modes: Partial<Record<ModeId, true>>;
   planned: readonly ModeId[];
   classique?: ClassicConfig;
-  silhouette?: SilhouetteConfig;
+  zoom?: ZoomConfig;
 }
 
 export const UNIVERSES: readonly Universe[] = [
@@ -32,10 +32,10 @@ export const UNIVERSES: readonly Universe[] = [
     accent: "#a9c4e8",
     owner: "Team Cherry",
     sources: [{ label: "Hollow Knight Wiki", url: "https://hollowknight.wiki", license: "CC BY-SA 3.0" }],
-    modes: { classique: true, silhouette: true },
-    planned: ["classique", "silhouette", "citation", "carte", "quiz"],
+    modes: { classique: true, zoom: true },
+    planned: ["classique", "zoom", "citation", "carte", "quiz"],
     classique: hollowKnightClassic,
-    silhouette: hollowKnightSilhouette,
+    zoom: hollowKnightZoom,
   },
   {
     id: "clash-royale",
@@ -45,7 +45,7 @@ export const UNIVERSES: readonly Universe[] = [
     accent: "#f6c443",
     owner: "Supercell",
     modes: {},
-    planned: ["classique", "image", "quiz"],
+    planned: ["classique", "zoom", "quiz"],
   },
   {
     id: "outer-wilds",
@@ -65,7 +65,7 @@ export const UNIVERSES: readonly Universe[] = [
     accent: "#d9b77e",
     owner: "Sandfall Interactive",
     modes: {},
-    planned: ["classique", "image", "citation", "quiz"],
+    planned: ["classique", "zoom", "citation", "quiz"],
   },
   {
     id: "mcu",
@@ -75,7 +75,7 @@ export const UNIVERSES: readonly Universe[] = [
     accent: "#ec4b4b",
     owner: "Marvel Studios",
     modes: {},
-    planned: ["classique", "image", "citation", "quiz"],
+    planned: ["classique", "zoom", "citation", "quiz"],
   },
   {
     id: "game-of-thrones",
@@ -95,7 +95,7 @@ export const UNIVERSES: readonly Universe[] = [
     accent: "#b18cf0",
     owner: "J.K. Rowling / Warner Bros.",
     modes: {},
-    planned: ["classique", "image", "citation", "quiz"],
+    planned: ["classique", "zoom", "citation", "quiz"],
   },
 ];
 

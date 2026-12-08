@@ -30,7 +30,7 @@ export interface DailyGameProps<E extends GuessEntity> {
   /** Ce qu'on devine, au singulier : « personnage », « carte »… */
   entityLabel: string;
   entities: readonly E[];
-  /** Affiché au-dessus de la saisie (ex. la silhouette). */
+  /** Affiché au-dessus de la saisie (ex. le gros plan du mode Zoom). */
   renderTop?: (round: RoundView<E>) => ReactNode;
   /** Affiché sous la saisie (ex. le tableau des essais). */
   renderBottom?: (round: RoundView<E>) => ReactNode;

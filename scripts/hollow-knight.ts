@@ -7,12 +7,11 @@
  * Résultat : src/universes/hollow-knight/wiki.json (relu et corrigé à la main
  * dans overrides.ts) et, dans public/universes/hollow-knight/ :
  *   <id>.png                    vignette (recherche, tableau des essais)
- *   silhouettes/<empreinte>.png silhouette du mode Silhouette (nom illisible : ne dévoile pas la réponse)
- *   full/<id>.webp              la même image en couleurs, montrée en fin de partie
+ *   images/<empreinte>.webp     image en pied du mode Zoom (nom illisible : ne dévoile pas la réponse)
  */
 import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
-import { readdir, unlink, writeFile } from "node:fs/promises";
+import { readdir, readFile, unlink, writeFile } from "node:fs/promises";
 import { extname, join } from "node:path";
 import {
   categoryMembers,
@@ -29,7 +28,7 @@ import {
   type Gender,
   type Wiki,
 } from "./lib/mediawiki";
-import { makeSilhouette } from "./lib/silhouette";
+import { makeCloseup } from "./lib/closeup";
 
 const WIKI: Wiki = { api: "https://hollowknight.wiki/mw/api.php" };
 const OUT_JSON = "src/universes/hollow-knight/wiki.json";
@@ -117,8 +116,8 @@ interface Entry {
   /** Réservé au mode hardcore, et pourquoi. */
   hardcore: string | null;
   image: string | null;
-  /** Mode Silhouette : null si le wiki n'a pas d'image détourée en pied. */
-  silhouette: { mask: string; full: string } | null;
+  /** Mode Zoom : l'image en pied et le point où zoomer (0-1). null si le wiki n'a pas d'image détourée. */
+  closeup: { src: string; focus: { x: number; y: number } } | null;
 }
 
 const stripGame = (title: string) => title.replace(/ \((Hollow Knight|Silksong)\)$/, "");
@@ -253,8 +252,8 @@ async function main() {
   const enNames = new Map<string, number>();
   for (const d of drafts.values()) enNames.set(stripGame(d.base), (enNames.get(stripGame(d.base)) ?? 0) + 1);
   const imageFiles = new Map<string, string>();
-  /** Image principale de la page (en pied, détourée) : source des silhouettes. */
-  const silhouetteFiles = new Map<string, string>();
+  /** Image principale de la page (en pied, détourée) : source du mode Zoom. */
+  const closeupFiles = new Map<string, string>();
   for (const d of drafts.values()) {
     // Même nom dans les deux jeux (ex. Mask Maker) : on garde « (Silksong) » pour les distinguer.
     const ambiguous = (enNames.get(stripGame(d.base)) ?? 0) > 1;
@@ -309,7 +308,7 @@ async function main() {
     const file =
       index.icon.get(d.base) ?? [...d.titles].map((t) => (d.games.has("Hollow Knight") ? hkIndex : ssIndex).icon.get(t)).find(Boolean) ?? page?.pageImage;
     if (file) imageFiles.set(id, file);
-    if (page?.pageImage) silhouetteFiles.set(id, page.pageImage);
+    if (page?.pageImage) closeupFiles.set(id, page.pageImage);
 
     entries.push({
       id,
@@ -327,7 +326,7 @@ async function main() {
       apparition,
       hardcore: hardcoreReason(d),
       image: null,
-      silhouette: null,
+      closeup: null,
     });
   }
 
@@ -343,32 +342,35 @@ async function main() {
     entry.image = `${IMG_URL}/${entry.id}${ext}`;
   }
 
-  console.log(`Silhouettes : ${silhouetteFiles.size} à vérifier…`);
+  console.log(`Gros plans : ${closeupFiles.size} à vérifier…`);
   const rejected: string[] = [];
-  const sourceUrls = await imageUrls(WIKI, [...silhouetteFiles.values()], 400);
+  const sourceUrls = await imageUrls(WIKI, [...closeupFiles.values()], 600);
+  const previous = new Map<string, Entry["closeup"]>(
+    existsSync(OUT_JSON) ? (JSON.parse(await readFile(OUT_JSON, "utf8")) as Entry[]).map((e) => [e.id, e.closeup ?? null]) : [],
+  );
   for (const entry of entries) {
-    const file = silhouetteFiles.get(entry.id);
+    const file = closeupFiles.get(entry.id);
     const url = file ? sourceUrls.get(file) : undefined;
     if (!url) continue;
-    // Nom illisible pour la silhouette : la réponse ne doit pas apparaître dans l'adresse de l'image.
-    const hash = createHash("sha256").update(`gg-silhouette:${entry.id}`).digest("hex").slice(0, 12);
-    const out = { mask: `silhouettes/${hash}.png`, full: `full/${entry.id}.webp` };
-    const dest = { mask: join(IMG_DIR, out.mask), full: join(IMG_DIR, out.full) };
-    if (FORCE || !existsSync(dest.mask) || !existsSync(dest.full)) {
-      const reason = await makeSilhouette(await fetchBytes(url), dest);
-      if (reason) {
-        rejected.push(`${entry.id} (${reason})`);
-        continue;
-      }
+    // Nom illisible : la réponse ne doit pas apparaître dans l'adresse de l'image.
+    const digest = createHash("sha256").update(`gg-zoom:${entry.id}`).digest("hex");
+    const out = `images/${digest.slice(0, 12)}.webp`;
+    const src = `${IMG_URL}/${out}`;
+    const kept = previous.get(entry.id);
+    if (!FORCE && kept?.src === src && existsSync(join(IMG_DIR, out))) {
+      entry.closeup = kept;
+      continue;
     }
-    entry.silhouette = { mask: `${IMG_URL}/${out.mask}`, full: `${IMG_URL}/${out.full}` };
+    const result = await makeCloseup(await fetchBytes(url), join(IMG_DIR, out), parseInt(digest.slice(12, 20), 16));
+    if ("reason" in result) rejected.push(`${entry.id} (${result.reason})`);
+    else entry.closeup = { src, focus: result.focus };
   }
 
   // Supprime les images des personnages qui ne sont plus dans la liste.
   const keep = new Set(
-    entries.flatMap((e) => [e.image, e.silhouette?.mask, e.silhouette?.full]).filter(Boolean).map((p) => p!.slice(IMG_URL.length + 1)),
+    entries.flatMap((e) => [e.image, e.closeup?.src]).filter(Boolean).map((p) => p!.slice(IMG_URL.length + 1)),
   );
-  for (const sub of ["", "silhouettes", "full"]) {
+  for (const sub of ["", "images"]) {
     const dir = join(IMG_DIR, sub);
     if (!existsSync(dir)) continue;
     for (const file of await readdir(dir, { withFileTypes: true })) {
@@ -386,9 +388,9 @@ async function main() {
   missing("Sans zone", entries.filter((e) => e.zones.length === 0));
   missing("Genre inconnu", entries.filter((e) => e.gender === "Inconnu"));
   missing("Sans image", entries.filter((e) => !e.image));
-  missing("Sans silhouette", entries.filter((e) => !e.silhouette));
+  missing("Sans gros plan", entries.filter((e) => !e.closeup));
   if (rejected.length) console.log(`
-Images refusées pour les silhouettes :
+Images refusées pour le mode Zoom :
   ${rejected.join(", ")}`);
   console.log(`
 Mode normal : ${entries.filter((e) => !e.hardcore).length} · mode hardcore : ${entries.length}`);
