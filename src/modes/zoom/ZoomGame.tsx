@@ -2,7 +2,7 @@
 
 import { Avatar } from "@/components/Avatar";
 import { DailyGame, type RoundView } from "@/modes/shared/DailyGame";
-import { FULL_VIEW, hintsUnlocked, missesForHint, STEPS, viewFor, zoomShareLines } from "./reveal";
+import { FREE_MISSES, FULL_VIEW, hintsUnlocked, missesForHint, STEPS, viewFor, zoomShareLines } from "./reveal";
 import { ZoomCanvas } from "./ZoomCanvas";
 import type { ZoomConfig, ZoomEntity } from "./types";
 
@@ -25,15 +25,17 @@ export function ZoomGame({
       renderTop={(round) => <Board round={round} entityLabel={config.entityLabel} />}
       renderBottom={(round) => <Guesses round={round} />}
       shareLines={({ guesses, won }) => zoomShareLines(guesses.length, won)}
+      freeMissLimit={FREE_MISSES}
     />
   );
 }
 
 function Board({ round, entityLabel }: { round: RoundView<ZoomEntity>; entityLabel: string }) {
-  const { target, guesses, won, finished } = round;
+  const { target, guesses, won, finished, daily, missesLeft } = round;
   const misses = guesses.length - (won ? 1 : 0);
   const view = finished ? FULL_VIEW : viewFor(misses);
-  const hints = target.hints ?? [];
+  // En illimité, pas d'indices pendant la partie : la réponse tombe après le dernier essai.
+  const hints = daily || finished ? (target.hints ?? []) : [];
   const unlocked = hintsUnlocked(misses);
   const step = Math.min(misses, STEPS.length);
 
@@ -52,9 +54,12 @@ function Board({ round, entityLabel }: { round: RoundView<ZoomEntity>; entityLab
         <p className="text-center text-sm text-muted" aria-live="polite">
           {step < STEPS.length
             ? `Zoom ${step + 1}/${STEPS.length + 1} : l'image dézoome à chaque essai raté.`
-            : hints.length > 0
-              ? "Image entière. Chaque essai raté rapproche d'un indice."
-              : "Image entière."}
+            : missesLeft === 1
+              ? "Image entière : dernier essai !"
+              : hints.length > 0
+                ? "Image entière. Chaque essai raté rapproche d'un indice."
+                : "Image entière."}
+          {step < STEPS.length && missesLeft !== null && ` Encore ${missesLeft} essais.`}
         </p>
       )}
 

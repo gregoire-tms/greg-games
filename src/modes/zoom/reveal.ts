@@ -16,11 +16,13 @@ export interface View {
 
 export const STEPS: readonly View[] = [
   { zoom: 5, pixels: 20 },
-  { zoom: 3.7, pixels: 32 },
-  { zoom: 2.7, pixels: 52 },
-  { zoom: 2, pixels: null },
-  { zoom: 1.5, pixels: null },
-  { zoom: 1.2, pixels: null },
+  { zoom: 4.1, pixels: 28 },
+  { zoom: 3.4, pixels: 38 },
+  { zoom: 2.8, pixels: 52 },
+  { zoom: 2.3, pixels: 72 },
+  { zoom: 1.9, pixels: null },
+  { zoom: 1.55, pixels: null },
+  { zoom: 1.25, pixels: null },
 ];
 
 export const FULL_VIEW: View = { zoom: 1, pixels: null };
@@ -50,7 +52,13 @@ export function viewCenter(width: number, height: number, focus: { x: number; y:
   };
 }
 
-/** Les indices arrivent une fois l'image entière visible, puis un tous les deux essais ratés. */
+/**
+ * En illimité : un dernier essai une fois l'image entière visible, puis la partie est perdue
+ * (et la réponse donnée). C'est le nombre d'essais ratés qui fait perdre.
+ */
+export const FREE_MISSES = STEPS.length + 1;
+
+/** Défi du jour : les indices arrivent une fois l'image entière visible, puis un tous les deux essais ratés. */
 export const FIRST_HINT_AT = STEPS.length + 1;
 export const HINT_EVERY = 2;
 

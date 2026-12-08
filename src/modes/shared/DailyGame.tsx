@@ -18,8 +18,12 @@ export interface RoundView<E extends GuessEntity> {
   /** Dans l'ordre où ils ont été joués. */
   guesses: readonly E[];
   won: boolean;
-  /** Gagnée ou abandonnée. */
+  /** Gagnée, perdue ou abandonnée. */
   finished: boolean;
+  /** Défi du jour (sinon : partie illimitée). */
+  daily: boolean;
+  /** Illimité avec limite (`freeMissLimit`) : essais ratés encore permis. Sinon null. */
+  missesLeft: number | null;
 }
 
 export interface DailyGameProps<E extends GuessEntity> {
@@ -36,6 +40,8 @@ export interface DailyGameProps<E extends GuessEntity> {
   renderBottom?: (round: RoundView<E>) => ReactNode;
   /** Les lignes d'emojis du partage, sans dévoiler la réponse. */
   shareLines: (round: RoundView<E>) => string[];
+  /** En illimité, la partie est perdue (et la réponse donnée) au bout de ce nombre d'essais ratés. */
+  freeMissLimit?: number;
 }
 
 type Tab = "daily" | "free";
@@ -167,6 +173,7 @@ function Round<E extends GuessEntity>({
   renderTop,
   renderBottom,
   shareLines,
+  freeMissLimit,
   salt,
   pool,
   hardcore,
@@ -207,7 +214,9 @@ function Round<E extends GuessEntity>({
   const guesses = game.guesses.map((id) => byId.get(id) as E);
   const guessedIds = useMemo(() => new Set(game.guesses), [game.guesses]);
   const finished = game.won || Boolean(game.gaveUp);
-  const round: RoundView<E> = { target, guesses, won: game.won, finished };
+  const misses = guesses.length - (game.won ? 1 : 0);
+  const missesLeft = tab === "free" && freeMissLimit !== undefined ? Math.max(0, freeMissLimit - misses) : null;
+  const round: RoundView<E> = { target, guesses, won: game.won, finished, daily: tab === "daily", missesLeft };
 
   function guess(entity: E) {
     if (finished) return;
@@ -216,7 +225,11 @@ function Round<E extends GuessEntity>({
       setDaily((d) => ({ ...d, guesses: [...d.guesses, entity.id], won }));
       if (won) setStats((s) => recordWin(s, dayKey));
     } else {
-      setFree((f) => ({ ...f, guesses: [...f.guesses, entity.id], won }));
+      setFree((f) => {
+        const guesses = [...f.guesses, entity.id];
+        const lost = !won && freeMissLimit !== undefined && guesses.length >= freeMissLimit;
+        return { ...f, guesses, won, gaveUp: f.gaveUp || lost };
+      });
     }
   }
 
