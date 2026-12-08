@@ -1,11 +1,13 @@
 import type { ModeId } from "@/modes";
 import type { CarteConfig } from "@/modes/carte/types";
 import type { CitationConfig } from "@/modes/citation/types";
+import type { QuizConfig } from "@/modes/quiz/types";
 import type { ClassicConfig } from "@/modes/classic/types";
 import type { ZoomConfig } from "@/modes/zoom/types";
 import { hollowKnightCarte } from "./hollow-knight/carte";
 import { hollowKnightCitation } from "./hollow-knight/citation";
 import { hollowKnightClassic } from "./hollow-knight/classique";
+import { hollowKnightQuiz } from "./hollow-knight/quiz";
 import { hollowKnightZoom } from "./hollow-knight/zoom";
 
 export interface Universe {
@@ -27,6 +29,7 @@ export interface Universe {
   zoom?: ZoomConfig;
   carte?: CarteConfig;
   citation?: CitationConfig;
+  quiz?: QuizConfig;
 }
 
 export const UNIVERSES: readonly Universe[] = [
@@ -38,12 +41,13 @@ export const UNIVERSES: readonly Universe[] = [
     accent: "#a9c4e8",
     owner: "Team Cherry",
     sources: [{ label: "Hollow Knight Wiki", url: "https://hollowknight.wiki", license: "CC BY-SA 3.0" }],
-    modes: { classique: true, zoom: true, citation: true, carte: true },
+    modes: { classique: true, zoom: true, citation: true, carte: true, quiz: true },
     planned: ["classique", "zoom", "citation", "carte", "quiz"],
     classique: hollowKnightClassic,
     zoom: hollowKnightZoom,
     carte: hollowKnightCarte,
     citation: hollowKnightCitation,
+    quiz: hollowKnightQuiz,
   },
   {
     id: "clash-royale",

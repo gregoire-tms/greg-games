@@ -73,6 +73,25 @@ describe("univers", () => {
       });
     }
 
+    const quiz = universe.quiz;
+    if (quiz) {
+      it(`${universe.name} : le mode Quiz a assez de questions, des ids uniques et des choix valides`, () => {
+        const ids = quiz.questions.map((q) => q.id);
+        expect(new Set(ids).size).toBe(ids.length);
+        expect(quiz.questions.length).toBeGreaterThanOrEqual(50);
+        const bad = quiz.questions.filter((q) => {
+          const choices = [q.answer, ...q.wrong];
+          return q.wrong.length < 3 || new Set(choices).size !== choices.length || choices.some((c) => !c.trim());
+        });
+        expect(bad.map((q) => q.id)).toEqual([]);
+      });
+
+      it(`${universe.name} : chaque image du Quiz existe dans public/`, () => {
+        const files = quiz.questions.flatMap((q) => (q.image ? [q.image] : []));
+        expect(files.filter((f) => !existsSync(join(process.cwd(), "public", f)))).toEqual([]);
+      });
+    }
+
     const carte = universe.carte;
     if (carte) {
       it(`${universe.name} : le mode Carte a assez de lieux, des ids uniques, tous sur la carte`, () => {

@@ -6,6 +6,7 @@ import { PageSkeleton } from "@/components/PageSkeleton";
 import { getMode, type ModeId } from "@/modes";
 import { CarteGame } from "@/modes/carte/CarteGame";
 import { CitationGame } from "@/modes/citation/CitationGame";
+import { QuizGame } from "@/modes/quiz/QuizGame";
 import { ClassicGame } from "@/modes/classic/ClassicGame";
 import { ZoomGame } from "@/modes/zoom/ZoomGame";
 import { getUniverse, UNIVERSES } from "@/universes";
@@ -57,6 +58,9 @@ async function ModeContent({ params }: { params: Params }) {
   }
   if (mode.id === "carte" && universe.carte) {
     game = <CarteGame universeId={universe.id} universeName={universe.name} config={universe.carte} />;
+  }
+  if (mode.id === "quiz" && universe.quiz) {
+    game = <QuizGame universeId={universe.id} universeName={universe.name} config={universe.quiz} />;
   }
   if (!game) notFound();
 

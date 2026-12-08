@@ -1,54 +1,22 @@
 "use client";
 /* eslint-disable @next/next/no-img-element -- captures locales déjà à la bonne taille */
 
-import { useEffect, useMemo, useState } from "react";
-import { Countdown } from "@/components/Countdown";
-import { getDayKey } from "@/lib/daily";
-import { randomSample } from "@/lib/random";
-import { loadJSON, saveJSON } from "@/lib/storage";
-import { GameTabs, type Tab, useIsClient } from "@/modes/shared/GameTabs";
+import { useEffect, useState } from "react";
+import { GameTabs, useIsClient } from "@/modes/shared/GameTabs";
 import { ReportButton } from "@/modes/shared/ReportButton";
+import { useSeries } from "@/modes/shared/series";
+import { SeriesEnd } from "@/modes/shared/SeriesEnd";
 import { buildShareText } from "@/modes/shared/share";
-import { currentStreak, EMPTY_STATS, recordWin, type Stats } from "@/modes/shared/stats";
+import { useCopy } from "@/modes/shared/useCopy";
 import { MapBoard } from "./MapBoard";
-import {
-  carteShareLines,
-  dailyPlaces,
-  distance,
-  formatPoints,
-  MAX_POINTS,
-  ofName,
-  type Point,
-  ROUNDS,
-  roundPoints,
-  verdict,
-} from "./score";
-import type { CarteConfig, CartePlace } from "./types";
+import { carteShareLines, distance, formatPoints, MAX_POINTS, ofName, type Point, ROUNDS, roundPoints, verdict } from "./score";
+import type { CarteConfig } from "./types";
 
 interface Props {
   universeId: string;
   universeName: string;
   config: CarteConfig;
 }
-
-interface GameState {
-  placeIds: string[];
-  /** Un repère validé par lieu joué. */
-  guesses: Point[];
-  /** Nombre de résultats déjà vus (on passe au lieu suivant en cliquant). */
-  shown: number;
-}
-
-interface DailySave extends GameState {
-  dayKey: string;
-}
-
-/** `wins` compte les défis du jour terminés. */
-interface CarteStats extends Stats {
-  best: number;
-}
-
-const EMPTY_CARTE_STATS: CarteStats = { ...EMPTY_STATS, best: 0 };
 
 export function CarteGame(props: Props) {
   return useIsClient() ? <Game {...props} /> : <Skeleton />;
@@ -64,74 +32,37 @@ function Skeleton() {
   );
 }
 
-function newFreeGame(places: readonly CartePlace[]): GameState {
-  return { placeIds: randomSample(places, ROUNDS).map((p) => p.id), guesses: [], shown: 0 };
-}
-
 function Game({ universeId, universeName, config }: Props) {
-  const salt = `${universeId}:carte`;
-  const dailyStorageKey = `gg:${salt}:daily`;
-  const statsStorageKey = `gg:${salt}:stats`;
-  const byId = useMemo(() => new Map(config.places.map((p) => [p.id, p])), [config.places]);
-
-  const [tab, setTab] = useState<Tab>("daily");
-  const [dayKey] = useState(() => getDayKey());
-  const [daily, setDaily] = useState<DailySave>(() => {
-    const saved = loadJSON<DailySave | null>(dailyStorageKey, null);
-    if (saved && saved.dayKey === dayKey && saved.placeIds.every((id) => byId.has(id))) return saved;
-    return { dayKey, placeIds: dailyPlaces(config.places, salt, dayKey).map((p) => p.id), guesses: [], shown: 0 };
+  const series = useSeries<(typeof config.places)[number], Point>({
+    salt: `${universeId}:carte`,
+    items: config.places,
+    count: ROUNDS,
+    score: (place, guess) => roundPoints(distance(guess, place), config.map.width),
   });
-  const [free, setFree] = useState<GameState>(() => newFreeGame(config.places));
-  const [stats, setStats] = useState<CarteStats>(() => ({ ...EMPTY_CARTE_STATS, ...loadJSON(statsStorageKey, EMPTY_CARTE_STATS) }));
+  const { tab, setTab, dayKey, list: places, answers: guesses, points, total, revealing, finished, index, item: place } = series;
   // Le repère pas encore validé, pour chaque onglet.
-  const [picks, setPicks] = useState<Record<Tab, Point | null>>({ daily: null, free: null });
-  const [copied, setCopied] = useState<"ok" | "error" | null>(null);
-
-  useEffect(() => saveJSON(dailyStorageKey, daily), [dailyStorageKey, daily]);
-  useEffect(() => saveJSON(statsStorageKey, stats), [statsStorageKey, stats]);
-
-  const game = tab === "daily" ? daily : free;
-  const setGame = tab === "daily" ? (f: (g: GameState) => GameState) => setDaily((d) => ({ ...d, ...f(d) })) : setFree;
-  const places = game.placeIds.map((id) => byId.get(id)!);
-  const points = game.guesses.map((g, i) => roundPoints(distance(g, places[i]), config.map.width));
-  const total = points.reduce((a, b) => a + b, 0);
-  const revealing = game.guesses.length > game.shown;
-  const finished = game.shown >= places.length;
-  const index = revealing ? game.guesses.length - 1 : Math.min(game.guesses.length, places.length - 1);
-  const place = places[index];
+  const [picks, setPicks] = useState<Record<typeof tab, Point | null>>({ daily: null, free: null });
   const pick = picks[tab];
+  const [copied, copy] = useCopy();
 
   function validate() {
-    if (!pick || revealing || finished) return;
+    if (!pick) return;
     setPicks((p) => ({ ...p, [tab]: null }));
-    setGame((g) => ({ ...g, guesses: [...g.guesses, pick] }));
-    if (tab === "daily" && daily.guesses.length + 1 === places.length) {
-      const final = total + roundPoints(distance(pick, place), config.map.width);
-      setStats((s) => ({ ...recordWin(s, dayKey), best: Math.max(s.best, final) }));
-    }
+    series.answer(pick);
   }
 
-  function next() {
-    setGame((g) => ({ ...g, shown: g.guesses.length }));
-  }
-
-  async function share() {
-    const text = buildShareText({
-      universeName,
-      modeName: "Carte",
-      dayKey,
-      guessCount: places.length,
-      result: `${formatPoints(total)} points sur ${formatPoints(places.length * MAX_POINTS)}`,
-      lines: carteShareLines(points),
-      url: window.location.href,
-    });
-    try {
-      await navigator.clipboard.writeText(text);
-      setCopied("ok");
-    } catch {
-      setCopied("error");
-    }
-    setTimeout(() => setCopied(null), 2500);
+  function share() {
+    return copy(
+      buildShareText({
+        universeName,
+        modeName: "Carte",
+        dayKey,
+        guessCount: places.length,
+        result: `${formatPoints(total)} points sur ${formatPoints(places.length * MAX_POINTS)}`,
+        lines: carteShareLines(points),
+        url: window.location.href,
+      }),
+    );
   }
 
   return (
@@ -147,18 +78,30 @@ function Game({ universeId, universeName, config }: Props) {
       </p>
 
       {finished ? (
-        <Summary
-          places={places}
-          points={points}
-          total={total}
-          daily={tab === "daily"}
-          stats={stats}
-          dayKey={dayKey}
-          copied={copied}
-          onShare={share}
-          onFree={() => setTab("free")}
-          onNewGame={() => setFree(newFreeGame(config.places))}
-        />
+        <section className="cell-reveal rounded-2xl border border-correct/50 bg-correct/10 p-5 text-center sm:p-6">
+          <p className="text-sm text-muted">Score final</p>
+          <p className="font-display text-4xl font-bold text-fg tabular-nums">
+            {formatPoints(total)} <span className="text-xl font-semibold text-muted">/ {formatPoints(places.length * MAX_POINTS)}</span>
+          </p>
+          <ol className="mx-auto mt-5 grid max-w-2xl grid-cols-5 gap-2">
+            {places.map((p, i) => (
+              <li key={p.id} className="overflow-hidden rounded-xl border border-line bg-page/60">
+                <img src={p.picture} alt="" loading="lazy" className="aspect-video w-full object-cover" />
+                <p className="px-1 py-1.5 text-xs font-semibold text-fg tabular-nums sm:text-sm">{formatPoints(points[i])}</p>
+              </li>
+            ))}
+          </ol>
+          <SeriesEnd
+            daily={tab === "daily"}
+            stats={series.stats}
+            dayKey={dayKey}
+            formatBest={formatPoints}
+            copied={copied}
+            onShare={share}
+            onFree={() => setTab("free")}
+            onNewGame={series.newFreeGame}
+          />
+        </section>
       ) : (
         <>
           <div className="flex items-baseline justify-between px-1 text-sm text-muted">
@@ -174,7 +117,7 @@ function Game({ universeId, universeName, config }: Props) {
 
           <MapBoard
             map={config.map}
-            guess={revealing ? game.guesses[index] : pick}
+            guess={revealing ? guesses[index] : pick}
             answer={revealing ? place : null}
             onPick={revealing ? null : (p) => setPicks((all) => ({ ...all, [tab]: p }))}
             label={revealing ? "Carte : ton repère et la bonne réponse" : "Carte : clique pour placer ton repère"}
@@ -185,10 +128,7 @@ function Game({ universeId, universeName, config }: Props) {
                   <span className="font-display text-lg font-semibold text-fg">{verdict(points[index])}</span>{" "}
                   <span className="text-accent tabular-nums">+{formatPoints(points[index])} points</span>
                 </p>
-                <button
-                  onClick={next}
-                  className="rounded-xl bg-accent px-5 py-2 font-semibold text-page transition hover:brightness-110"
-                >
+                <button onClick={series.next} className="rounded-xl bg-accent px-5 py-2 font-semibold text-page transition hover:brightness-110">
                   {index + 1 < places.length ? "Lieu suivant" : "Voir mon score"}
                 </button>
               </div>
@@ -254,85 +194,5 @@ function Screenshot({ src }: { src: string }) {
         </div>
       )}
     </>
-  );
-}
-
-function Summary({
-  places,
-  points,
-  total,
-  daily,
-  stats,
-  dayKey,
-  copied,
-  onShare,
-  onFree,
-  onNewGame,
-}: {
-  places: readonly CartePlace[];
-  points: readonly number[];
-  total: number;
-  daily: boolean;
-  stats: CarteStats;
-  dayKey: string;
-  copied: "ok" | "error" | null;
-  onShare: () => void;
-  onFree: () => void;
-  onNewGame: () => void;
-}) {
-  const max = places.length * MAX_POINTS;
-  return (
-    <section className="cell-reveal rounded-2xl border border-correct/50 bg-correct/10 p-5 text-center sm:p-6">
-      <p className="text-sm text-muted">Score final</p>
-      <p className="font-display text-4xl font-bold text-fg tabular-nums">
-        {formatPoints(total)} <span className="text-xl font-semibold text-muted">/ {formatPoints(max)}</span>
-      </p>
-
-      <ol className="mx-auto mt-5 grid max-w-2xl grid-cols-5 gap-2">
-        {places.map((place, i) => (
-          <li key={place.id} className="overflow-hidden rounded-xl border border-line bg-page/60">
-            <img src={place.picture} alt="" loading="lazy" className="aspect-video w-full object-cover" />
-            <p className="px-1 py-1.5 text-xs font-semibold text-fg tabular-nums sm:text-sm">{formatPoints(points[i])}</p>
-          </li>
-        ))}
-      </ol>
-
-      {daily ? (
-        <>
-          <dl className="mx-auto mt-5 grid max-w-sm grid-cols-3 gap-2">
-            {(
-              [
-                ["Série", currentStreak(stats, dayKey)],
-                ["Record", formatPoints(stats.best)],
-                ["Parties", stats.wins],
-              ] as const
-            ).map(([k, v]) => (
-              <div key={k} className="flex flex-col-reverse rounded-xl bg-page/60 p-3">
-                <dt className="text-xs text-muted">{k}</dt>
-                <dd className="font-display text-2xl font-semibold text-fg tabular-nums">{v}</dd>
-              </div>
-            ))}
-          </dl>
-          <div className="mt-5 flex flex-wrap justify-center gap-2">
-            <button onClick={onShare} className="rounded-xl bg-accent px-5 py-2.5 font-semibold text-page transition hover:brightness-110">
-              {copied === "ok" ? "Copié !" : copied === "error" ? "Copie impossible" : "Partager mon résultat"}
-            </button>
-            <button
-              onClick={onFree}
-              className="rounded-xl border border-line bg-card px-5 py-2.5 font-semibold text-fg transition hover:border-accent"
-            >
-              Jouer en illimité
-            </button>
-          </div>
-          <p className="mt-4 text-sm text-muted">
-            <Countdown />
-          </p>
-        </>
-      ) : (
-        <button onClick={onNewGame} className="mt-5 rounded-xl bg-accent px-5 py-2.5 font-semibold text-page transition hover:brightness-110">
-          Nouvelle partie
-        </button>
-      )}
-    </section>
   );
 }

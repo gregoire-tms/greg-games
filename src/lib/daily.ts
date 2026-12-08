@@ -75,6 +75,22 @@ export function pickDaily<T>(items: readonly T[], salt: string, dayKey: string):
   return items[order[position]];
 }
 
+/**
+ * Les `count` entrées du jour (modes à plusieurs manches : Carte, Quiz). Même
+ * principe de cycles : aucune entrée ne revient avant que toutes soient passées.
+ */
+export function pickDailySet<T>(items: readonly T[], salt: string, dayKey: string, count: number): T[] {
+  const perCycle = Math.max(1, Math.floor(items.length / count));
+  const day = dayNumber(dayKey);
+  const cycle = Math.floor(day / perCycle);
+  const position = ((day % perCycle) + perCycle) % perCycle;
+  const order = seededShuffle(
+    items.map((_, i) => i),
+    hashString(`${salt}:${cycle}`),
+  );
+  return order.slice(position * count, position * count + count).map((i) => items[i]);
+}
+
 /** Millisecondes avant minuit à Paris (le prochain défi). */
 export function msUntilNextDay(date: Date = new Date()): number {
   const parts = new Intl.DateTimeFormat("en-GB", {

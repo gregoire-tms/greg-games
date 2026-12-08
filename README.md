@@ -36,7 +36,9 @@ src/
 │   ├── shared/               Commun à tous les modes : défi du jour / illimité, hardcore, stats, partage, recherche
 │   ├── classic/              Mode Classique (générique)
 │   ├── zoom/                 Mode Zoom (générique)
-│   └── carte/                Mode Carte, façon GeoGuessr (générique)
+│   ├── citation/             Mode Citation : qui a dit ça ? (générique)
+│   ├── carte/                Mode Carte, façon GeoGuessr (générique)
+│   └── quiz/                 Mode Quiz, questions à choix multiples (générique)
 ├── universes/
 │   ├── index.ts              Registre des univers (nom, couleur, modes dispo)
 │   └── hollow-knight/        Données de chaque univers
@@ -74,6 +76,14 @@ npm run carte:hollow-knight   # met à jour carte.json + les images de public/un
 - `src/universes/hollow-knight/carte.ts` : les captures à écarter (mal placées, trop difficiles…).
 - Les téléchargements et les positions calculées sont en cache dans `node_modules/.cache/` : relancer le script est rapide.
 
+**Mode Citation** : les répliques viennent du wiki français ([fr.hollowknight.wiki](https://fr.hollowknight.wiki)), celles qui contiennent le nom du personnage sont écartées.
+
+```bash
+npm run citations:hollow-knight   # met à jour citations.json
+```
+
+**Mode Quiz** : `src/universes/hollow-knight/quiz.ts` fabrique les questions à partir des données des autres modes (qui est-ce, qui a dit ça, zones, marchands, contenus) et ajoute quelques questions écrites à la main.
+
 Le script affiche à la fin les personnages sans zone, sans image ou au genre inconnu. Quand le wiki ne donne pas le genre, il est deviné à partir des pronoms (`"genderSource": "pronoms"` dans `wiki.json`) : à relire.
 
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
@@ -94,7 +104,9 @@ Le script affiche à la fin les personnages sans zone, sans image ou au genre in
 - [x] Mode Zoom (Hollow Knight & Silksong)
 - [ ] Clash Royale dans le mode Classique (valide que le moteur est vraiment générique)
 - [x] Mode Carte (Hallownest)
-- [ ] Modes Citation, Quiz ; Pharloom dans le mode Carte
+- [x] Mode Citation (répliques du wiki français)
+- [x] Mode Quiz (questions fabriquées à partir des données + culture générale)
+- [ ] Pharloom dans le mode Carte, répliques de Silksong (pas encore sur le wiki français)
 - [ ] Autres univers : Outer Wilds, Clair Obscur, MCU, Game of Thrones, Harry Potter
 - [ ] Plus tard : comptes, classements, version anglaise
 

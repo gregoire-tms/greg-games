@@ -2,7 +2,7 @@
  * Règles du mode Carte : tirage des lieux, points selon la distance, partage.
  * Rien ici ne lit la date ni le hasard : c'est l'appelant qui les fournit.
  */
-import { dayNumber, hashString, seededShuffle } from "@/lib/daily";
+import { pickDailySet } from "@/lib/daily";
 
 /** Lieux par partie. */
 export const ROUNDS = 5;
@@ -37,20 +37,9 @@ export function verdict(points: number): string {
   return "Très loin !";
 }
 
-/**
- * Les lieux du défi du jour. Les jours sont groupés en cycles : aucun lieu ne
- * revient avant que tous soient passés.
- */
+/** Les lieux du défi du jour (aucun ne revient avant que tous soient passés). */
 export function dailyPlaces<T>(items: readonly T[], salt: string, dayKey: string, count = ROUNDS): T[] {
-  const perCycle = Math.max(1, Math.floor(items.length / count));
-  const day = dayNumber(dayKey);
-  const cycle = Math.floor(day / perCycle);
-  const position = ((day % perCycle) + perCycle) % perCycle;
-  const order = seededShuffle(
-    items.map((_, i) => i),
-    hashString(`${salt}:${cycle}`),
-  );
-  return order.slice(position * count, position * count + count).map((i) => items[i]);
+  return pickDailySet(items, salt, dayKey, count);
 }
 
 /** Un carré par lieu selon les points, puis le total. */
