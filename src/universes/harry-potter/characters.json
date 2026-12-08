@@ -1,0 +1,4833 @@
+[
+  {
+    "id": "harry-potter",
+    "wiki": "Harry Potter",
+    "name": "Harry Potter",
+    "aliases": [
+      "Le Survivant",
+      "Le-Garçon-Qui-A-Survécu",
+      "L'Élu",
+      "Indésirable n°1",
+      "Harvey ou Harold ou Howard",
+      "Le balafré"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore",
+      "Ministère de la Magie",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Daniel Radcliffe",
+    "patronus": "Cerf",
+    "family": [
+      {
+        "relation": "père",
+        "name": "James Potter"
+      },
+      {
+        "relation": "mère",
+        "name": "Lily Potter"
+      },
+      {
+        "relation": "épouse",
+        "name": "Ginny Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "James Potter II"
+      },
+      {
+        "relation": "fils",
+        "name": "Albus Potter"
+      },
+      {
+        "relation": "fille",
+        "name": "Lily Potter II"
+      },
+      {
+        "relation": "parrain",
+        "name": "Sirius Black"
+      },
+      {
+        "relation": "filleul",
+        "name": "Ted Lupin"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "ron-weasley",
+    "wiki": "Ron Weasley",
+    "name": "Ron Weasley",
+    "aliases": [
+      "Ronald Weasley",
+      "Ron",
+      "Ronnie",
+      "Whisky",
+      "Roi Ouistiti",
+      "Monsieur le maître du Mystère",
+      "Ron-Ron"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore",
+      "Ministère de la Magie",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Rupert Grint",
+    "patronus": "Jack Russell terrier",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Arthur Weasley"
+      },
+      {
+        "relation": "mère",
+        "name": "Molly Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Bill Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Charlie Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Percy Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Fred Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "George Weasley"
+      },
+      {
+        "relation": "sœur",
+        "name": "Ginny Weasley"
+      },
+      {
+        "relation": "épouse",
+        "name": "Hermione Granger"
+      },
+      {
+        "relation": "fille",
+        "name": "Rose Granger-Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Hugo Granger-Weasley"
+      },
+      {
+        "relation": "filleul",
+        "name": "James Potter II"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "hermione-granger",
+    "wiki": "Hermione Granger",
+    "name": "Hermione Granger",
+    "aliases": [
+      "Herrrmion et Herrr-mion-neû",
+      "Hermy",
+      "Er-my-nie",
+      "Her-mignonne",
+      "Miss Grant",
+      "Petite Miss Parfaite"
+    ],
+    "gender": "Féminin",
+    "blood": "Née-Moldue",
+    "species": "Humain",
+    "status": "Né-Moldu",
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore",
+      "Ministère de la Magie",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Emma Watson",
+    "patronus": "Loutre",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père d'Hermione Granger"
+      },
+      {
+        "relation": "mère",
+        "name": "Mère d'Hermione Granger"
+      },
+      {
+        "relation": "époux",
+        "name": "Ron Weasley"
+      },
+      {
+        "relation": "fille",
+        "name": "Rose Granger-Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Hugo Granger-Weasley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "ginny-weasley",
+    "wiki": "Ginny Weasley",
+    "name": "Ginny Weasley",
+    "aliases": [
+      "Ginevra Weasley",
+      "Ginny"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Bonnie Wright",
+    "patronus": "Cheval",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Arthur Weasley"
+      },
+      {
+        "relation": "mère",
+        "name": "Molly Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Bill Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Charlie Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Percy Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Fred Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "George Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Ron Weasley"
+      },
+      {
+        "relation": "époux",
+        "name": "Harry Potter"
+      },
+      {
+        "relation": "fils",
+        "name": "James Potter II"
+      },
+      {
+        "relation": "fils",
+        "name": "Albus Potter"
+      },
+      {
+        "relation": "fille",
+        "name": "Lily Potter II"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "fred-weasley",
+    "wiki": "Fred Weasley",
+    "name": "Fred Weasley",
+    "aliases": [
+      "Forge",
+      "Rongeur",
+      "Rapière",
+      "Freddie"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": "2 mai 1998",
+    "actor": "James Phelps",
+    "patronus": "Pie",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Arthur Weasley"
+      },
+      {
+        "relation": "mère",
+        "name": "Molly Prewett"
+      },
+      {
+        "relation": "frère",
+        "name": "Bill Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Charlie Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Percy Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Ron Weasley"
+      },
+      {
+        "relation": "sœur",
+        "name": "Ginny Weasley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "george-weasley",
+    "wiki": "George Weasley",
+    "name": "George Weasley",
+    "aliases": [
+      "Gred",
+      "Georgie",
+      "L'Oreille-Coupée"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Oliver Phelps",
+    "patronus": "Pie",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Arthur Weasley"
+      },
+      {
+        "relation": "mère",
+        "name": "Molly Prewett"
+      },
+      {
+        "relation": "frère",
+        "name": "Bill Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Charlie Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Percy Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Ron Weasley"
+      },
+      {
+        "relation": "sœur",
+        "name": "Ginny Weasley"
+      },
+      {
+        "relation": "épouse",
+        "name": "Angelina Johnson"
+      },
+      {
+        "relation": "fils",
+        "name": "Fred Weasley II"
+      },
+      {
+        "relation": "fille",
+        "name": "Roxanne Weasley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "percy-weasley",
+    "wiki": "Percy Weasley",
+    "name": "Percy Weasley",
+    "aliases": [
+      "Percy",
+      "Wistily",
+      "Perce",
+      "Roquet-en-chef"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Ministère de la Magie"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Chris Rankin",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Arthur Weasley"
+      },
+      {
+        "relation": "mère",
+        "name": "Molly Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Bill Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Charlie Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Fred Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "George Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Ron Weasley"
+      },
+      {
+        "relation": "sœur",
+        "name": "Ginny Weasley"
+      },
+      {
+        "relation": "épouse",
+        "name": "Audrey Weasley"
+      },
+      {
+        "relation": "fille",
+        "name": "Molly Weasley II"
+      },
+      {
+        "relation": "fille",
+        "name": "Lucy Weasley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "bill-weasley",
+    "wiki": "Bill Weasley",
+    "name": "Bill Weasley",
+    "aliases": [
+      "William Weasley",
+      "Bill",
+      "Bill l'inutile"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Richard Fish",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Arthur Weasley"
+      },
+      {
+        "relation": "mère",
+        "name": "Molly Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Charlie Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Percy Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Fred Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "George Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Ron Weasley"
+      },
+      {
+        "relation": "sœur",
+        "name": "Ginny Weasley"
+      },
+      {
+        "relation": "épouse",
+        "name": "Fleur Delacour"
+      },
+      {
+        "relation": "fille",
+        "name": "Victoire Weasley"
+      },
+      {
+        "relation": "fille",
+        "name": "Dominique Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Louis Weasley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "charlie-weasley",
+    "wiki": "Charlie Weasley",
+    "name": "Charlie Weasley",
+    "aliases": [
+      "Charles Weasley",
+      "Charlie",
+      "Tronche-de-rousseur"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Alex Crockford",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Arthur Weasley"
+      },
+      {
+        "relation": "mère",
+        "name": "Molly Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Bill Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Percy Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Fred Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "George Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Ron Weasley"
+      },
+      {
+        "relation": "sœur",
+        "name": "Ginny Weasley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "molly-weasley",
+    "wiki": "Molly Weasley",
+    "name": "Molly Weasley",
+    "aliases": [
+      "Molynette"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Julie Walters",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "époux",
+        "name": "Arthur Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Bill Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Charlie Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Percy Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Fred Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "George Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Ron Weasley"
+      },
+      {
+        "relation": "fille",
+        "name": "Ginny Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "Gideon Prewett"
+      },
+      {
+        "relation": "frère",
+        "name": "Fabian Prewett"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "arthur-weasley",
+    "wiki": "Arthur Weasley",
+    "name": "Arthur Weasley",
+    "aliases": [
+      "Weezly",
+      "Arnold Weasley"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Ministère de la Magie",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Mark Williams",
+    "patronus": "Belette",
+    "family": [
+      {
+        "relation": "épouse",
+        "name": "Molly Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Bill Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Charlie Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Percy Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Fred Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "George Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Ron Weasley"
+      },
+      {
+        "relation": "fille",
+        "name": "Ginny Weasley"
+      },
+      {
+        "relation": "père",
+        "name": "Septimus Weasley"
+      },
+      {
+        "relation": "mère",
+        "name": "Cedrella Weasley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "james-potter",
+    "wiki": "James Potter",
+    "name": "James Potter",
+    "aliases": [
+      "Cornedrue",
+      "James Potter (I)"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": "31 octobre 1981",
+    "actor": "Adrian Rawlins",
+    "patronus": "Cerf",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Fleamont Potter"
+      },
+      {
+        "relation": "mère",
+        "name": "Euphemia Potter"
+      },
+      {
+        "relation": "épouse",
+        "name": "Lily Potter"
+      },
+      {
+        "relation": "fils",
+        "name": "Harry Potter"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "lily-potter",
+    "wiki": "Lily Potter",
+    "name": "Lily Potter",
+    "aliases": [
+      "Lily Potter (I)"
+    ],
+    "gender": "Féminin",
+    "blood": "Née-Moldue",
+    "species": "Humain",
+    "status": "Né-Moldu",
+    "house": "Gryffondor",
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": "31 octobre 1981",
+    "actor": "Geraldine Somerville",
+    "patronus": "Biche",
+    "family": [
+      {
+        "relation": "sœur",
+        "name": "Pétunia Dursley"
+      },
+      {
+        "relation": "époux",
+        "name": "James Potter"
+      },
+      {
+        "relation": "fils",
+        "name": "Harry Potter"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "vernon-dursley",
+    "wiki": "Vernon Dursley",
+    "name": "Vernon Dursley",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Moldu",
+    "species": "Humain",
+    "status": "Moldu",
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Richard Griffiths",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "épouse",
+        "name": "Pétunia Dursley"
+      },
+      {
+        "relation": "fils",
+        "name": "Dudley Dursley"
+      },
+      {
+        "relation": "sœur",
+        "name": "Marge Dursley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "petunia-dursley",
+    "wiki": "Pétunia Dursley",
+    "name": "Pétunia Dursley",
+    "aliases": [
+      "Tunie",
+      "Petunia Dursley"
+    ],
+    "gender": "Féminin",
+    "blood": "Moldue",
+    "species": "Humain",
+    "status": "Moldu",
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": "Avant le 31 août 2020",
+    "actor": "Fiona Shaw",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Lily et Pétunia Evans"
+      },
+      {
+        "relation": "mère",
+        "name": "Mère de Lily et Pétunia Evans"
+      },
+      {
+        "relation": "époux",
+        "name": "Vernon Dursley"
+      },
+      {
+        "relation": "fils",
+        "name": "Dudley Dursley"
+      },
+      {
+        "relation": "sœur",
+        "name": "Lily Potter"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "dudley-dursley",
+    "wiki": "Dudley Dursley",
+    "name": "Dudley Dursley",
+    "aliases": [
+      "Dudlynouchet",
+      "Duddy",
+      "Diddy",
+      "Popkin",
+      "Big D",
+      "Dud"
+    ],
+    "gender": "Masculin",
+    "blood": "Moldu",
+    "species": "Humain",
+    "status": "Moldu",
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Harry Melling",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Vernon Dursley"
+      },
+      {
+        "relation": "mère",
+        "name": "Pétunia Dursley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "marjorie-dursley",
+    "wiki": "Marjorie Dursley",
+    "name": "Marjorie Dursley",
+    "aliases": [
+      "Tante Marge"
+    ],
+    "gender": "Féminin",
+    "blood": "Moldue",
+    "species": "Humain",
+    "status": "Moldu",
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Pam Ferris",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "frère",
+        "name": "Vernon Dursley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "teddy-lupin",
+    "wiki": "Ted Lupin",
+    "name": "Teddy Lupin",
+    "aliases": [
+      "Ted Lupin",
+      "Teddy",
+      "Edward Lupin"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Poufsouffle",
+    "groups": [],
+    "firstBook": 7,
+    "death": null,
+    "actor": "Luke Newberry",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Remus Lupin"
+      },
+      {
+        "relation": "mère",
+        "name": "Nymphadora Tonks"
+      },
+      {
+        "relation": "parrain",
+        "name": "Harry Potter"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "albus-dumbledore",
+    "wiki": "Albus Dumbledore",
+    "name": "Albus Dumbledore",
+    "aliases": [
+      "Monsieur le Grand Directeur",
+      "Monsieur le Chef des professeurs",
+      "Dambleudore",
+      "Mr Dumberton",
+      "Mr Dunderbore",
+      "Dumby"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Gryffondor",
+    "groups": [
+      "Ministère de la Magie",
+      "Ordre du Phénix",
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": "30 juin 1997",
+    "actor": "Richard Harris",
+    "patronus": "Phénix",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Perceval Dumbledore"
+      },
+      {
+        "relation": "mère",
+        "name": "Kendra Dumbledore"
+      },
+      {
+        "relation": "frère",
+        "name": "Abelforth Dumbledore"
+      },
+      {
+        "relation": "sœur",
+        "name": "Ariana Dumbledore"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "minerva-mcgonagall",
+    "wiki": "Minerva McGonagall",
+    "name": "Minerva McGonagall",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Gryffondor",
+    "groups": [
+      "Ministère de la Magie",
+      "Ordre du Phénix",
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Maggie Smith",
+    "patronus": "Chat",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Robert McGonagall"
+      },
+      {
+        "relation": "mère",
+        "name": "Isobel Ross"
+      },
+      {
+        "relation": "époux",
+        "name": "Elphinstone Urquart"
+      },
+      {
+        "relation": "frère",
+        "name": "Malcolm McGonagall"
+      },
+      {
+        "relation": "frère",
+        "name": "Robert McGonagall Jr."
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "severus-rogue",
+    "wiki": "Severus Rogue",
+    "name": "Severus Rogue",
+    "aliases": [
+      "Prince de Sang-Mêlé",
+      "Servilus",
+      "Servilo",
+      "Sev",
+      "Severus Snape"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Serpentard",
+    "groups": [
+      "Mangemorts",
+      "Ordre du Phénix",
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": "2 mai 1998",
+    "actor": "Alan Rickman",
+    "patronus": "Biche",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Tobias Rogue"
+      },
+      {
+        "relation": "mère",
+        "name": "Eileen Prince"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "rubeus-hagrid",
+    "wiki": "Rubeus Hagrid",
+    "name": "Rubeus Hagrid",
+    "aliases": [
+      "Hagger"
+    ],
+    "gender": "Masculin",
+    "blood": "Hybride",
+    "species": "Géant",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [
+      "Ordre du Phénix",
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Robbie Coltrane",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Rubeus Hagrid"
+      },
+      {
+        "relation": "mère",
+        "name": "Fridluva"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "filius-flitwick",
+    "wiki": "Filius Flitwick",
+    "name": "Filius Flitwick",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Hybride, sang de gobelin",
+    "species": "Gobelin",
+    "status": null,
+    "house": "Serdaigle",
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Warwick Davis",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "pomona-chourave",
+    "wiki": "Pomona Chourave",
+    "name": "Pomona Chourave",
+    "aliases": [
+      "Pomona Sprout"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Mêlé ou Sang-Pur",
+    "species": "Humain",
+    "status": null,
+    "house": "Poufsouffle",
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Miriam Margolyes",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "horace-slughorn",
+    "wiki": "Horace Slughorn",
+    "name": "Horace Slughorn",
+    "aliases": [
+      "Sluggy",
+      "Gros fossile obèse"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 6,
+    "death": null,
+    "actor": "Jim Broadbent",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "sibylle-trelawney",
+    "wiki": "Sibylle Trelawney",
+    "name": "Sibylle Trelawney",
+    "aliases": [
+      "Sybill Trelawney"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Serdaigle",
+    "groups": [],
+    "firstBook": 3,
+    "death": null,
+    "actor": "Emma Thompson",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "remus-lupin",
+    "wiki": "Remus Lupin",
+    "name": "Remus Lupin",
+    "aliases": [
+      "Lunard",
+      "Lupin le turlupin zinzin",
+      "Romulus"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé / Loup-garou",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Gryffondor",
+    "groups": [
+      "Ordre du Phénix",
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 3,
+    "death": "2 mai 1998",
+    "actor": "David Thewlis",
+    "patronus": "Loup",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Lyall Lupin"
+      },
+      {
+        "relation": "mère",
+        "name": "Espérance Howell"
+      },
+      {
+        "relation": "épouse",
+        "name": "Nymphadora Tonks"
+      },
+      {
+        "relation": "fils",
+        "name": "Ted Lupin"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "gilderoy-lockhart",
+    "wiki": "Gilderoy Lockhart",
+    "name": "Gilderoy Lockhart",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Serdaigle",
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 2,
+    "death": null,
+    "actor": "Kenneth Branagh",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "quirinus-quirrell",
+    "wiki": "Quirinus Quirrell",
+    "name": "Quirinus Quirrell",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Serdaigle",
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": "4 juin 1992",
+    "actor": "Ian Hart",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "dolores-ombrage",
+    "wiki": "Dolores Ombrage",
+    "name": "Dolores Ombrage",
+    "aliases": [
+      "Dolores Umbridge"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Serpentard",
+    "groups": [
+      "Ministère de la Magie",
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 5,
+    "death": null,
+    "actor": "Imelda Staunton",
+    "patronus": "Chat",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Orford Ombrage"
+      },
+      {
+        "relation": "mère",
+        "name": "Ellen Cracknell"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "alastor-maugrey",
+    "wiki": "Alastor Maugrey",
+    "name": "Alastor Maugrey",
+    "aliases": [
+      "Fol Œil",
+      "Alastor Moody"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": null,
+    "groups": [
+      "Ministère de la Magie",
+      "Ordre du Phénix",
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 4,
+    "death": "27 juillet 1997",
+    "actor": "Brendan Gleeson",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "argus-rusard",
+    "wiki": "Argus Rusard",
+    "name": "Argus Rusard",
+    "aliases": [
+      "Argus Filch"
+    ],
+    "gender": "Masculin",
+    "blood": "Cracmol",
+    "species": "Humain",
+    "status": "Cracmol",
+    "house": null,
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "David Bradley",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "pompom-pomfresh",
+    "wiki": "Pompom Pomfresh",
+    "name": "Pompom Pomfresh",
+    "aliases": [
+      "Poppy Pomfrey"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Gemma Jones",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "renee-bibine",
+    "wiki": "Renée Bibine",
+    "name": "Renée Bibine",
+    "aliases": [
+      "Rolanda Hooch"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Zoë Wanamaker",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "cuthbert-binns",
+    "wiki": "Cuthbert Binns",
+    "name": "Cuthbert Binns",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Fantôme",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Jason Anthony",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "firenze",
+    "wiki": "Firenze",
+    "name": "Firenze",
+    "aliases": [
+      "Percheron",
+      "Le cheval",
+      "Le canasson"
+    ],
+    "gender": "Masculin",
+    "blood": "Centaure",
+    "species": "Centaure",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Ray Fearon",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "wilhelmina-gobe-planche",
+    "wiki": "Wilhelmina Gobe-Planche",
+    "name": "Wilhelmina Gobe-Planche",
+    "aliases": [
+      "Wilhelmina Grubbly-Plank"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 4,
+    "death": null,
+    "actor": "Apple Brook",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "charity-burbage",
+    "wiki": "Charity Burbage",
+    "name": "Charity Burbage",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 7,
+    "death": "1997",
+    "actor": "Carolyn Pickles",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "amycus-carrow",
+    "wiki": "Amycus Carrow",
+    "name": "Amycus Carrow",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 6,
+    "death": null,
+    "actor": "Ralph Ineson",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "sœur",
+        "name": "Alecto Carrow"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "alecto-carrow",
+    "wiki": "Alecto Carrow",
+    "name": "Alecto Carrow",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 6,
+    "death": null,
+    "actor": "Suzie Toase",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "frère",
+        "name": "Amycus Carrow"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "phineas-black",
+    "wiki": "Phineas Black",
+    "name": "Phineas Black",
+    "aliases": [
+      "Phineas Nigellus Black"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [
+      "Ordre du Phénix",
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 5,
+    "death": "1925",
+    "actor": "John Atterbury",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "frère",
+        "name": "Sirius Black I"
+      },
+      {
+        "relation": "sœur",
+        "name": "Elladora Black"
+      },
+      {
+        "relation": "sœur",
+        "name": "Iola Black"
+      },
+      {
+        "relation": "épouse",
+        "name": "Ursula Flint"
+      },
+      {
+        "relation": "fils",
+        "name": "Sirius Black II"
+      },
+      {
+        "relation": "fils",
+        "name": "Arcturus Black II"
+      },
+      {
+        "relation": "fille",
+        "name": "Belvina Black"
+      },
+      {
+        "relation": "fils",
+        "name": "Cygnus Black II"
+      },
+      {
+        "relation": "fils",
+        "name": "Phineas Black II"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "drago-malefoy",
+    "wiki": "Drago Malefoy",
+    "name": "Drago Malefoy",
+    "aliases": [
+      "Draco Malfoy"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Tom Felton",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Lucius Malefoy"
+      },
+      {
+        "relation": "mère",
+        "name": "Narcissa Malefoy"
+      },
+      {
+        "relation": "épouse",
+        "name": "Astoria Greengrass"
+      },
+      {
+        "relation": "fils",
+        "name": "Scorpius Hyperion Malefoy"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "neville-londubat",
+    "wiki": "Neville Londubat",
+    "name": "Neville Londubat",
+    "aliases": [
+      "Neville Longbottom"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore",
+      "Ministère de la Magie",
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Matthew Lewis",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Frank Londubat"
+      },
+      {
+        "relation": "mère",
+        "name": "Alice Londubat"
+      },
+      {
+        "relation": "épouse",
+        "name": "Hannah Abbot"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "luna-lovegood",
+    "wiki": "Luna Lovegood",
+    "name": "Luna Lovegood",
+    "aliases": [
+      "Loufoca"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Serdaigle",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 5,
+    "death": null,
+    "actor": "Evanna Lynch",
+    "patronus": "Lièvre",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Xenophilius Lovegood"
+      },
+      {
+        "relation": "mère",
+        "name": "Pandora Lovegood"
+      },
+      {
+        "relation": "époux",
+        "name": "Rolf Dragonneau"
+      },
+      {
+        "relation": "fils",
+        "name": "Lorcan Dragonneau"
+      },
+      {
+        "relation": "fils",
+        "name": "Lysander Dragonneau"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "cho-chang",
+    "wiki": "Cho Chang",
+    "name": "Cho Chang",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Serdaigle",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 3,
+    "death": null,
+    "actor": "Katie Leung",
+    "patronus": "Cygne",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Cho Chang"
+      },
+      {
+        "relation": "mère",
+        "name": "Mère de Cho Chang"
+      },
+      {
+        "relation": "mari",
+        "name": "Moldu"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "cedric-diggory",
+    "wiki": "Cedric Diggory",
+    "name": "Cedric Diggory",
+    "aliases": [
+      "Ced",
+      "Bellâtre de Diggory"
+    ],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": "Poufsouffle",
+    "groups": [],
+    "firstBook": 3,
+    "death": "24 juin 1995",
+    "actor": "Robert Pattinson",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Amos Diggory"
+      },
+      {
+        "relation": "mère",
+        "name": "Mère de Cedric Diggory"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "seamus-finnigan",
+    "wiki": "Seamus Finnigan",
+    "name": "Seamus Finnigan",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Devon Murray",
+    "patronus": "Renard",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Seamus Finnigan"
+      },
+      {
+        "relation": "mère",
+        "name": "Mère de Seamus Finnigan"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "dean-thomas",
+    "wiki": "Dean Thomas",
+    "name": "Dean Thomas",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Alfred Enoch",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "lavande-brown",
+    "wiki": "Lavande Brown",
+    "name": "Lavande Brown",
+    "aliases": [
+      "Lavender Brown"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": "2 mai 1998",
+    "actor": "Kathleen Cauley",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "parvati-patil",
+    "wiki": "Parvati Patil",
+    "name": "Parvati Patil",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Sitara Shah",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "padma-patil",
+    "wiki": "Padma Patil",
+    "name": "Padma Patil",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Serdaigle",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Afshan Azad",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "vincent-crabbe",
+    "wiki": "Vincent Crabbe",
+    "name": "Vincent Crabbe",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 1,
+    "death": "2 mai 1998",
+    "actor": "Jamie Waylett",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Crabbe"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "gregory-goyle",
+    "wiki": "Gregory Goyle",
+    "name": "Gregory Goyle",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Josh Herdman",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Goyle"
+      },
+      {
+        "relation": "mère",
+        "name": "Mère de Gregory Goyle"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "pansy-parkinson",
+    "wiki": "Pansy Parkinson",
+    "name": "Pansy Parkinson",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sang-Pur ou Sang-Mêlé",
+    "species": "Humain",
+    "status": null,
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Katherine Nicholson",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "olivier-dubois",
+    "wiki": "Olivier Dubois",
+    "name": "Olivier Dubois",
+    "aliases": [
+      "Oliver Wood"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé ou Sang-Pur",
+    "species": "Humain",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Sean Biggerstaff",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "angelina-johnson",
+    "wiki": "Angelina Johnson",
+    "name": "Angelina Johnson",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "",
+    "species": null,
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Danielle Tabor",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "époux",
+        "name": "George Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Fred Weasley II"
+      },
+      {
+        "relation": "fille",
+        "name": "Roxanne Weasley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "katie-bell",
+    "wiki": "Katie Bell",
+    "name": "Katie Bell",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Emily Dale",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "lee-jordan",
+    "wiki": "Lee Jordan",
+    "name": "Lee Jordan",
+    "aliases": [
+      "Rivière"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur ou Sang-Mêlé",
+    "species": "Humain",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Luke Youngblood",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Lee Jordan"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "colin-crivey",
+    "wiki": "Colin Crivey",
+    "name": "Colin Crivey",
+    "aliases": [
+      "Colin Creevey"
+    ],
+    "gender": "Masculin",
+    "blood": "Né-Moldu",
+    "species": "Humain",
+    "status": "Né-Moldu",
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 2,
+    "death": "2 mai 1998",
+    "actor": "Hugh Mitchell",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Colin et Dennis Crivey"
+      },
+      {
+        "relation": "frère",
+        "name": "Dennis Crivey"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "ernie-macmillan",
+    "wiki": "Ernie Macmillan",
+    "name": "Ernie Macmillan",
+    "aliases": [
+      "Ernie"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Poufsouffle",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 2,
+    "death": null,
+    "actor": "Louis Doyle",
+    "patronus": "Sanglier",
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "justin-finch-fletchley",
+    "wiki": "Justin Finch-Fletchley",
+    "name": "Justin Finch-Fletchley",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Né-Moldu",
+    "species": "Humain",
+    "status": "Né-Moldu",
+    "house": "Poufsouffle",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Edward Randell",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "hannah-abbot",
+    "wiki": "Hannah Abbot",
+    "name": "Hannah Abbot",
+    "aliases": [
+      "Hannah Abbott"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Poufsouffle",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Charlotte Skeoch",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "mère",
+        "name": "Mère d'Hannah Abbot"
+      },
+      {
+        "relation": "époux",
+        "name": "Neville Londubat"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "romilda-vane",
+    "wiki": "Romilda Vane",
+    "name": "Romilda Vane",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [],
+    "firstBook": 6,
+    "death": null,
+    "actor": "Anna Shaffer",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "cormac-mclaggen",
+    "wiki": "Cormac McLaggen",
+    "name": "Cormac McLaggen",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [],
+    "firstBook": 6,
+    "death": null,
+    "actor": "Freddie Stroma",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Cormac McLaggen"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "blaise-zabini",
+    "wiki": "Blaise Zabini",
+    "name": "Blaise Zabini",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Pur ou Sang-Mêlé",
+    "species": "Humain",
+    "status": null,
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Louis Cordice",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "marcus-flint",
+    "wiki": "Marcus Flint",
+    "name": "Marcus Flint",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Jamie Yeates",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "mimi-geignarde",
+    "wiki": "Mimi Geignarde",
+    "name": "Mimi Geignarde",
+    "aliases": [
+      "Myrtle Warren",
+      "La grosse Mimi",
+      "Mimi la moche",
+      "Mimi râleuse",
+      "Mimi minable",
+      "Mimi boutonneuse"
+    ],
+    "gender": "Féminin",
+    "blood": "Née-Moldue",
+    "species": "Humain",
+    "status": "Né-Moldu",
+    "house": "Serdaigle",
+    "groups": [],
+    "firstBook": 2,
+    "death": "Juin 1943",
+    "actor": "Shirley Henderson",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "nick-quasi-sans-tete",
+    "wiki": "Nick Quasi-Sans-Tête",
+    "name": "Nick Quasi-Sans-Tête",
+    "aliases": [
+      "Sir Nicholas de Mimsy-Porpington",
+      "Sir Nicholas",
+      "Nick",
+      "Nick Quasi-Infect",
+      "Nicholas de Mimsy-Porpington"
+    ],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Fantôme",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [],
+    "firstBook": 1,
+    "death": "31 octobre 1492",
+    "actor": "John Cleese",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "peeves",
+    "wiki": "Peeves",
+    "name": "Peeves",
+    "aliases": [
+      "Peevy"
+    ],
+    "gender": null,
+    "blood": "Esprit frappeur",
+    "species": "Esprit frappeur",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Rik Mayall",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "baron-sanglant",
+    "wiki": "Baron Sanglant",
+    "name": "Baron Sanglant",
+    "aliases": [
+      "Votre sanglante excellence",
+      "Monsieur le Baron",
+      "Bloody Baron"
+    ],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Fantôme",
+    "status": null,
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Terence Bayler",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "dame-grise",
+    "wiki": "Dame Grise",
+    "name": "Dame Grise",
+    "aliases": [
+      "Helena Serdaigle",
+      "Helena Ravenclaw"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Serdaigle",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Nina Young",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "mère",
+        "name": "Rowena Serdaigle"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "moine-gras",
+    "wiki": "Moine Gras",
+    "name": "Moine Gras",
+    "aliases": [
+      "Fat Friar"
+    ],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": "Poufsouffle",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Simon Fisher-Becker",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "godric-gryffondor",
+    "wiki": "Godric Gryffondor",
+    "name": "Godric Gryffondor",
+    "aliases": [
+      "Godric Gryffindor"
+    ],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [],
+    "firstBook": 2,
+    "death": "Moyen Âge",
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "salazar-serpentard",
+    "wiki": "Salazar Serpentard",
+    "name": "Salazar Serpentard",
+    "aliases": [
+      "Salazar Slytherin"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 2,
+    "death": "Moyen Âge",
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "rowena-serdaigle",
+    "wiki": "Rowena Serdaigle",
+    "name": "Rowena Serdaigle",
+    "aliases": [
+      "Rowena Ravenclaw"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Serdaigle",
+    "groups": [],
+    "firstBook": 2,
+    "death": "Moyen Âge",
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "fille",
+        "name": "Helena Serdaigle"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "helga-poufsouffle",
+    "wiki": "Helga Poufsouffle",
+    "name": "Helga Poufsouffle",
+    "aliases": [
+      "Helga Hufflepuff"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Poufsouffle",
+    "groups": [],
+    "firstBook": 2,
+    "death": "Moyen Âge",
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "sirius-black",
+    "wiki": "Sirius Black",
+    "name": "Sirius Black",
+    "aliases": [
+      "Patmol",
+      "Sniffle",
+      "Sérieux Black"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Gryffondor",
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": "18 juin 1996",
+    "actor": "Gary Oldman",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Orion Black"
+      },
+      {
+        "relation": "mère",
+        "name": "Walburga Black"
+      },
+      {
+        "relation": "frère",
+        "name": "Regulus Black"
+      },
+      {
+        "relation": "filleul",
+        "name": "Harry Potter"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "peter-pettigrow",
+    "wiki": "Peter Pettigrow",
+    "name": "Peter Pettigrow",
+    "aliases": [
+      "Peter Pettigrew",
+      "Queudver",
+      "Croûtard",
+      "Petit Queudver"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur ou Sang-Mêlé",
+    "species": "Humain",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [
+      "Mangemorts",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": "Mars 1998",
+    "actor": "Timothy Spall",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "regulus-black",
+    "wiki": "Regulus Black",
+    "name": "Regulus Black",
+    "aliases": [
+      "R.A.B."
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 5,
+    "death": "1979",
+    "actor": "Tom Moorcroft",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Orion Black"
+      },
+      {
+        "relation": "mère",
+        "name": "Walburga Black"
+      },
+      {
+        "relation": "frère",
+        "name": "Sirius Black"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "nymphadora-tonks",
+    "wiki": "Nymphadora Tonks",
+    "name": "Nymphadora Tonks",
+    "aliases": [
+      "Tonks",
+      "Dora"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Poufsouffle",
+    "groups": [
+      "Ministère de la Magie",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 5,
+    "death": "2 mai 1998",
+    "actor": "Natalia Tena",
+    "patronus": "Lièvre",
+    "family": [
+      {
+        "relation": "mère",
+        "name": "Andromeda Tonks"
+      },
+      {
+        "relation": "père",
+        "name": "Ted Tonks"
+      },
+      {
+        "relation": "époux",
+        "name": "Remus Lupin"
+      },
+      {
+        "relation": "fils",
+        "name": "Ted Lupin"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "kingsley-shacklebolt",
+    "wiki": "Kingsley Shacklebolt",
+    "name": "Kingsley Shacklebolt",
+    "aliases": [
+      "Royal"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": null,
+    "groups": [
+      "Ministère de la Magie",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 5,
+    "death": null,
+    "actor": "George Harris",
+    "patronus": "Lynx",
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "mondingus-fletcher",
+    "wiki": "Mondingus Fletcher",
+    "name": "Mondingus Fletcher",
+    "aliases": [
+      "Ding",
+      "Mundungus Fletcher"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": null,
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 2,
+    "death": null,
+    "actor": "Andy Linden",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "arabella-figg",
+    "wiki": "Arabella Figg",
+    "name": "Arabella Figg",
+    "aliases": [
+      "Figgy"
+    ],
+    "gender": "Féminin",
+    "blood": "Cracmol",
+    "species": "Humain",
+    "status": "Cracmol",
+    "house": null,
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Kathryn Hunter",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "elphias-doge",
+    "wiki": "Elphias Doge",
+    "name": "Elphias Doge",
+    "aliases": [
+      "Dodgy",
+      "Haleine de chien"
+    ],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ministère de la Magie",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 5,
+    "death": null,
+    "actor": "Peter Cartwright",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "abelforth-dumbledore",
+    "wiki": "Abelforth Dumbledore",
+    "name": "Abelforth Dumbledore",
+    "aliases": [
+      "Ab",
+      "Aberforth Dumbledore"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": null,
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 4,
+    "death": null,
+    "actor": "Jim McManus",
+    "patronus": "Bouc",
+    "family": [
+      {
+        "relation": "père",
+        "name": "Perceval Dumbledore"
+      },
+      {
+        "relation": "mère",
+        "name": "Kendra Dumbledore"
+      },
+      {
+        "relation": "frère",
+        "name": "Albus Dumbledore"
+      },
+      {
+        "relation": "sœur",
+        "name": "Ariana Dumbledore"
+      },
+      {
+        "relation": "fils",
+        "name": "Croyance Bellebosse"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "ariana-dumbledore",
+    "wiki": "Ariana Dumbledore",
+    "name": "Ariana Dumbledore",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": null,
+    "groups": [],
+    "firstBook": 7,
+    "death": "Été 1899",
+    "actor": "Hebe Beardsall",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Perceval Dumbledore"
+      },
+      {
+        "relation": "mère",
+        "name": "Kendra Dumbledore"
+      },
+      {
+        "relation": "frère",
+        "name": "Albus Dumbledore"
+      },
+      {
+        "relation": "frère",
+        "name": "Abelforth Dumbledore"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "frank-londubat",
+    "wiki": "Frank Londubat",
+    "name": "Frank Londubat",
+    "aliases": [
+      "Frank Longbottom"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": null,
+    "groups": [
+      "Ministère de la Magie",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 4,
+    "death": null,
+    "actor": "James Payton",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "épouse",
+        "name": "Alice Londubat"
+      },
+      {
+        "relation": "fils",
+        "name": "Neville Londubat"
+      },
+      {
+        "relation": "mère",
+        "name": "Augusta Londubat"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "alice-londubat",
+    "wiki": "Alice Londubat",
+    "name": "Alice Londubat",
+    "aliases": [
+      "Alice Longbottom"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": null,
+    "groups": [
+      "Ministère de la Magie",
+      "Ordre du Phénix"
+    ],
+    "firstBook": 4,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "époux",
+        "name": "Frank Londubat"
+      },
+      {
+        "relation": "fils",
+        "name": "Neville Londubat"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "augusta-londubat",
+    "wiki": "Augusta Londubat",
+    "name": "Augusta Londubat",
+    "aliases": [
+      "Augusta Longbottom"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Ninette Finch",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "fils",
+        "name": "Frank Londubat"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "andromeda-tonks",
+    "wiki": "Andromeda Tonks",
+    "name": "Andromeda Tonks",
+    "aliases": [
+      "Dromeda"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 5,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Cygnus Black III"
+      },
+      {
+        "relation": "mère",
+        "name": "Druella Rosier"
+      },
+      {
+        "relation": "époux",
+        "name": "Ted Tonks"
+      },
+      {
+        "relation": "fille",
+        "name": "Nymphadora Tonks"
+      },
+      {
+        "relation": "sœur",
+        "name": "Bellatrix Lestrange"
+      },
+      {
+        "relation": "sœur",
+        "name": "Narcissa Malefoy"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "ted-tonks",
+    "wiki": "Ted Tonks",
+    "name": "Ted Tonks",
+    "aliases": [
+      "Edward Tonks"
+    ],
+    "gender": "Masculin",
+    "blood": "Né-Moldu",
+    "species": "Humain",
+    "status": "Né-Moldu",
+    "house": null,
+    "groups": [],
+    "firstBook": 5,
+    "death": "Mars 1998",
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "épouse",
+        "name": "Andromeda Tonks"
+      },
+      {
+        "relation": "fille",
+        "name": "Nymphadora Tonks"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "tom-jedusor",
+    "wiki": "Tom Jedusor",
+    "name": "Tom Jedusor",
+    "aliases": [
+      "Tom Elvis Jedusor Lord Voldemort",
+      "Lord Voldemort",
+      "Voldemort",
+      "Vous-Savez-Qui",
+      "Le Seigneur des Ténèbres",
+      "Tom Riddle"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Serpentard",
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 1,
+    "death": "2 mai 1998",
+    "actor": "Ralph Fiennes",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Tom Jedusor Sr."
+      },
+      {
+        "relation": "mère",
+        "name": "Merope Gaunt"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "lucius-malefoy",
+    "wiki": "Lucius Malefoy",
+    "name": "Lucius Malefoy",
+    "aliases": [
+      "Lucius Malfoy"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Jason Isaacs",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Abraxas Malefoy"
+      },
+      {
+        "relation": "épouse",
+        "name": "Narcissa Malefoy"
+      },
+      {
+        "relation": "fils",
+        "name": "Drago Malefoy"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "narcissa-malefoy",
+    "wiki": "Narcissa Malefoy",
+    "name": "Narcissa Malefoy",
+    "aliases": [
+      "Cissy",
+      "Narcissa Malfoy"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Helen McCrory",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Cygnus Black III"
+      },
+      {
+        "relation": "mère",
+        "name": "Druella Rosier"
+      },
+      {
+        "relation": "époux",
+        "name": "Lucius Malefoy"
+      },
+      {
+        "relation": "fils",
+        "name": "Drago Malefoy"
+      },
+      {
+        "relation": "sœur",
+        "name": "Bellatrix Lestrange"
+      },
+      {
+        "relation": "sœur",
+        "name": "Andromeda Tonks"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "bellatrix-lestrange",
+    "wiki": "Bellatrix Lestrange",
+    "name": "Bellatrix Lestrange",
+    "aliases": [
+      "Bella"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 4,
+    "death": "2 mai 1998",
+    "actor": "Helena Bonham Carter",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "époux",
+        "name": "Rodolphus Lestrange"
+      },
+      {
+        "relation": "sœur",
+        "name": "Narcissa Malefoy"
+      },
+      {
+        "relation": "mère",
+        "name": "Druella Rosier"
+      },
+      {
+        "relation": "père",
+        "name": "Cygnus Black III"
+      },
+      {
+        "relation": "sœur",
+        "name": "Andromeda Tonks"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "barty-croupton-jr",
+    "wiki": "Barty Croupton Jr.",
+    "name": "Barty Croupton Jr.",
+    "aliases": [
+      "Bartemius Croupton Jr.",
+      "Bartemius Crouch Jr."
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": null,
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 4,
+    "death": "Entre 1995 et 1996",
+    "actor": "David Tennant",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Barty Croupton Sr."
+      },
+      {
+        "relation": "mère",
+        "name": "Mère de Barty Croupton Jr."
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "fenrir-greyback",
+    "wiki": "Fenrir Greyback",
+    "name": "Fenrir Greyback",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier / Loup-garou",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 6,
+    "death": null,
+    "actor": "Dave Legeno",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "antonin-dolohov",
+    "wiki": "Antonin Dolohov",
+    "name": "Antonin Dolohov",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Pur ou Sang-Mêlé",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 4,
+    "death": null,
+    "actor": "Arben Bajraktaraj",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "walden-macnair",
+    "wiki": "Walden Macnair",
+    "name": "Walden Macnair",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Mangemorts",
+      "Ministère de la Magie"
+    ],
+    "firstBook": 3,
+    "death": null,
+    "actor": "Peter Best",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "corban-yaxley",
+    "wiki": "Corban Yaxley",
+    "name": "Corban Yaxley",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": null,
+    "groups": [
+      "Mangemorts",
+      "Ministère de la Magie"
+    ],
+    "firstBook": 6,
+    "death": null,
+    "actor": "Peter Mullan",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "igor-karkaroff",
+    "wiki": "Igor Karkaroff",
+    "name": "Igor Karkaroff",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 4,
+    "death": "1996",
+    "actor": "Pedja Bjelac",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "merope-gaunt",
+    "wiki": "Merope Gaunt",
+    "name": "Merope Gaunt",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": null,
+    "groups": [],
+    "firstBook": 2,
+    "death": "31 décembre 1926",
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Elvis Gaunt"
+      },
+      {
+        "relation": "frère",
+        "name": "Morfin Gaunt"
+      },
+      {
+        "relation": "époux",
+        "name": "Tom Jedusor Sr."
+      },
+      {
+        "relation": "fils",
+        "name": "Tom Jedusor"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "cornelius-fudge",
+    "wiki": "Cornelius Fudge",
+    "name": "Cornelius Fudge",
+    "aliases": [
+      "Éventreur de gobelins"
+    ],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ministère de la Magie"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Robert Hardy",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "épouse",
+        "name": "Épouse de Cornelius Fudge"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "rufus-scrimgeour",
+    "wiki": "Rufus Scrimgeour",
+    "name": "Rufus Scrimgeour",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ministère de la Magie"
+    ],
+    "firstBook": 5,
+    "death": "1997",
+    "actor": "Bill Nighy",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "pius-thicknesse",
+    "wiki": "Pius Thicknesse",
+    "name": "Pius Thicknesse",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Pur ou Sang-Mêlé",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 7,
+    "death": null,
+    "actor": "Guy Henry",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "barty-croupton-sr",
+    "wiki": "Barty Croupton Sr.",
+    "name": "Barty Croupton Sr.",
+    "aliases": [
+      "Bartemius Croupton",
+      "Barty",
+      "Bartemius Crouch Sr."
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": null,
+    "groups": [
+      "Ministère de la Magie"
+    ],
+    "firstBook": 4,
+    "death": "27 mai 1995",
+    "actor": "Roger Lloyd Pack",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "épouse",
+        "name": "Mère de Barty Croupton Jr."
+      },
+      {
+        "relation": "fils",
+        "name": "Barty Croupton Jr."
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "ludo-verpey",
+    "wiki": "Ludo Verpey",
+    "name": "Ludo Verpey",
+    "aliases": [
+      "Ludo",
+      "Monsieur Véerpé",
+      "Ludovic Bagman"
+    ],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ministère de la Magie"
+    ],
+    "firstBook": 4,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Ludo Verpey"
+      },
+      {
+        "relation": "frère",
+        "name": "Otto Verpey"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "amos-diggory",
+    "wiki": "Amos Diggory",
+    "name": "Amos Diggory",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ministère de la Magie"
+    ],
+    "firstBook": 4,
+    "death": null,
+    "actor": "Jeff Rawle",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "épouse",
+        "name": "Mère de Cedric Diggory"
+      },
+      {
+        "relation": "fils",
+        "name": "Cedric Diggory"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "mafalda-hopkrik",
+    "wiki": "Mafalda Hopkrik",
+    "name": "Mafalda Hopkrik",
+    "aliases": [
+      "Mafalda Hopkirk"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ministère de la Magie"
+    ],
+    "firstBook": 2,
+    "death": null,
+    "actor": "Jessica Stevenson",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "rita-skeeter",
+    "wiki": "Rita Skeeter",
+    "name": "Rita Skeeter",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 4,
+    "death": null,
+    "actor": "Miranda Richardson",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "fleur-delacour",
+    "wiki": "Fleur Delacour",
+    "name": "Fleur Delacour",
+    "aliases": [
+      "Fleurk"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang de Vélane",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 4,
+    "death": null,
+    "actor": "Clémence Poésy",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Monsieur Delacour"
+      },
+      {
+        "relation": "mère",
+        "name": "Apolline Delacour"
+      },
+      {
+        "relation": "sœur",
+        "name": "Gabrielle Delacour"
+      },
+      {
+        "relation": "époux",
+        "name": "Bill Weasley"
+      },
+      {
+        "relation": "fille",
+        "name": "Victoire Weasley"
+      },
+      {
+        "relation": "fille",
+        "name": "Dominique Weasley"
+      },
+      {
+        "relation": "fils",
+        "name": "Louis Weasley"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "gabrielle-delacour",
+    "wiki": "Gabrielle Delacour",
+    "name": "Gabrielle Delacour",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sang de Vélane",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 4,
+    "death": null,
+    "actor": "Angelica Mandy",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Monsieur Delacour"
+      },
+      {
+        "relation": "mère",
+        "name": "Apolline Delacour"
+      },
+      {
+        "relation": "sœur",
+        "name": "Fleur Delacour"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "viktor-krum",
+    "wiki": "Viktor Krum",
+    "name": "Viktor Krum",
+    "aliases": [
+      "Vicky"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur ou Sang-Mêlé",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 4,
+    "death": null,
+    "actor": "Stanislav Ianevski",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Viktor Krum"
+      },
+      {
+        "relation": "mère",
+        "name": "Mère de Viktor Krum"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "olympe-maxime",
+    "wiki": "Olympe Maxime",
+    "name": "Olympe Maxime",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Hybride",
+    "species": "Géant",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 4,
+    "death": null,
+    "actor": "Frances de la Tour",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "gellert-grindelwald",
+    "wiki": "Gellert Grindelwald",
+    "name": "Gellert Grindelwald",
+    "aliases": [
+      "Percival Graves",
+      "Abernathy"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé ou Sang-Pur",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": "Mars 1998",
+    "actor": "Jamie Campbell Bower",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "bathilda-tourdesac",
+    "wiki": "Bathilda Tourdesac",
+    "name": "Bathilda Tourdesac",
+    "aliases": [
+      "Bathilda Bagshot"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": "1997",
+    "actor": "Hazel Douglas",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "xenophilius-lovegood",
+    "wiki": "Xenophilius Lovegood",
+    "name": "Xenophilius Lovegood",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 5,
+    "death": null,
+    "actor": "Rhys Ifans",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "épouse",
+        "name": "Pandora Lovegood"
+      },
+      {
+        "relation": "fille",
+        "name": "Luna Lovegood"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "garrick-ollivander",
+    "wiki": "Garrick Ollivander",
+    "name": "Garrick Ollivander",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Serdaigle",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "John Hurt",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Gervais Ollivander"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "nicolas-flamel",
+    "wiki": "Nicolas Flamel",
+    "name": "Nicolas Flamel",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": "Vers 1992",
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "épouse",
+        "name": "Pernelle Flamel"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "madame-rosmerta",
+    "wiki": "Madame Rosmerta",
+    "name": "Madame Rosmerta",
+    "aliases": [
+      "Madam Rosmerta"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 3,
+    "death": null,
+    "actor": "Julie Christie",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "stan-rocade",
+    "wiki": "Stan Rocade",
+    "name": "Stan Rocade",
+    "aliases": [
+      "Stanley Rocade",
+      "Stan Shunpike"
+    ],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 3,
+    "death": null,
+    "actor": "Lee Ingleby",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "dobby",
+    "wiki": "Dobby",
+    "name": "Dobby",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Elfe de maison",
+    "species": "Elfe de maison",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 2,
+    "death": "Mars 1998",
+    "actor": "Toby Jones",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "kreattur",
+    "wiki": "Kreattur",
+    "name": "Kreattur",
+    "aliases": [
+      "Kreacher"
+    ],
+    "gender": "Masculin",
+    "blood": "Elfe de maison",
+    "species": "Elfe de maison",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 5,
+    "death": null,
+    "actor": "Timothy Bateson",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "winky",
+    "wiki": "Winky",
+    "name": "Winky",
+    "aliases": [
+      "Whisky"
+    ],
+    "gender": "Féminin",
+    "blood": "Elfe de maison",
+    "species": "Elfe de maison",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 4,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "gripsec",
+    "wiki": "Gripsec",
+    "name": "Gripsec",
+    "aliases": [
+      "Griphook"
+    ],
+    "gender": "Masculin",
+    "blood": "Gobelin",
+    "species": "Gobelin",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Verne Troyer",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "graup",
+    "wiki": "Graup",
+    "name": "Graup",
+    "aliases": [
+      "Graupy",
+      "Grawp"
+    ],
+    "gender": "Masculin",
+    "blood": "Géant",
+    "species": "Géant",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 5,
+    "death": null,
+    "actor": "Tony Maudsley",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "mère",
+        "name": "Fridluva"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "aragog",
+    "wiki": "Aragog",
+    "name": "Aragog",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Acromentule",
+    "species": "Créature",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 2,
+    "death": "20 avril 1997",
+    "actor": "Julian Glover",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "épouse",
+        "name": "Mosag"
+      }
+    ],
+    "minor": false
+  },
+  {
+    "id": "buck",
+    "wiki": "Buck",
+    "name": "Buck",
+    "aliases": [
+      "Ventdebout",
+      "Bucky",
+      "Buckbeak"
+    ],
+    "gender": "Masculin",
+    "blood": "Hippogriffe",
+    "species": "Créature",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 3,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "nagini",
+    "wiki": "Nagini",
+    "name": "Nagini",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Maledictus",
+    "species": "Créature",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 4,
+    "death": "2 mai 1998",
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "hedwige",
+    "wiki": "Hedwige",
+    "name": "Hedwige",
+    "aliases": [
+      "Hedwig"
+    ],
+    "gender": "Féminin",
+    "blood": "Hibou",
+    "species": "Créature",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": "27 juillet 1997",
+    "actor": "Gizmo",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "fumseck",
+    "wiki": "Fumseck",
+    "name": "Fumseck",
+    "aliases": [
+      "Fawkes"
+    ],
+    "gender": "Masculin",
+    "blood": "Phénix",
+    "species": "Créature",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 2,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "pattenrond",
+    "wiki": "Pattenrond",
+    "name": "Pattenrond",
+    "aliases": [
+      "Crookshanks"
+    ],
+    "gender": null,
+    "blood": "Mi-Fléreur mi-chat",
+    "species": "Créature",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 3,
+    "death": null,
+    "actor": "Oliver",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "miss-teigne",
+    "wiki": "Miss Teigne",
+    "name": "Miss Teigne",
+    "aliases": [
+      "Mrs. Norris"
+    ],
+    "gender": "Féminin",
+    "blood": "Chat",
+    "species": "Créature",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Cornelius",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "crockdur",
+    "wiki": "Crockdur",
+    "name": "Crockdur",
+    "aliases": [
+      "Fang"
+    ],
+    "gender": "Masculin",
+    "blood": "Chien",
+    "species": "Créature",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Gunner",
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "touffu",
+    "wiki": "Touffu",
+    "name": "Touffu",
+    "aliases": [
+      "Fluffy"
+    ],
+    "gender": null,
+    "blood": "Chien à trois têtes",
+    "species": "Créature",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": false
+  },
+  {
+    "id": "alicia-spinnet",
+    "wiki": "Alicia Spinnet",
+    "name": "Alicia Spinnet",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Leilah Sutherland",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "dennis-crivey",
+    "wiki": "Dennis Crivey",
+    "name": "Dennis Crivey",
+    "aliases": [
+      "Dennis Creevey"
+    ],
+    "gender": "Masculin",
+    "blood": "Né-Moldu",
+    "species": "Humain",
+    "status": "Né-Moldu",
+    "house": "Gryffondor",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 4,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Colin et Dennis Crivey"
+      },
+      {
+        "relation": "frère",
+        "name": "Colin Crivey"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "susan-bones",
+    "wiki": "Susan Bones",
+    "name": "Susan Bones",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Poufsouffle",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Eleanor Columbus",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "zacharias-smith",
+    "wiki": "Zacharias Smith",
+    "name": "Zacharias Smith",
+    "aliases": [
+      "Le ricaneur"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Poufsouffle",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 5,
+    "death": null,
+    "actor": "Nick Shirm",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Zacharias Smith"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "marietta-edgecombe",
+    "wiki": "Marietta Edgecombe",
+    "name": "Marietta Edgecombe",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Serdaigle",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 5,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Père de Marietta Edgecombe"
+      },
+      {
+        "relation": "mère",
+        "name": "Mère de Marietta Edgecombe"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "michael-corner",
+    "wiki": "Michael Corner",
+    "name": "Michael Corner",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Serdaigle",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 5,
+    "death": null,
+    "actor": "Ryan Nelson",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "terry-boot",
+    "wiki": "Terry Boot",
+    "name": "Terry Boot",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": "Serdaigle",
+    "groups": [
+      "Armée de Dumbledore"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "theodore-nott",
+    "wiki": "Theodore Nott",
+    "name": "Theodore Nott",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Nott"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "rodolphus-lestrange",
+    "wiki": "Rodolphus Lestrange",
+    "name": "Rodolphus Lestrange",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 4,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "frère",
+        "name": "Rabastan Lestrange"
+      },
+      {
+        "relation": "épouse",
+        "name": "Bellatrix Lestrange"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "augustus-rookwood",
+    "wiki": "Augustus Rookwood",
+    "name": "Augustus Rookwood",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Mangemorts",
+      "Ministère de la Magie"
+    ],
+    "firstBook": 4,
+    "death": null,
+    "actor": "Richard Trinder",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "thorfinn-rowle",
+    "wiki": "Thorfinn Rowle",
+    "name": "Thorfinn Rowle",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": null,
+    "groups": [
+      "Mangemorts"
+    ],
+    "firstBook": 6,
+    "death": null,
+    "actor": "Rod Hunt",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "amelia-bones",
+    "wiki": "Amelia Bones",
+    "name": "Amelia Bones",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sang-Pur ou Sang-Mêlé",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ministère de la Magie"
+    ],
+    "firstBook": 5,
+    "death": "Entre le 28 juin et le 5 juillet 1996",
+    "actor": "Sian Thomas",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "frère",
+        "name": "Edgar Bones"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "bertha-jorkins",
+    "wiki": "Bertha Jorkins",
+    "name": "Bertha Jorkins",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ministère de la Magie"
+    ],
+    "firstBook": 4,
+    "death": "1994",
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "dedalus-diggle",
+    "wiki": "Dedalus Diggle",
+    "name": "Dedalus Diggle",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 1,
+    "death": null,
+    "actor": "David Brett",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "sturgis-podmore",
+    "wiki": "Sturgis Podmore",
+    "name": "Sturgis Podmore",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé ou Sang-Pur",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 5,
+    "death": null,
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "emmeline-vance",
+    "wiki": "Emmeline Vance",
+    "name": "Emmeline Vance",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Ordre du Phénix"
+    ],
+    "firstBook": 5,
+    "death": "Juillet 1996",
+    "actor": "Brigitte Millar",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "morfin-gaunt",
+    "wiki": "Morfin Gaunt",
+    "name": "Morfin Gaunt",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": null,
+    "groups": [],
+    "firstBook": 6,
+    "death": "Avant 1997",
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Elvis Gaunt"
+      },
+      {
+        "relation": "sœur",
+        "name": "Merope Gaunt"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "tom-jedusor-sr",
+    "wiki": "Tom Jedusor Sr.",
+    "name": "Tom Jedusor Sr.",
+    "aliases": [
+      "Tom Riddle Sr."
+    ],
+    "gender": "Masculin",
+    "blood": "Moldu",
+    "species": "Humain",
+    "status": "Moldu",
+    "house": null,
+    "groups": [],
+    "firstBook": 2,
+    "death": "1943",
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Thomas Jedusor"
+      },
+      {
+        "relation": "mère",
+        "name": "Mary Jedusor"
+      },
+      {
+        "relation": "épouse",
+        "name": "Merope Gaunt"
+      },
+      {
+        "relation": "fils",
+        "name": "Tom Jedusor"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "frank-bryce",
+    "wiki": "Frank Bryce",
+    "name": "Frank Bryce",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Moldu",
+    "species": "Humain",
+    "status": "Moldu",
+    "house": null,
+    "groups": [],
+    "firstBook": 4,
+    "death": "Août 1994",
+    "actor": "Eric Sykes",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "kendra-dumbledore",
+    "wiki": "Kendra Dumbledore",
+    "name": "Kendra Dumbledore",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Née-Moldue",
+    "species": "Humain",
+    "status": "Né-Moldu",
+    "house": null,
+    "groups": [],
+    "firstBook": 7,
+    "death": "1899",
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "époux",
+        "name": "Perceval Dumbledore"
+      },
+      {
+        "relation": "fils",
+        "name": "Albus Dumbledore"
+      },
+      {
+        "relation": "fils",
+        "name": "Abelforth Dumbledore"
+      },
+      {
+        "relation": "fille",
+        "name": "Ariana Dumbledore"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "walburga-black",
+    "wiki": "Walburga Black",
+    "name": "Walburga Black",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 5,
+    "death": "1985",
+    "actor": null,
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Pollux Black"
+      },
+      {
+        "relation": "mère",
+        "name": "Irma Crabbe"
+      },
+      {
+        "relation": "frère",
+        "name": "Alphard Black"
+      },
+      {
+        "relation": "frère",
+        "name": "Cygnus Black III"
+      },
+      {
+        "relation": "époux",
+        "name": "Orion Black"
+      },
+      {
+        "relation": "fils",
+        "name": "Sirius Black"
+      },
+      {
+        "relation": "fils",
+        "name": "Regulus Black"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "irma-pince",
+    "wiki": "Irma Pince",
+    "name": "Irma Pince",
+    "aliases": [],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Sally Mortemore",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "armando-dippet",
+    "wiki": "Armando Dippet",
+    "name": "Armando Dippet",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [
+      "Personnel de Poudlard"
+    ],
+    "firstBook": 2,
+    "death": "Entre le et le 31 décembre 1992",
+    "actor": "Alfred Burke",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "florian-fortarome",
+    "wiki": "Florian Fortarôme",
+    "name": "Florian Fortarôme",
+    "aliases": [
+      "Florean Fortescue"
+    ],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": "Serdaigle",
+    "groups": [],
+    "firstBook": 3,
+    "death": "1996",
+    "actor": null,
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "mykew-gregorovitch",
+    "wiki": "Mykew Gregorovitch",
+    "name": "Mykew Gregorovitch",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Sorcier",
+    "species": "Humain",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 4,
+    "death": "2 septembre 1997",
+    "actor": "Rade Serbedzija",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "bane",
+    "wiki": "Bane",
+    "name": "Bane",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Centaure",
+    "species": "Centaure",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Jason Piper",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "grosse-dame",
+    "wiki": "Grosse dame",
+    "name": "Grosse dame",
+    "aliases": [
+      "La grosse dame",
+      "Fat Lady"
+    ],
+    "gender": "Féminin",
+    "blood": "Sorcière",
+    "species": "Humain",
+    "status": null,
+    "house": "Gryffondor",
+    "groups": [],
+    "firstBook": 1,
+    "death": null,
+    "actor": "Elizabeth Spriggs",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "errol",
+    "wiki": "Errol",
+    "name": "Errol",
+    "aliases": [],
+    "gender": "Masculin",
+    "blood": "Chouette lapone",
+    "species": "Créature",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 2,
+    "death": null,
+    "actor": "Zeus",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "coquecigrue",
+    "wiki": "Coquecigrue",
+    "name": "Coquecigrue",
+    "aliases": [
+      "Coq",
+      "Pigwidgeon"
+    ],
+    "gender": "Masculin",
+    "blood": "Hibou (Petit duc)",
+    "species": "Créature",
+    "status": null,
+    "house": null,
+    "groups": [],
+    "firstBook": 3,
+    "death": null,
+    "actor": "Mars",
+    "patronus": null,
+    "family": [],
+    "minor": true
+  },
+  {
+    "id": "scorpius-malefoy",
+    "wiki": "Scorpius Malefoy",
+    "name": "Scorpius Malefoy",
+    "aliases": [
+      "Scorpion Roi",
+      "Scorpius Malfoy"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Pur",
+    "species": "Humain",
+    "status": "Sang-Pur",
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 7,
+    "death": null,
+    "actor": "Bertie Gilbert",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Drago Malefoy"
+      },
+      {
+        "relation": "mère",
+        "name": "Astoria Greengrass"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "albus-potter",
+    "wiki": "Albus Potter",
+    "name": "Albus Potter",
+    "aliases": [
+      "Al"
+    ],
+    "gender": "Masculin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Serpentard",
+    "groups": [],
+    "firstBook": 7,
+    "death": null,
+    "actor": "Arthur Bowen",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Harry Potter"
+      },
+      {
+        "relation": "mère",
+        "name": "Ginny Weasley"
+      },
+      {
+        "relation": "frère",
+        "name": "James Potter II"
+      },
+      {
+        "relation": "sœur",
+        "name": "Lily Potter II"
+      },
+      {
+        "relation": "parrain",
+        "name": "Neville Londubat"
+      }
+    ],
+    "minor": true
+  },
+  {
+    "id": "rose-granger-weasley",
+    "wiki": "Rose Granger-Weasley",
+    "name": "Rose Granger-Weasley",
+    "aliases": [
+      "Rosie",
+      "Rose Weasley"
+    ],
+    "gender": "Féminin",
+    "blood": "Sang-Mêlé",
+    "species": "Humain",
+    "status": "Sang-Mêlé",
+    "house": "Gryffondor",
+    "groups": [],
+    "firstBook": 7,
+    "death": null,
+    "actor": "Helena Barlow",
+    "patronus": null,
+    "family": [
+      {
+        "relation": "père",
+        "name": "Ron Weasley"
+      },
+      {
+        "relation": "mère",
+        "name": "Hermione Granger"
+      },
+      {
+        "relation": "frère",
+        "name": "Hugo Granger-Weasley"
+      }
+    ],
+    "minor": true
+  }
+]

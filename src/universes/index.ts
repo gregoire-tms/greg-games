@@ -8,6 +8,8 @@ import { clashRoyaleClassic } from "./clash-royale/classique";
 import { clashRoyaleDescription } from "./clash-royale/description";
 import { clashRoyaleQuiz } from "./clash-royale/quiz";
 import { clashRoyaleZoom } from "./clash-royale/zoom";
+import { harryPotterClassic } from "./harry-potter/classique";
+import { harryPotterQuiz } from "./harry-potter/quiz";
 import { hollowKnightCarte } from "./hollow-knight/carte";
 import { hollowKnightCitation } from "./hollow-knight/citation";
 import { hollowKnightClassic } from "./hollow-knight/classique";
@@ -119,11 +121,14 @@ export const UNIVERSES: readonly Universe[] = [
     id: "harry-potter",
     name: "Harry Potter",
     kind: "Livres & films",
-    tagline: "Sorciers, sortilèges et maisons de Poudlard.",
+    tagline: "Les sorciers, les créatures et les maisons de Poudlard.",
     accent: "#b18cf0",
     owner: "J.K. Rowling / Warner Bros.",
-    modes: {},
-    planned: ["classique", "zoom", "citation", "quiz"],
+    sources: [{ label: "Wiki Harry Potter", url: "https://harrypotter.fandom.com/fr", license: "CC BY-SA 3.0" }],
+    modes: { classique: true, quiz: true },
+    planned: ["classique", "quiz", "citation", "zoom"],
+    classique: harryPotterClassic,
+    quiz: harryPotterQuiz,
   },
 ];
 

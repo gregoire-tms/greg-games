@@ -89,7 +89,7 @@ async function ModeContent({ params }: { params: Params }) {
                 {s.license && ` (${s.license})`}
               </span>
             ))}
-            . {universe.name} © {universe.owner}.
+            . {universe.name} © {universe.owner.replace(/\.$/, "")}.
           </p>
         )}
       </div>

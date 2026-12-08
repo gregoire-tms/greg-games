@@ -23,9 +23,20 @@ export async function call(wiki: Wiki, params: Record<string, string>): Promise<
   for (const [k, v] of Object.entries({ format: "json", formatversion: "2", ...params })) url.searchParams.set(k, v);
   for (let attempt = 1; ; attempt++) {
     await sleep(150);
-    const res = await fetch(url, { headers: { "User-Agent": USER_AGENT } });
-    if (res.ok) {
-      const json = await res.json();
+    let res: Response;
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any -- voir plus haut
+    let json: any;
+    try {
+      res = await fetch(url, { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(300_000) });
+      if (res.ok) json = await res.json();
+    } catch (error) {
+      // Réseau lent ou coupé (délai de connexion dépassé…) : on réessaie un peu plus tard.
+      if (attempt >= 6) throw error;
+      console.warn(`  réseau : ${(error as Error).message}, nouvel essai dans ${5 * attempt} s…`);
+      await sleep(5000 * attempt);
+      continue;
+    }
+    if (json) {
       if (json.error) throw new Error(`${json.error.code}: ${json.error.info}`);
       return json;
     }
@@ -68,11 +79,14 @@ export interface PageInfo {
   translation?: string;
 }
 
-/** Contenu, image principale et traduction de plusieurs pages (par lots de 50). */
-export async function pages(wiki: Wiki, titles: readonly string[], lang = "fr"): Promise<Map<string, PageInfo>> {
+/**
+ * Contenu, image principale et traduction de plusieurs pages (par lots de 50,
+ * ou moins pour des pages longues sur un réseau lent).
+ */
+export async function pages(wiki: Wiki, titles: readonly string[], lang = "fr", size = BATCH): Promise<Map<string, PageInfo>> {
   const out = new Map<string, PageInfo>();
-  for (let i = 0; i < titles.length; i += BATCH) {
-    const batch = titles.slice(i, i + BATCH);
+  for (let i = 0; i < titles.length; i += size) {
+    const batch = titles.slice(i, i + size);
     let cont: Record<string, string> = {};
     do {
       const json = await call(wiki, {

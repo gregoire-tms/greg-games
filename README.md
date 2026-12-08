@@ -101,6 +101,17 @@ npm run wiki:clash-royale -- --offline # sans réseau : refait textes et images 
 - Les cartes sorties après fin 2023 n'ont pas encore de nom français connu : elles s'affichent en anglais (le script les liste).
 - **Mode Description** : la description officielle de chaque carte dans le jeu, où les mots de son nom sont masqués (« Le […] de […] est… », voir `src/modes/citation/redact.ts`). Même moteur que le mode Citation ; les indices (type, rareté, élixir) arrivent dès le premier essai raté puisqu'il n'y a qu'un texte.
 
+**Harry Potter** : les personnages viennent du [Wiki Harry Potter](https://harrypotter.fandom.com/fr) en français (infobox : genre, sang, affiliations, première apparition, mort, interprète, patronus, famille). Le wiki compte plus de 2 500 personnages, surtout tirés des jeux vidéo : le script part d'une liste choisie à la main (`CHARACTERS` dans `scripts/harry-potter.ts`, plus `MINOR` pour le mode hardcore).
+
+```bash
+npm run wiki:harry-potter               # met à jour characters.json (reprend où il s'était arrêté si le réseau coupe)
+npm run wiki:harry-potter -- --refresh  # relit toutes les pages
+```
+
+- `src/universes/harry-potter/characters.json` : généré par le script, ne pas modifier à la main.
+- `src/universes/harry-potter/overrides.ts` : les corrections (maison, espèce, groupes, nom affiché…). Le script liste à la fin ce qu'il n'a pas su lire.
+- Pas d'images : le serveur d'images des wikis Fandom refuse les téléchargements automatiques. Le mode Zoom attendra une autre source.
+
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
 
 ## Ajouter un univers au mode Classique
@@ -122,7 +133,8 @@ npm run wiki:clash-royale -- --offline # sans réseau : refait textes et images 
 - [x] Mode Citation (répliques du wiki français)
 - [x] Mode Quiz (questions fabriquées à partir des données + culture générale)
 - [ ] Pharloom dans le mode Carte, répliques de Silksong (pas encore sur le wiki français)
-- [ ] Autres univers : Outer Wilds, Clair Obscur, MCU, Game of Thrones, Harry Potter
+- [x] Harry Potter : Classique, Quiz
+- [ ] Autres univers : Outer Wilds, Clair Obscur, MCU, Game of Thrones
 - [ ] Plus tard : comptes, classements, version anglaise
 
 ## Droits
