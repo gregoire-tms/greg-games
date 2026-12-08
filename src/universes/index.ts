@@ -5,6 +5,7 @@ import type { QuizConfig } from "@/modes/quiz/types";
 import type { ClassicConfig } from "@/modes/classic/types";
 import type { ZoomConfig } from "@/modes/zoom/types";
 import { clashRoyaleClassic } from "./clash-royale/classique";
+import { clashRoyaleDescription } from "./clash-royale/description";
 import { clashRoyaleQuiz } from "./clash-royale/quiz";
 import { clashRoyaleZoom } from "./clash-royale/zoom";
 import { hollowKnightCarte } from "./hollow-knight/carte";
@@ -35,6 +36,7 @@ export interface Universe {
   zoom?: ZoomConfig;
   carte?: CarteConfig;
   citation?: CitationConfig;
+  description?: CitationConfig;
   quiz?: QuizConfig;
 }
 
@@ -64,12 +66,13 @@ export const UNIVERSES: readonly Universe[] = [
     owner: "Supercell",
     sources: [
       { label: "Clash Royale Wiki", url: "https://clashroyale.fandom.com", license: "CC BY-SA 3.0" },
-      { label: "RoyaleAPI (noms français et images)", url: "https://github.com/RoyaleAPI" },
+      { label: "RoyaleAPI (noms, descriptions et images des cartes)", url: "https://github.com/RoyaleAPI" },
     ],
-    modes: { classique: true, quiz: true, ...(crZoom && { zoom: true as const }) },
-    planned: ["classique", "zoom", "quiz"],
+    modes: { classique: true, description: true, quiz: true, ...(crZoom && { zoom: true as const }) },
+    planned: ["classique", "zoom", "description", "quiz"],
     classique: clashRoyaleClassic,
     zoom: crZoom,
+    description: clashRoyaleDescription,
     quiz: clashRoyaleQuiz,
   },
   {

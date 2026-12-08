@@ -6,6 +6,8 @@ export interface Card {
   id: string;
   wiki: string;
   name: { en: string; fr: string | null };
+  /** Description officielle dans le jeu, en français (mode Description). */
+  description: string | null;
   cost: number | null;
   /** En anglais, comme sur le wiki : Common, Rare, Epic, Legendary, Champion. */
   rarity: string;

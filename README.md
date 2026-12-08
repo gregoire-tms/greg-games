@@ -36,7 +36,7 @@ src/
 │   ├── shared/               Commun à tous les modes : défi du jour / illimité, hardcore, stats, partage, recherche
 │   ├── classic/              Mode Classique (générique)
 │   ├── zoom/                 Mode Zoom (générique)
-│   ├── citation/             Mode Citation : qui a dit ça ? (générique)
+│   ├── citation/             Modes Citation (qui a dit ça ?) et Description (générique)
 │   ├── carte/                Mode Carte, façon GeoGuessr (générique)
 │   └── quiz/                 Mode Quiz, questions à choix multiples (générique)
 ├── universes/
@@ -90,13 +90,16 @@ Le script affiche à la fin les personnages sans zone, sans image ou au genre in
 **Clash Royale** : les cartes viennent du [Clash Royale Wiki](https://clashroyale.fandom.com) (coût, rareté, type, arène, année de sortie ; ce que la carte cible est lu dans l'introduction de sa page). Les noms français officiels et les images des cartes viennent de [RoyaleAPI](https://github.com/RoyaleAPI) (`cr-api-data`, `cr-api-assets`).
 
 ```bash
-npm run wiki:clash-royale   # met à jour cards.json + les images de public/universes/clash-royale/
+npm run wiki:clash-royale              # met à jour cards.json + les images de public/universes/clash-royale/
+npm run wiki:clash-royale -- --full    # télécharge aussi les images en grand (lourdes)
+npm run wiki:clash-royale -- --offline # sans réseau : refait textes et images à partir du cache
 ```
 
 - `src/universes/clash-royale/cards.json` : généré par le script, ne pas modifier à la main.
 - `src/universes/clash-royale/overrides.ts` : les corrections (cibles des cartes à plusieurs unités, cartes exclues, noms français probables des cartes récentes acceptés dans la recherche).
 - Les images sont en cache dans `node_modules/.cache/` ; si le téléchargement échoue (serveur lent), relancer le script complète les images manquantes. Le mode Zoom de Clash Royale n'apparaît qu'une fois au moins 20 images importées.
 - Les cartes sorties après fin 2023 n'ont pas encore de nom français connu : elles s'affichent en anglais (le script les liste).
+- **Mode Description** : la description officielle de chaque carte dans le jeu, où les mots de son nom sont masqués (« Le […] de […] est… », voir `src/modes/citation/redact.ts`). Même moteur que le mode Citation ; les indices (type, rareté, élixir) arrivent dès le premier essai raté puisqu'il n'y a qu'un texte.
 
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
 
@@ -114,7 +117,7 @@ npm run wiki:clash-royale   # met à jour cards.json + les images de public/univ
 - [x] Mode Classique générique + Hollow Knight & Silksong (import depuis le wiki, images)
 - [x] Mode hardcore (tous les personnages, même les plus obscurs)
 - [x] Mode Zoom (Hollow Knight & Silksong)
-- [x] Clash Royale : Classique, Quiz, Zoom (valide que les modes sont vraiment génériques)
+- [x] Clash Royale : Classique, Description, Quiz, Zoom (valide que les modes sont vraiment génériques)
 - [x] Mode Carte (Hallownest)
 - [x] Mode Citation (répliques du wiki français)
 - [x] Mode Quiz (questions fabriquées à partir des données + culture générale)

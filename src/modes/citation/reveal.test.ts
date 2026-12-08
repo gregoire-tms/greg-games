@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { FIRST_HINT_AT, hintsUnlocked, MAX_QUOTES, missesForQuote, pickQuotes, quotesShown } from "./reveal";
+import { firstHintAt, hintsUnlocked, MAX_QUOTES, missesForHint, missesForQuote, pickQuotes, quotesShown } from "./reveal";
 
 describe("citation", () => {
   const quotes = ["a", "b", "c", "d", "e"];
@@ -20,8 +20,17 @@ describe("citation", () => {
   });
 
   it("débloque les indices après toutes les répliques", () => {
-    expect(FIRST_HINT_AT).toBeGreaterThan(missesForQuote(MAX_QUOTES - 1));
-    expect(hintsUnlocked(FIRST_HINT_AT - 1)).toBe(0);
-    expect(hintsUnlocked(FIRST_HINT_AT)).toBe(1);
+    const first = firstHintAt(MAX_QUOTES);
+    expect(first).toBe(missesForQuote(MAX_QUOTES - 1) + 1);
+    expect(hintsUnlocked(first - 1, MAX_QUOTES)).toBe(0);
+    expect(hintsUnlocked(first, MAX_QUOTES)).toBe(1);
+    expect(missesForHint(1, MAX_QUOTES)).toBeGreaterThan(first);
+  });
+
+  it("donne les indices plus tôt quand il n'y a qu'une réplique (ou une description)", () => {
+    expect(firstHintAt(1)).toBe(1);
+    expect(hintsUnlocked(0, 1)).toBe(0);
+    expect(hintsUnlocked(1, 1)).toBe(1);
+    expect(firstHintAt(2)).toBeLessThan(firstHintAt(3));
   });
 });

@@ -56,6 +56,9 @@ async function ModeContent({ params }: { params: Params }) {
   if (mode.id === "citation" && universe.citation) {
     game = <CitationGame universeId={universe.id} universeName={universe.name} config={universe.citation} />;
   }
+  if (mode.id === "description" && universe.description) {
+    game = <CitationGame universeId={universe.id} universeName={universe.name} config={universe.description} mode={mode} />;
+  }
   if (mode.id === "carte" && universe.carte) {
     game = <CarteGame universeId={universe.id} universeName={universe.name} config={universe.carte} />;
   }

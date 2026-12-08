@@ -15,7 +15,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Elle est rapide, mortelle et insaisissable. Attention à ses carreaux d'arbalète et ne clignez pas trop des yeux : vous risqueriez de la rater !"
   },
   {
     "id": "archers",
@@ -32,8 +33,15 @@
     "year": 2016,
     "target": "air-ground",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/archers.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/509a4dd3b172.webp",
+      "focus": {
+        "x": 0.482,
+        "y": 0.21
+      }
+    },
+    "description": "Un duo d'attaquantes à distance légèrement protégées. Elles vous aideront à éliminer les unités terrestres et aériennes, mais ne comptez pas sur elles pour vos conseils coiffure."
   },
   {
     "id": "arrows",
@@ -51,7 +59,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Arrose de flèches une large zone, infligeant des dégâts à tous les ennemis touchés. Dégâts réduits sur les tours couronnées."
   },
   {
     "id": "baby-dragon",
@@ -68,8 +77,15 @@
     "year": 2016,
     "target": "air-ground",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/baby-dragon.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/405bb2485f0d.webp",
+      "focus": {
+        "x": 0.658,
+        "y": 0.357
+      }
+    },
+    "description": "Fait des rototos-boules de feu qui infligent des dégâts de zone depuis les airs. Les bébés dragons naissent adorables, affamés et prêts pour un bon petit barbecue."
   },
   {
     "id": "balloon",
@@ -86,8 +102,15 @@
     "year": 2016,
     "target": "buildings",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/balloon.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/531843b3b3bb.webp",
+      "focus": {
+        "x": 0.482,
+        "y": 0.54
+      }
+    },
+    "description": "Ils ont beau faire joli dans le ciel, vous n'avez pas envie de voir ces ballons se rassembler à l'horizon : ils lancent des bombes puissantes et, lorsqu'ils sont abattus, ils s'écrasent en infligeant des dégâts de zone."
   },
   {
     "id": "bandit",
@@ -105,7 +128,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "La voleuse fonce sur sa cible et lui assène un coup très fort. Quand elle charge, elle ne peut pas être touchée. Son masque dissimule son identité... et lui donne beaucoup de classe !"
   },
   {
     "id": "barbarian-barrel",
@@ -123,7 +147,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Il roule sur tout ce qui se trouve sur son passage en infligeant des dégâts, puis un barbare en sort quand il se brise. Comment s'est-il faufilé là-dedans ?"
   },
   {
     "id": "barbarian-hut",
@@ -140,8 +165,15 @@
     "year": 2016,
     "target": "none",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/barbarian-hut.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/ce4297d47208.webp",
+      "focus": {
+        "x": 0.614,
+        "y": 0.466
+      }
+    },
+    "description": "Bâtiment générant régulièrement des barbares pour affronter l'ennemi. À vous les invasions barbares !"
   },
   {
     "id": "barbarian-king",
@@ -159,7 +191,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "barbarians",
@@ -176,8 +209,15 @@
     "year": 2016,
     "target": "ground",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/barbarians.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/ce723dfc59f7.webp",
+      "focus": {
+        "x": 0.526,
+        "y": 0.394
+      }
+    },
+    "description": "Une horde d'attaquants de mêlée pourvus d'une moustache d'enfer et d'un tempérament tout aussi infernal."
   },
   {
     "id": "bats",
@@ -194,8 +234,15 @@
     "year": 2017,
     "target": "air-ground",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/bats.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/7fc0bbb52a23.webp",
+      "focus": {
+        "x": 0.57,
+        "y": 0.466
+      }
+    },
+    "description": "Génère une poignée de petites créatures volantes. Ce sont d'adorables petites boules... de destruction."
   },
   {
     "id": "battle-healer",
@@ -212,8 +259,15 @@
     "year": 2020,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/battle-healer.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/e36b9552fd07.webp",
+      "focus": {
+        "x": 0.702,
+        "y": 0.466
+      }
+    },
+    "description": "À chaque attaque, elle active son aura de guérison et restaure ses points de vie et ceux de ses alliés. Lorsqu'elle ne combat pas, elle se guérit elle-même."
   },
   {
     "id": "battle-ram",
@@ -231,7 +285,8 @@
     "target": "buildings",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Deux barbares utilisant un tronc comme bélier pour charger le bâtiment le plus proche. Ils infligent des dégâts importants s'ils atteignent leur cible, puis attaquent l'épée à la main."
   },
   {
     "id": "berserker",
@@ -249,7 +304,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "bomb-tower",
@@ -267,7 +323,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Bâtiment défensif équipé d'un bombardier. Inflige des dégâts de zone à tout ce qui est assez bête pour l'approcher."
   },
   {
     "id": "bomber",
@@ -285,7 +342,8 @@
     "target": "ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Petit squelette sans grande protection qui lance des bombes. Inflige des dégâts de zone capables d'anéantir une nuée d'ennemis."
   },
   {
     "id": "boss-bandit",
@@ -302,8 +360,15 @@
     "year": 2025,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/boss-bandit.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/649f847b534c.webp",
+      "focus": {
+        "x": 0.57,
+        "y": 0.21
+      }
+    },
+    "description": null
   },
   {
     "id": "bowler",
@@ -321,7 +386,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Ce gros bonhomme bleu apprécie les choses simples de la vie : l'élixir noir et le lancer de rochers. Ses énormes cailloux roulent sur leur cible, puis poursuivent leur course pour frapper toute autre cible sur leur chemin."
   },
   {
     "id": "cannon",
@@ -338,8 +404,15 @@
     "year": 2016,
     "target": "ground",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/cannon.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/a1d33117e999.webp",
+      "focus": {
+        "x": 0.614,
+        "y": 0.577
+      }
+    },
+    "description": "Dispositif de défense. Tire des boulets de canon aux effets meurtriers, mais ne peut pas cibler les combattants volants."
   },
   {
     "id": "cannon-cart",
@@ -357,7 +430,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Un canon sur roues ? Je parie qu'ils ne l'ont pas vu venir ! Il perd ses roues lorsque son bouclier est brisé."
   },
   {
     "id": "clone",
@@ -375,7 +449,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Copie toutes les troupes alliées de la zone cible. Les troupes clonées sont fragiles, mais tout aussi efficaces que les originales. N'affecte pas les bâtiments."
   },
   {
     "id": "dark-prince",
@@ -393,7 +468,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Le prince ténébreux inflige des dégâts de zone et laisse son gourdin à pointes s'exprimer à sa place... parce que quand il parle, on a l'impression qu'il a un seau sur la tête."
   },
   {
     "id": "dart-goblin",
@@ -411,7 +487,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Court vite, tire loin et mâche du chewing-gum. Son secret pour souffler des fléchettes la bouche pleine de chewing-gum magique ? Des années de leçons de didgeridoo."
   },
   {
     "id": "earthquake",
@@ -428,8 +505,15 @@
     "year": 2019,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/earthquake.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/fda4ffe92220.webp",
+      "focus": {
+        "x": 0.35,
+        "y": 0.32
+      }
+    },
+    "description": "Inflige des dégâts par seconde aux troupes et aux tours couronnées. Ce sort fait très, très mal aux bâtiments, mais n'affecte pas les unités volantes !"
   },
   {
     "id": "electro-dragon",
@@ -446,8 +530,15 @@
     "year": 2018,
     "target": "air-ground",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/electro-dragon.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/319a4bd5f46a.webp",
+      "focus": {
+        "x": 0.614,
+        "y": 0.503
+      }
+    },
+    "description": "Crache des arcs électriques qui touchent jusqu'à trois cibles. Moins mignon que le bébé dragon, moins farouche que le dragon de l'enfer, mais il mérite quand même qu'on s'y attache."
   },
   {
     "id": "electro-giant",
@@ -465,7 +556,8 @@
     "target": "buildings",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Grâce à son Zap Pack dernier cri, l'électro-géant étourdit et inflige des dégâts aux ennemis qui s'approchent de trop près en les électrocutant.\n\nAttention, quiconque critique son style sera zappé."
   },
   {
     "id": "electro-spirit",
@@ -482,8 +574,15 @@
     "year": 2020,
     "target": "air-ground",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/electro-spirit.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/1c3f8a927f2e.webp",
+      "focus": {
+        "x": 0.57,
+        "y": 0.577
+      }
+    },
+    "description": "Il se jette gaiement sur les ennemis, étourdissant jusqu'à neuf unités et infligeant des dégâts de zone. En ce moment, il essaie aussi de se laisser pousser la moustache pour tenter de rivaliser avec le chevalier."
   },
   {
     "id": "electro-wizard",
@@ -501,7 +600,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Il atterrit dans un grand \"FLASH !\", étourdissant les ennemis à proximité, et lance des éclairs avec ses deux mains. Quel frimeur."
   },
   {
     "id": "elite-barbarians",
@@ -518,8 +618,15 @@
     "year": 2016,
     "target": "ground",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/elite-barbarians.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/299331aece01.webp",
+      "focus": {
+        "x": 0.438,
+        "y": 0.577
+      }
+    },
+    "description": "Fait apparaître une paire de barbares au niveau boosté. Ils ressemblent aux barbares habituels, en plus costauds, plus beaux, plus rapides et plus forts."
   },
   {
     "id": "elixir-collector",
@@ -536,8 +643,15 @@
     "year": 2016,
     "target": "none",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/elixir-collector.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/0af52e934589.webp",
+      "focus": {
+        "x": 0.306,
+        "y": 0.577
+      }
+    },
+    "description": "Il faut dépenser de l'élixir pour en produire. Au cours de sa période d'activité, ce bâtiment produit 8 unités d'élixir. Ne fait pas partie des cartes de départ."
   },
   {
     "id": "elixir-golem",
@@ -554,8 +668,15 @@
     "year": 2019,
     "target": "buildings",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/elixir-golem.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/99df5269949b.webp",
+      "focus": {
+        "x": 0.702,
+        "y": 0.357
+      }
+    },
+    "description": "Se divise en deux golemites d'élixir une fois détruit, qui à leur tour, se séparent en deux boules d'élixir une fois vaincus. Quand votre adversaire détruit une boule, il obtient de l'élixir !"
   },
   {
     "id": "executioner",
@@ -573,7 +694,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Il lance sa hache comme un boomerang, frappant tous les ennemis à l'aller et au retour. C'est un miracle qu'il n'ait pas perdu un bras."
   },
   {
     "id": "fire-spirit",
@@ -591,7 +713,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "L'esprit de feu nourrit une passion brûlante pour les câlins trop chaleureux. Ce serait adorable s'il ne mettait pas le feu à tout ce qu'il touche."
   },
   {
     "id": "fireball",
@@ -609,7 +732,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Et bim, une boule de feu. Incinère une petite zone, infligeant des dégâts élevés. Dégâts réduits sur les tours couronnées."
   },
   {
     "id": "firecracker",
@@ -626,8 +750,15 @@
     "year": 2020,
     "target": "air-ground",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/firecracker.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/b34d4cf0702d.webp",
+      "focus": {
+        "x": 0.482,
+        "y": 0.76
+      }
+    },
+    "description": "Voilà ce qui arrive si on laisse une archère trop s'ennuyer. Elle tire un feu d'artifice qui explose en une pluie d'étincelles à l'impact, infligeant des dégâts à la cible et tout ce qui se trouve derrière."
   },
   {
     "id": "fisherman",
@@ -644,8 +775,15 @@
     "year": 2019,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/fisherman.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/c4fd34faa6fb.webp",
+      "focus": {
+        "x": 0.262,
+        "y": 0.21
+      }
+    },
+    "description": "Ceinture noire de coup de bar, un art ancien mystérieux. Son attaque à distance lui permet d'attirer à lui ses adversaires et de se hisser vers les bâtiments ennemis."
   },
   {
     "id": "flying-machine",
@@ -662,8 +800,15 @@
     "year": 2017,
     "target": "air-ground",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/flying-machine.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/3ed509a09e9e.webp",
+      "focus": {
+        "x": 0.57,
+        "y": 0.246
+      }
+    },
+    "description": "La première machine du maître ouvrier a débarqué dans l'arène !\nIl s'agit d'un engin volant rapide et amusant, mais fragile !"
   },
   {
     "id": "freeze",
@@ -680,8 +825,15 @@
     "year": 2016,
     "target": "air-ground",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/freeze.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/bc3cd70bca5f.webp",
+      "focus": {
+        "x": 0.614,
+        "y": 0.21
+      }
+    },
+    "description": "Immobilise et inflige des dégâts aux combattants et bâtiments ennemis qui ne peuvent plus se déplacer ou attaquer. Que personne ne bouge ! Dégâts réduits sur les tours couronnées."
   },
   {
     "id": "furnace",
@@ -698,8 +850,15 @@
     "year": 2016,
     "target": "air-ground",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/furnace.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/480400ee91b3.webp",
+      "focus": {
+        "x": 0.262,
+        "y": 0.43
+      }
+    },
+    "description": "La fournaise génère un esprit de feu à la fois. Elle est aussi conseillée pour les galettes cuites au feu de bois."
   },
   {
     "id": "giant",
@@ -716,8 +875,15 @@
     "year": 2016,
     "target": "buildings",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/giant.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/16c06d7cf751.webp",
+      "focus": {
+        "x": 0.482,
+        "y": 0.21
+      }
+    },
+    "description": "Lent mais dur à cuire, il attaque uniquement les bâtiments. Une véritable équipe de démolisseurs à lui tout seul !"
   },
   {
     "id": "giant-skeleton",
@@ -734,8 +900,15 @@
     "year": 2016,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/giant-skeleton.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/b06a55d08ec3.webp",
+      "focus": {
+        "x": 0.658,
+        "y": 0.54
+      }
+    },
+    "description": "Plus le squelette est imposant, plus la bombe qu'il transporte est grosse. Elle explose quand le squelette géant meurt."
   },
   {
     "id": "giant-snowball",
@@ -753,7 +926,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "On dit qu'elle a commencé à rouler du haut du sommet glacé et ne s'est jamais arrêtée depuis, percutant et ralentissant les ennemis sur son chemin... Dégâts réduits sur les tours couronnées."
   },
   {
     "id": "goblin-barrel",
@@ -770,8 +944,15 @@
     "year": 2016,
     "target": "none",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/goblin-barrel.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/a4af0a4acd2d.webp",
+      "focus": {
+        "x": 0.658,
+        "y": 0.21
+      }
+    },
+    "description": "Fait surgir trois gobelins n'importe où dans l'arène. On va s'éclater les gars !"
   },
   {
     "id": "goblin-cage",
@@ -788,8 +969,15 @@
     "year": 2019,
     "target": "ground",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/goblin-cage.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/c74fc69bd4a7.webp",
+      "focus": {
+        "x": 0.438,
+        "y": 0.246
+      }
+    },
+    "description": "Lorsque la cage est détruite, elle libère son gobelin félon. Et il n'est pas du genre à rigoler."
   },
   {
     "id": "goblin-curse",
@@ -807,7 +995,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "goblin-demolisher",
@@ -824,8 +1013,15 @@
     "year": 2024,
     "target": "buildings",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/goblin-demolisher.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/0adc8350e5d3.webp",
+      "focus": {
+        "x": 0.306,
+        "y": 0.503
+      }
+    },
+    "description": null
   },
   {
     "id": "goblin-drill",
@@ -842,8 +1038,15 @@
     "year": 2021,
     "target": "none",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/goblin-drill.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/9ffe0e5aaea8.webp",
+      "focus": {
+        "x": 0.482,
+        "y": 0.21
+      }
+    },
+    "description": "Bâtiment capable de se frayer un chemin souterrain pour ressurgir n'importe où dans l'arène et invoquer des gobelins un par un. Lorsqu'elle est détruite, la foreuse invoque quelques gobelins de plus, histoire de ne rien laisser au hasard."
   },
   {
     "id": "goblin-gang",
@@ -861,7 +1064,8 @@
     "target": null,
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Six gobelins surgissent, trois armés de couteaux, trois armés de lances, pour un coût en élixir réduit. C'est comme un pack éco pour gobelins !"
   },
   {
     "id": "goblin-giant",
@@ -878,8 +1082,15 @@
     "year": 2018,
     "target": "buildings",
     "evolution": true,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/goblin-giant.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/627759bcab9a.webp",
+      "focus": {
+        "x": 0.57,
+        "y": 0.246
+      }
+    },
+    "description": "Ce gobelin géant tout vert et tout joyeux avance lourdement vers les bâtiments ennemis. Il transporte deux gobelins à lances partout où il va. C'est un peu bizarre, mais ça marche."
   },
   {
     "id": "goblin-hut",
@@ -897,7 +1108,8 @@
     "target": "none",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Bâtiment qui génère des gobelins à lances. Ne regardez pas à l'intérieur, vous ne voulez pas savoir de quoi ils sont faits !"
   },
   {
     "id": "goblin-machine",
@@ -915,7 +1127,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "goblins",
@@ -933,7 +1146,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Quatre attaquants de mêlée rapides et sans armure. Petits, rapides, verts et méchants !"
   },
   {
     "id": "goblinstein",
@@ -950,8 +1164,15 @@
     "year": 2024,
     "target": "buildings",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/goblinstein.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/5db62999b5ae.webp",
+      "focus": {
+        "x": 0.702,
+        "y": 0.65
+      }
+    },
+    "description": null
   },
   {
     "id": "golden-knight",
@@ -968,8 +1189,15 @@
     "year": 2021,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/golden-knight.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/0093cbcdc5e8.webp",
+      "focus": {
+        "x": 0.306,
+        "y": 0.577
+      }
+    },
+    "description": "Un guerrier à la chevelure aussi remarquable que sa souplesse. Il sera ravi de vous faire une démonstration de ses talents de gymnaste."
   },
   {
     "id": "golem",
@@ -987,7 +1215,8 @@
     "target": "buildings",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Lent mais robuste, il attaque uniquement les bâtiments. Lorsqu'il est détruit, il explose, se divise en deux golemites et inflige des dégâts de zone."
   },
   {
     "id": "graveyard",
@@ -1004,8 +1233,15 @@
     "year": 2016,
     "target": "none",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/graveyard.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/e465c8918630.webp",
+      "focus": {
+        "x": 0.57,
+        "y": 0.21
+      }
+    },
+    "description": "Surprise ! C'est la fête. La fête des squelettes, n'importe où dans l'arène. Youpi !"
   },
   {
     "id": "guards",
@@ -1022,8 +1258,15 @@
     "year": 2016,
     "target": "ground",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/guards.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/22524b1a16d5.webp",
+      "focus": {
+        "x": 0.394,
+        "y": 0.21
+      }
+    },
+    "description": "Trois sacs d'os impitoyables armés de boucliers. Enlevez-leur leurs boucliers et qu'est-ce qui reste ? Trois sacs d'os impitoyables."
   },
   {
     "id": "heal-spirit",
@@ -1041,7 +1284,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Esprit espiègle qui adore faire des câlins aux ennemis, leur infligeant des dégâts et laissant derrière lui un sort de soin pour ses alliés.\n\nAu revoir, sort de guérison !\nOn t'aimait bien...\nMais on t'utilisait pas..."
   },
   {
     "id": "hog-rider",
@@ -1059,7 +1303,8 @@
     "target": "buildings",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Combattant de mêlée rapide visant les bâtiments, capable de sauter par-dessus la rivière. S'il entend crier « Chevaucheur de cochooon », il répond à l'appel jusque dans l'arène."
   },
   {
     "id": "hunter",
@@ -1077,7 +1322,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Rodé au combat au corps à corps, mais pas tant la précision. On lui pardonne, bien sûr, parce que des sourcils aussi fournis, ça se respecte !"
   },
   {
     "id": "ice-golem",
@@ -1094,8 +1340,15 @@
     "year": 2016,
     "target": "buildings",
     "evolution": false,
-    "image": null,
-    "closeup": null
+    "image": "/universes/clash-royale/cards/ice-golem.webp",
+    "closeup": {
+      "src": "/universes/clash-royale/cards/images/25e95b0d07f6.webp",
+      "focus": {
+        "x": 0.394,
+        "y": 0.503
+      }
+    },
+    "description": "Costaud, il cible les bâtiments et explose lorsqu'il est détruit, ralentissant les ennemis à proximité. Il est entièrement constitué de glace, pas vrai ? Absolument."
   },
   {
     "id": "ice-spirit",
@@ -1113,7 +1366,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Fait apparaître un petit esprit de glace plein d'entrain, capable de congeler un groupe d'ennemis. Un vrai vent de fraîcheur."
   },
   {
     "id": "ice-wizard",
@@ -1131,7 +1385,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Ce magicien lance sur les ennemis des éclats de glace qui ralentissent leur vitesse de déplacement et d'attaque. Certes, ça jette un froid, mais il a quand même la moustache en guidon la plus torride du royaume."
   },
   {
     "id": "inferno-dragon",
@@ -1149,7 +1404,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Crache un faisceau de feu focalisé dont les dégâts augmentent au fil du temps. Porte un casque, car voler n'est pas sans danger."
   },
   {
     "id": "inferno-tower",
@@ -1167,7 +1423,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Ce bâtiment défensif fait rôtir ses cibles, leur infligeant des dégâts qui augmentent au fil du temps. Même les ennemis les plus imposants et robustes sont dévorés par ses flammes !"
   },
   {
     "id": "knight",
@@ -1185,7 +1442,8 @@
     "target": "ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Un spécialiste du combat rapproché, cousin charmant et cultivé du barbare. On raconte que la magnificence de sa moustache a suffi à justifier son adoubement."
   },
   {
     "id": "lava-hound",
@@ -1203,7 +1461,8 @@
     "target": "buildings",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Le molosse de lave est une majestueuse créature volante qui attaque les bâtiments. Les roquets de lave sont des chiots énervés moins majestueux qui attaquent tout ce qu'ils trouvent."
   },
   {
     "id": "lightning",
@@ -1221,7 +1480,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "La foudre étourdit et inflige des dégâts aux trois bâtiments ou combattants ennemis ayant le plus de points de vie dans la zone cible. Dégâts réduits sur les tours couronnées."
   },
   {
     "id": "little-prince",
@@ -1239,7 +1499,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "lumberjack",
@@ -1257,7 +1518,8 @@
     "target": "ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Il abat des arbres le jour et poursuit la bûche la nuit. Son flacon de rage se renverse quand il est éliminé."
   },
   {
     "id": "magic-archer",
@@ -1275,7 +1537,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Mi-sorcier, mi-archer, il tire une flèche magique qui traverse tous les ennemis sur son passage en leur infligeant des dégâts. Aucun trucage, c'est magique !"
   },
   {
     "id": "mega-knight",
@@ -1293,7 +1556,8 @@
     "target": "ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Il atterrit avec la force de 1 000 moustaches, puis saute d'ennemi en ennemi en infligeant d'énormes dégâts de zone. Poussez-vous !"
   },
   {
     "id": "mega-minion",
@@ -1311,7 +1575,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Créature volante, cuirassée et puissante. Une faiblesse ? Oui, pour les cupcakes."
   },
   {
     "id": "mighty-miner",
@@ -1329,7 +1594,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Il marche lentement... mais sa foreuse est énorme !\n\nCe champion inflige des dégâts croissants à sa cible et peut changer de voie pour fuir le combat ou passer au plan B.\n\nIl n'est pas que du muscle, c'est aussi un cerveau !"
   },
   {
     "id": "miner",
@@ -1347,7 +1613,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Le mineur creuse des tunnels souterrains et apparaît n'importe où dans l'arène. Ce n'est pas de la magie, juste une pelle. Une pelle qui inflige des dégâts réduits sur les tours couronnées."
   },
   {
     "id": "mini-pekka",
@@ -1365,7 +1632,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "minion-giant",
@@ -1383,7 +1651,8 @@
     "target": "buildings",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "minion-horde",
@@ -1401,7 +1670,8 @@
     "target": null,
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Six attaquants volants, rapides et sans armure. Leurs adversaires ne manqueront pas de voir trente-six chandelles."
   },
   {
     "id": "minions",
@@ -1419,7 +1689,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Trois attaquants volants, rapides et sans armure. Les roses sont rouges et les gargouilles sont bleues, elles volent dans les cieux et zigouillent tout ce qui bouge."
   },
   {
     "id": "mirror",
@@ -1437,7 +1708,8 @@
     "target": "none",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Reproduit la dernière carte jouée pour +1 unité d'élixir. Ne fait pas partie des cartes de départ."
   },
   {
     "id": "monk",
@@ -1455,7 +1727,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Le Moine a vécu en ermite pendant des années pour parfaire son style de combat.\n\nIl utilise un combo de 3 coups sur ses ennemis, le dernier infligeant des dégâts supplémentaires et repoussant les ennemis."
   },
   {
     "id": "mortar",
@@ -1473,7 +1746,8 @@
     "target": "ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Bâtiment défensif à longue portée. Les rochers qu'il tire infligent des dégâts de zone. Il ne peut rien contre les cibles qui s'aventurent trop près de lui."
   },
   {
     "id": "mother-witch",
@@ -1491,7 +1765,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Mamie sorcière lance une malédiction aux ennemis à chaque attaque. Lorsqu'une troupe maudite est détruite, elle se transforme en un cochon qui se bat aux côtés de la mamie sorcière et cible les bâtiments.\n\nÀ part ça, elle fait aussi de très bons gâteaux !"
   },
   {
     "id": "musketeer",
@@ -1509,7 +1784,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Ne vous laissez pas berner par sa coiffure sophistiquée. La mousquetaire atteint toujours sa cible avec son fidèle tromblon."
   },
   {
     "id": "night-witch",
@@ -1527,7 +1803,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Invoque des chauves-souris qui obéissent à ses ordres et n'hésite pas à se servir de son redoutable bâton si vous l'approchez de trop près."
   },
   {
     "id": "pekka",
@@ -1545,7 +1822,8 @@
     "target": "ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "phoenix",
@@ -1563,7 +1841,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Lorsqu'elle est à terre, cette créature mythique renaît sous la forme d'un œuf. Si l'œuf éclot, le phénix revient à la vie ! Quel oiseau incroyable, quand même !\n\nRenaître de ses cendres est fatigant, alors le phénix renaît avec moins de points de vie et de dégâts (80 % du total)."
   },
   {
     "id": "poison",
@@ -1581,7 +1860,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Recouvre la zone ciblée d'une toxine mortelle qui inflige des dégâts aux combattants et bâtiments ennemis au fil du temps. Étonnamment, l'herbe reste verte et épaisse sur son passage... Dégâts réduits sur les tours couronnées."
   },
   {
     "id": "prince",
@@ -1599,7 +1879,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Ne vous laissez pas berner par son petit poney. Une fois le prince lancé, vous risquez fort de vous faire piétiner. Les dégâts infligés doublent quand il charge."
   },
   {
     "id": "princess",
@@ -1617,7 +1898,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "La sublime princesse décoche des flèches enflammées à longue portée. Si vous avez l'impression de vous consumer pour elle, c'est probablement que vous êtes en feu."
   },
   {
     "id": "rage",
@@ -1635,7 +1917,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Accélère le déplacement et la vitesse d'attaque des combattants. Les bâtiments attaquent et invoquent des troupes plus rapidement. Chaaaargez !"
   },
   {
     "id": "ram-rider",
@@ -1653,7 +1936,8 @@
     "target": "buildings",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Et les voilà qui chargent à travers l'arène, piègent leurs ennemis, détruisent les tours et... s'arrêtent pour casser la croûte ?!"
   },
   {
     "id": "rascals",
@@ -1671,7 +1955,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Génère un trio de fripons malicieux ! Le garçon mène la charge, tandis que les filles utilisent leurs frondes pour bombarder les ennemis de chewing-gum magique."
   },
   {
     "id": "rocket",
@@ -1689,7 +1974,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Inflige d'importants dégâts sur une petite zone. Et avec une classe inégalée. Dégâts réduits sur les tours couronnées."
   },
   {
     "id": "ronin",
@@ -1707,7 +1993,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "royal-delivery",
@@ -1725,7 +2012,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Pas d'accusé de réception nécessaire.\n\nLivré par les airs, le colis inflige des dégâts de zone, avant de libérer une recrue royale.\n\nLa boîte vide est aussi très pratique pour l'espionnage."
   },
   {
     "id": "royal-ghost",
@@ -1743,7 +2031,8 @@
     "target": "ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Invisible, il dérive à travers l'arène, jusqu'à ce qu'un ennemi le réveille... Et il attaque ! Puis il redevient invisible. Zzzz..."
   },
   {
     "id": "royal-giant",
@@ -1761,7 +2050,8 @@
     "target": "buildings",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Si la destruction des bâtiments ennemis avec son énorme canon est son devoir, sa passion est de dompter sa barbe blonde tout en finesse."
   },
   {
     "id": "royal-hogs",
@@ -1779,7 +2069,8 @@
     "target": "buildings",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Les animaux de compagnie du roi se sont échappés ! Ils adorent mâchouiller des pommes ou des tours ennemies, selon l'envie."
   },
   {
     "id": "royal-recruits",
@@ -1797,7 +2088,8 @@
     "target": "ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Déploie une ligne de recrues armées de lances, de boucliers et portant un seau en bois sur la tête. Leur rêve ? Un poney et la chance de porter un jour un seau en métal sur la tête."
   },
   {
     "id": "rune-giant",
@@ -1815,7 +2107,8 @@
     "target": "buildings",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "skeleton-army",
@@ -1833,7 +2126,8 @@
     "target": null,
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Génère une armée de squelettes. Je vous présente Kévin et ses potes Kenny, Katie, Karim, Kelly, etc."
   },
   {
     "id": "skeleton-barrel",
@@ -1851,7 +2145,8 @@
     "target": "buildings",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "C'est la fête des squelettes dans le ciel, jusqu'à ce que tous les ballons éclatent... Ensuite, la fête des squelettes continue sur la terre ferme !"
   },
   {
     "id": "skeleton-dragons",
@@ -1869,7 +2164,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Ce duo de feu cause des dégâts de zone en survolant l'arène. Le dimanche, ils jouent des percussions pour un cours de danse macabre."
   },
   {
     "id": "skeleton-king",
@@ -1887,7 +2183,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Le roi des morts-vivants en personne. Quand il se sent seul (peut-être à cause de son physique difficile), il invoque des amis qui combattent avec lui par-delà la mort. Même les gros durs peuvent avoir un cœur tendre !"
   },
   {
     "id": "skeletons",
@@ -1905,7 +2202,8 @@
     "target": "ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Trois combattants de mêlée, rapides mais très faibles. Encerclez vos ennemis avec ces tas d'os !"
   },
   {
     "id": "sparky",
@@ -1923,7 +2221,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Zappy se charge lentement, puis décharge toute son énergie sur une énorme zone de dégâts. Vraiment, Zappy ne fait pas dans la dentelle."
   },
   {
     "id": "spear-goblins",
@@ -1941,7 +2240,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Trois attaquants à distance dépourvus d'armure. Qui a bien pu leur apprendre à manier la lance ? Qui a pu penser que c'était une bonne idée ?"
   },
   {
     "id": "spirit-empress",
@@ -1959,7 +2259,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "suspicious-bush",
@@ -1977,7 +2278,8 @@
     "target": "buildings",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "tesla",
@@ -1995,7 +2297,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Bâtiment défensif. Quand la tour Tesla n'électrocute pas l'ennemi, sa puissance électrisante est confinée sous terre."
   },
   {
     "id": "the-log",
@@ -2013,7 +2316,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Un flacon de rage renversé a changé un tronc d'arbre innocent en \"La bûche\". Maintenant, assoiffé de vengeance, ce monstre écrase tout sur son passage ! Dégâts réduits sur les tours couronnées."
   },
   {
     "id": "three-musketeers",
@@ -2031,7 +2335,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Trio de tireuses d'élite indépendantes et puissantes, qui luttent pour la justice et l'honneur. Leur manquer de respect ne serait pas une simple erreur, ce serait un péché capital !"
   },
   {
     "id": "tombstone",
@@ -2049,7 +2354,8 @@
     "target": "none",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Bâtiment qui déploie régulièrement des squelettes pour affronter l'ennemi. Sa destruction fait surgir 4 squelettes. Terrifiant !"
   },
   {
     "id": "tornado",
@@ -2067,7 +2373,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Inflige des dégâts aux troupes ennemies après les avoir attirées en son centre comme un aimant. Un gros aimant-tornade tourbillonnant."
   },
   {
     "id": "valkyrie",
@@ -2085,7 +2392,8 @@
     "target": "ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Combattante de mêlée efficace qui inflige des dégâts de zone autour d'elle. Face à une horde d'ennemis, aucun problème. Elle est capable de les anéantir en quelques petits tours."
   },
   {
     "id": "vines",
@@ -2103,7 +2411,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "void",
@@ -2121,7 +2430,8 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": null
   },
   {
     "id": "wall-breakers",
@@ -2139,7 +2449,8 @@
     "target": "buildings",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Un audacieux duo de sapeurs sans reproche, dont la plus grande passion est de faire péter des bâtiments."
   },
   {
     "id": "witch",
@@ -2157,7 +2468,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Elle invoque des squelettes, tire des rayons destructeurs et a des yeux roses lumineux qui malheureusement ne lancent pas de lasers."
   },
   {
     "id": "wizard",
@@ -2175,7 +2487,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Le sorcier est l'homme le plus génial qui ait jamais franchi les portes de l'arène. Sa beauté embrasera votre cœur... tout comme ses boules de feu."
   },
   {
     "id": "x-bow",
@@ -2193,7 +2506,8 @@
     "target": "ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Quelle jolie tour vous avez là. Il serait regrettable de voir cet arc-X la réduire en poussière depuis ce côté de l'arène..."
   },
   {
     "id": "zap",
@@ -2211,7 +2525,8 @@
     "target": "air-ground",
     "evolution": true,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Foudroie les ennemis, les étourdit brièvement et inflige des dégâts dans un faible rayon. Dégâts réduits sur les tours couronnées."
   },
   {
     "id": "zappies",
@@ -2229,6 +2544,7 @@
     "target": "air-ground",
     "evolution": false,
     "image": null,
-    "closeup": null
+    "closeup": null,
+    "description": "Fait apparaître des électrocuteurs miniatures contrôlés par... En fait, seul le maître ouvrier le sait."
   }
 ]

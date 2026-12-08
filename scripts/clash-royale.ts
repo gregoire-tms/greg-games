@@ -8,20 +8,27 @@
  * arène où on la débloque, année de sortie et ce qu'elle cible (lu dans
  * l'introduction de la page : « ground-targeting », « air-targeting »…).
  *
- * Noms français : la traduction officielle (tirée du jeu) publiée par RoyaleAPI
+ * Noms et descriptions (mode Description) en français : la traduction officielle (tirée du jeu) publiée par RoyaleAPI
  * (cr-api-data, à jour jusqu'à fin 2023), sinon le lien interlangue du wiki
  * (moins fiable : majuscules, singulier/pluriel), sinon le nom anglais.
  *
  * Images : celles des cartes publiées par RoyaleAPI (cr-api-assets), gardées
  * en cache dans node_modules/.cache (le téléchargement peut être lent : on
- * relance le script pour compléter), puis réduites dans
- * public/universes/clash-royale/cards/<id>.webp.
+ * relance le script pour compléter). Par défaut en 150 px de large ; avec
+ * --full, en grand (302 px, ~150 Ko chacune), utilisées dès qu'elles sont là.
+ *
+ *   npm run wiki:clash-royale -- --full
+ *   npm run wiki:clash-royale -- --images    (sans relire le wiki : complète seulement les images)
+ *   npm run wiki:clash-royale -- --offline   (sans réseau : textes et images en cache seulement)
+ *
+ * Elles donnent les vignettes (public/universes/clash-royale/cards/<id>.webp)
+ * et les images du mode Zoom (cards/images/<empreinte>.webp).
  *
  * Résultat : src/universes/clash-royale/cards.json (ne pas modifier à la main ;
  * les corrections vont dans overrides.ts).
  */
 import { existsSync } from "node:fs";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, unlink, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { createHash } from "node:crypto";
 import sharp from "sharp";
@@ -35,7 +42,12 @@ const USER_AGENT = "fan-minigames-data-import/0.1";
 const OUT_JSON = "src/universes/clash-royale/cards.json";
 /** Copie locale des traductions de RoyaleAPI (le fichier est gros et ne change plus). */
 const I18N_CACHE = "node_modules/.cache/greg-games/clash-royale/cards_i18n.json";
-const ASSETS = "https://raw.githubusercontent.com/RoyaleAPI/cr-api-assets/master/cards";
+const ASSETS = "https://raw.githubusercontent.com/RoyaleAPI/cr-api-assets/master";
+const FULL = process.argv.includes("--full");
+/** Sans réseau : repart de cards.json et n'utilise que ce qui est en cache. */
+const OFFLINE = process.argv.includes("--offline");
+/** Repart de cards.json sans relire le wiki, mais télécharge les images manquantes. */
+const SKIP_WIKI = OFFLINE || process.argv.includes("--images");
 const IMG_CACHE = "node_modules/.cache/greg-games/clash-royale/cards";
 const IMG_DIR = "public/universes/clash-royale/cards";
 const IMG_URL = "/universes/clash-royale/cards";
@@ -53,6 +65,8 @@ export interface CardEntry {
   /** Titre de la page sur le wiki anglais. */
   wiki: string;
   name: { en: string; fr: string | null };
+  /** La description officielle de la carte dans le jeu, en français (mode Description). */
+  description: string | null;
   cost: number | null;
   rarity: string;
   type: string;
@@ -68,20 +82,27 @@ export interface CardEntry {
   closeup: { src: string; focus: { x: number; y: number } } | null;
 }
 
-/** L'image d'origine de la carte (en cache), ou null si le téléchargement échoue. */
-export async function cardImage(id: string): Promise<string | null> {
-  const file = join(IMG_CACHE, `${id}.png`);
-  if (existsSync(file)) return file;
+/** Télécharge `url` dans `file` ; false si ça échoue. */
+async function fetchTo(url: string, file: string): Promise<boolean> {
   try {
-    const res = await fetch(`${ASSETS}/${id}.png`, { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(20 * 60_000) });
-    if (!res.ok) return null;
+    const res = await fetch(url, { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(30 * 60_000) });
+    if (!res.ok) return false;
     const bytes = Buffer.from(await res.arrayBuffer());
-    await mkdir(IMG_CACHE, { recursive: true });
+    await mkdir(dirname(file), { recursive: true });
     await writeFile(file, bytes);
-    return file;
+    return true;
   } catch {
-    return null;
+    return false;
   }
+}
+
+/** L'image de la carte (en cache) : la grande si on l'a, sinon celle de 150 px ; null si le téléchargement échoue. */
+async function cardImage(id: string): Promise<string | null> {
+  const full = join(IMG_CACHE, `${id}.png`);
+  const small = join(IMG_CACHE, "150", `${id}.png`);
+  if (existsSync(full) || (FULL && !OFFLINE && (await fetchTo(`${ASSETS}/cards/${id}.png`, full)))) return full;
+  if (existsSync(small) || (!OFFLINE && (await fetchTo(`${ASSETS}/cards-150/${id}.png`, small)))) return small;
+  return null;
 }
 
 /** « Mini P.E.K.K.A » → « mini-pekka ». Ne jamais changer : sert d'id stable. */
@@ -114,7 +135,8 @@ function parseArena(intro: string): number | null {
   return null;
 }
 
-async function frenchNames(): Promise<Map<string, string>> {
+/** Nom et description officiels en français de chaque carte (par nom anglais), d'après RoyaleAPI. */
+async function frenchTexts(): Promise<Map<string, { name?: string; description?: string }>> {
   try {
     if (!existsSync(I18N_CACHE)) {
       const res = await fetch(I18N, { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(120_000) });
@@ -122,15 +144,17 @@ async function frenchNames(): Promise<Map<string, string>> {
       await mkdir(dirname(I18N_CACHE), { recursive: true });
       await writeFile(I18N_CACHE, Buffer.from(await res.arrayBuffer()));
     }
-    const cards = JSON.parse(await readFile(I18N_CACHE, "utf8")) as { name: string; _lang?: { name?: { fr?: string } } }[];
-    return new Map(cards.flatMap((c) => (c._lang?.name?.fr ? [[c.name, c._lang.name.fr] as [string, string]] : [])));
+    type I18nCard = { name: string; _lang?: { name?: { fr?: string }; description?: { fr?: string } } };
+    const cards = JSON.parse(await readFile(I18N_CACHE, "utf8")) as I18nCard[];
+    return new Map(cards.map((c) => [c.name, { name: c._lang?.name?.fr, description: c._lang?.description?.fr }]));
   } catch (e) {
-    console.warn(`Noms français de RoyaleAPI indisponibles (${e}) : seuls les liens du wiki serviront.`);
+    console.warn(`Textes français de RoyaleAPI indisponibles (${e}) : seuls les liens du wiki serviront.`);
     return new Map();
   }
 }
 
-async function main() {
+/** Les cartes d'après le wiki (sans les champs calculés ensuite : textes français, images). */
+async function fromWiki(skipped: string[]): Promise<CardEntry[]> {
   console.log("Liste des cartes…");
   const titles = new Set<string>();
   for (const kind of KINDS) for (const t of await categoryMembers(WIKI, kind)) if (!t.includes("/")) titles.add(t);
@@ -138,9 +162,8 @@ async function main() {
   const list = [...titles].filter((t) => !removed.has(t)).sort();
   console.log(`${list.length} cartes (${removed.size} retirées du jeu ignorées)`);
 
-  const [info, fr] = await Promise.all([pages(WIKI, list), frenchNames()]);
+  const info = await pages(WIKI, list);
   const entries: CardEntry[] = [];
-  const skipped: string[] = [];
   for (const title of list) {
     const page = info.get(title);
     if (!page) {
@@ -158,7 +181,8 @@ async function main() {
     entries.push({
       id: cardId(page.title),
       wiki: page.title,
-      name: { en: page.title, fr: fr.get(page.title) ?? page.translation ?? null },
+      name: { en: page.title, fr: page.translation ?? null },
+      description: null,
       cost: Number.isNaN(cost) ? null : cost,
       rarity: box.rarity,
       type: box.type,
@@ -171,33 +195,47 @@ async function main() {
       closeup: null,
     });
   }
+  return entries;
+}
+
+async function main() {
+  const skipped: string[] = [];
+  // --offline : on garde les données du wiki déjà importées, on ne refait que les textes et les images en cache.
+  const entries: CardEntry[] = SKIP_WIKI ? JSON.parse(await readFile(OUT_JSON, "utf8")) : await fromWiki(skipped);
+
+  // Les traductions officielles d'abord : le lien interlangue du wiki se trompe parfois (majuscules, pluriel).
+  const fr = await frenchTexts();
+  for (const entry of entries) {
+    const texts = fr.get(entry.name.en);
+    entry.name.fr = texts?.name ?? entry.name.fr;
+    entry.description = texts?.description ?? null;
+  }
 
   console.log(`Images : ${entries.length} à vérifier…`);
   await mkdir(IMG_DIR, { recursive: true });
-  const previous = new Map<string, CardEntry["closeup"]>(
-    existsSync(OUT_JSON) ? (JSON.parse(await readFile(OUT_JSON, "utf8")) as CardEntry[]).map((e) => [e.id, e.closeup ?? null]) : [],
-  );
   // Plusieurs téléchargements à la fois : le serveur d'images peut être très lent.
   const queue = [...entries];
   const worker = async () => {
     for (let entry = queue.shift(); entry; entry = queue.shift()) {
       const source = await cardImage(entry.id);
       if (!source) continue;
-      const dest = join(IMG_DIR, `${entry.id}.webp`);
-      if (!existsSync(dest)) await sharp(source).resize({ width: THUMB_WIDTH, withoutEnlargement: true }).webp({ quality: 82 }).toFile(dest);
+      // Refaites à chaque fois (c'est rapide) : une image en grand a pu arriver depuis.
+      try {
+        await sharp(source).resize({ width: THUMB_WIDTH, withoutEnlargement: true }).webp({ quality: 82 }).toFile(join(IMG_DIR, `${entry.id}.webp`));
+      } catch (e) {
+        console.warn(`Image illisible pour ${entry.id} (${e}) : supprimée du cache, à retélécharger.`);
+        await unlink(source);
+        continue;
+      }
       entry.image = `${IMG_URL}/${entry.id}.webp`;
       // Nom illisible : la réponse ne doit pas apparaître dans l'adresse de l'image.
       const digest = createHash("sha256").update(`gg-zoom:${entry.id}`).digest("hex");
       const out = `images/${digest.slice(0, 12)}.webp`;
-      const kept = previous.get(entry.id);
-      if (kept?.src === `${IMG_URL}/${out}` && existsSync(join(IMG_DIR, out))) entry.closeup = kept;
-      else {
-        const result = await makeFramedCloseup(await readFile(source), join(IMG_DIR, out), parseInt(digest.slice(12, 20), 16), ART, 360);
-        if ("focus" in result) entry.closeup = { src: `${IMG_URL}/${out}`, focus: result.focus };
-      }
+      const result = await makeFramedCloseup(await readFile(source), join(IMG_DIR, out), parseInt(digest.slice(12, 20), 16), ART, 360);
+      if ("focus" in result) entry.closeup = { src: `${IMG_URL}/${out}`, focus: result.focus };
     }
   };
-  await Promise.all(Array.from({ length: 12 }, worker));
+  await Promise.all(Array.from({ length: 4 }, worker));
 
   entries.sort((a, b) => a.id.localeCompare(b.id));
   await writeFile(OUT_JSON, JSON.stringify(entries, null, 2) + "\n");

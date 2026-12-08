@@ -10,20 +10,23 @@ export function CitationGame({
   universeId,
   universeName,
   config,
+  mode = { id: "citation", name: "Citation" },
 }: {
   universeId: string;
   universeName: string;
   config: CitationConfig;
+  /** Le même moteur sert au mode Description. */
+  mode?: { id: string; name: string };
 }) {
   return (
     <DailyGame
       universeId={universeId}
       universeName={universeName}
-      mode={{ id: "citation", name: "Citation" }}
+      mode={mode}
       entityLabel={config.entityLabel}
       entityFeminine={config.entityFeminine}
       entities={config.entities}
-      renderTop={(round) => <Quotes round={round} />}
+      renderTop={(round) => <Quotes round={round} quoteLabel={config.quoteLabel ?? "réplique"} />}
       renderBottom={(round) => <GuessChips round={round} />}
       shareLines={({ guesses, won }) => squareShareLines(guesses.length, won)}
     />
@@ -32,13 +35,13 @@ export function CitationGame({
 
 const plural = (n: number) => `${n} essai${n > 1 ? "s" : ""}`;
 
-function Quotes({ round }: { round: RoundView<CitationEntity> }) {
+function Quotes({ round, quoteLabel }: { round: RoundView<CitationEntity>; quoteLabel: string }) {
   const { target, guesses, won, finished, seed } = round;
   const misses = guesses.length - (won ? 1 : 0);
   const quotes = pickQuotes(target.quotes, seed, target.id);
   const shown = finished ? quotes.length : quotesShown(misses, quotes.length);
   const hints = target.hints ?? [];
-  const unlocked = hintsUnlocked(misses);
+  const unlocked = hintsUnlocked(misses, quotes.length);
 
   return (
     <div className="mx-auto flex w-full max-w-2xl flex-col gap-3">
@@ -52,7 +55,7 @@ function Quotes({ round }: { round: RoundView<CitationEntity> }) {
           </blockquote>
         ) : (
           <p key={quote} className="rounded-2xl border border-dashed border-line px-5 py-3 text-center text-sm text-muted">
-            Une autre réplique dans {plural(missesForQuote(i) - misses)}
+            Une autre {quoteLabel} dans {plural(missesForQuote(i) - misses)}
           </p>
         ),
       )}
@@ -69,7 +72,7 @@ function Quotes({ round }: { round: RoundView<CitationEntity> }) {
                 }`}
               >
                 <span className="block text-xs text-muted">{hint.label}</span>
-                <span className="font-semibold">{open ? hint.value : `dans ${plural(missesForHint(i) - misses)}`}</span>
+                <span className="font-semibold">{open ? hint.value : `dans ${plural(missesForHint(i, quotes.length) - misses)}`}</span>
               </li>
             );
           })}
