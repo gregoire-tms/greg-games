@@ -82,11 +82,11 @@ export function GuessTable({
               <tr key={entity.id}>
                 <td>
                   <div
-                    className={`cell-reveal flex h-[4.75rem] w-28 items-center gap-2 rounded-lg border px-2 sm:h-20 sm:w-40 ${
+                    className={`cell-reveal flex h-[4.75rem] w-32 items-center gap-2 rounded-lg border px-1.5 sm:h-20 sm:w-44 ${
                       found ? "border-correct bg-correct/15" : "border-line bg-card"
                     }`}
                   >
-                    <Avatar entity={entity} size={34} />
+                    <Avatar entity={entity} size={44} />
                     <span className="line-clamp-3 text-xs font-semibold leading-tight text-fg sm:text-sm">{entity.name}</span>
                   </div>
                 </td>

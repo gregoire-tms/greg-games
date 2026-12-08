@@ -9,3 +9,4 @@ Site de mini-jeux quotidiens (style « -dle ») sur plusieurs univers. Interface
 - Le défi du jour est calculé côté client à partir de la date de Paris (`src/lib/daily.ts`) : pas de serveur.
 - Tout ce qui lit la date, `Math.random` ou `localStorage` ne s'exécute que côté client (Cache Components est activé).
 - Avant de pousser : `npm run lint && npm run typecheck && npm test && npm run build`.
+- Données Hollow Knight : `wiki.json` est généré par `npm run wiki:hollow-knight` (ne pas l'éditer à la main) ; les corrections vont dans `overrides.ts`.

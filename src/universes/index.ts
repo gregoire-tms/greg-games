@@ -12,6 +12,8 @@ export interface Universe {
   accent: string;
   /** Ayants droit, pour la mention « site de fan ». */
   owner: string;
+  /** D'où viennent les données et les images (affiché sous les jeux). */
+  sources?: readonly { label: string; url: string; license?: string }[];
   /** Modes jouables. Les autres modes de `planned` s'affichent en « bientôt ». */
   modes: Partial<Record<ModeId, true>>;
   planned: readonly ModeId[];
@@ -22,10 +24,11 @@ export const UNIVERSES: readonly Universe[] = [
   {
     id: "hollow-knight",
     name: "Hollow Knight",
-    kind: "Jeu vidéo",
-    tagline: "Personnages et boss d'Hallownest.",
+    kind: "Jeux vidéo",
+    tagline: "Hollow Knight et Silksong : personnages et boss d'Hallownest et de Pharloom.",
     accent: "#a9c4e8",
     owner: "Team Cherry",
+    sources: [{ label: "Hollow Knight Wiki", url: "https://hollowknight.wiki", license: "CC BY-SA 3.0" }],
     modes: { classique: true },
     planned: ["classique", "image", "citation", "carte", "quiz"],
     classique: hollowKnightClassic,

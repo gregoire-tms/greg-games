@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { validateClassicConfig } from "@/modes/classic/compare";
 import { UNIVERSES } from ".";
@@ -15,10 +17,18 @@ describe("univers", () => {
       });
     }
 
-    if (universe.classique) {
+    const classique = universe.classique;
+    if (classique) {
       it(`${universe.name} : les données du mode Classique sont valides`, () => {
-        expect(validateClassicConfig(universe.classique!)).toEqual([]);
-        expect(universe.classique!.entities.length).toBeGreaterThanOrEqual(20);
+        expect(validateClassicConfig(classique)).toEqual([]);
+        expect(classique.entities.length).toBeGreaterThanOrEqual(20);
+      });
+
+      it(`${universe.name} : chaque image existe dans public/`, () => {
+        const missing = classique.entities
+          .filter((e) => e.image && !existsSync(join(process.cwd(), "public", e.image)))
+          .map((e) => e.image);
+        expect(missing).toEqual([]);
       });
     }
   }

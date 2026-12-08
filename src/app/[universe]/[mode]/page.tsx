@@ -30,7 +30,7 @@ export default function ModePage({ params }: PageProps<"/[universe]/[mode]">) {
   // Le contenu dépend de l'URL : il est lu dans un Suspense pour que la navigation reste instantanée.
   return (
     <main className="flex flex-1 flex-col">
-      <Suspense fallback={<PageSkeleton width="max-w-3xl" />}>
+      <Suspense fallback={<PageSkeleton width="max-w-4xl" />}>
         <ModeContent params={params} />
       </Suspense>
     </main>
@@ -50,7 +50,7 @@ async function ModeContent({ params }: { params: Params }) {
 
   return (
     <div style={{ "--accent": universe.accent } as React.CSSProperties} className="accent-glow flex-1">
-      <div className="mx-auto w-full max-w-3xl px-4 py-8 sm:py-12">
+      <div className="mx-auto w-full max-w-4xl px-4 py-8 sm:py-12">
         <Link href={`/${universe.id}`} className="text-sm text-muted hover:text-fg">
           ← {universe.name}
         </Link>
@@ -58,6 +58,21 @@ async function ModeContent({ params }: { params: Params }) {
           {universe.name} <span className="text-accent">· {mode.name}</span>
         </h1>
         {game}
+        {universe.sources && (
+          <p className="mt-10 text-center text-xs text-muted">
+            Données et images :{" "}
+            {universe.sources.map((s, i) => (
+              <span key={s.url}>
+                {i > 0 && ", "}
+                <a href={s.url} target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-fg">
+                  {s.label}
+                </a>
+                {s.license && ` (${s.license})`}
+              </span>
+            ))}
+            . Personnages © {universe.owner}.
+          </p>
+        )}
       </div>
     </div>
   );

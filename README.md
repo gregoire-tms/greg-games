@@ -43,6 +43,25 @@ src/
 - **Défi du jour** : calculé à partir de la date (heure de Paris), sans serveur. Les réponses ne se répètent pas avant que tout le jeu de données soit passé.
 - **Sauvegarde** : la progression et les séries sont dans le navigateur du joueur (`localStorage`).
 
+## D'où viennent les données
+
+Les personnages sont importés depuis les wikis communautaires grâce à leur API (MediaWiki), puis corrigés à la main.
+
+**Hollow Knight & Silksong** : [hollowknight.wiki](https://hollowknight.wiki) (texte sous licence CC BY-SA 3.0, images © Team Cherry).
+
+```bash
+npm run wiki:hollow-knight             # met à jour wiki.json + télécharge les images manquantes
+npm run wiki:hollow-knight -- --force  # retélécharge toutes les images
+```
+
+- `src/universes/hollow-knight/wiki.json` : généré par le script, ne pas modifier à la main.
+- `src/universes/hollow-knight/overrides.ts` : les corrections manuelles (zones manquantes, genres, personnages à exclure…).
+- `public/universes/hollow-knight/` : une image par personnage, hébergée sur le site (pas de lien direct vers le wiki).
+
+Le script affiche à la fin les personnages sans zone, sans image ou au genre inconnu. Quand le wiki ne donne pas le genre, il est deviné à partir des pronoms (`"genderSource": "pronoms"` dans `wiki.json`) : à relire.
+
+`scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
+
 ## Ajouter un univers au mode Classique
 
 1. Crée `src/universes/<id>/classique.ts` sur le modèle de `hollow-knight/classique.ts` : la liste des attributs (`exact`, `multi`, `ordinal`, `number`) et la liste des entités.
@@ -54,10 +73,9 @@ src/
 ## Feuille de route
 
 - [x] Setup : Next.js, TypeScript, Tailwind, tests, CI, déploiement
-- [x] Mode Classique générique + Hollow Knight
+- [x] Mode Classique générique + Hollow Knight & Silksong (import depuis le wiki, images)
 - [ ] Clash Royale dans le mode Classique (valide que le moteur est vraiment générique)
 - [ ] Modes Image, Citation, Carte, Quiz
-- [ ] Images des personnages
 - [ ] Autres univers : Outer Wilds, Clair Obscur, MCU, Game of Thrones, Harry Potter
 - [ ] Plus tard : comptes, classements, version anglaise
 

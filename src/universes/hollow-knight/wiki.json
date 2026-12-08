@@ -1,0 +1,4691 @@
+[
+  {
+    "id": "alchemist-zylotol",
+    "wiki": "Alchemist Zylotol",
+    "name": {
+      "en": "Alchemist Zylotol",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Wormways",
+        "fr": null
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/alchemist-zylotol.png"
+  },
+  {
+    "id": "ballow",
+    "wiki": "Ballow",
+    "name": {
+      "en": "Ballow",
+      "fr": "Ballow"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Deep Docks",
+        "fr": "Quais Profonds"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/ballow.png"
+  },
+  {
+    "id": "bardoon",
+    "wiki": "Bardoon",
+    "name": {
+      "en": "Bardoon",
+      "fr": "Bardoon"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Kingdom's Edge",
+        "fr": "Frontières du Royaume"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/bardoon.png"
+  },
+  {
+    "id": "bell-beast",
+    "wiki": "Bell Beast",
+    "name": {
+      "en": "Bell Beast",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss",
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "The Marrow",
+        "fr": "L'Antre"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/bell-beast.png"
+  },
+  {
+    "id": "bell-eater",
+    "wiki": "Bell Eater",
+    "name": {
+      "en": "Bell Eater",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/bell-eater.png"
+  },
+  {
+    "id": "bell-hermit",
+    "wiki": "Bell Hermit",
+    "name": {
+      "en": "Bell Hermit",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Bellhart",
+        "fr": "Clochelle"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/bell-hermit.png"
+  },
+  {
+    "id": "blue-child-joni",
+    "wiki": "Blue Child Joni",
+    "name": {
+      "en": "Blue Child Joni",
+      "fr": "Joni l'Enfant Bleu"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/blue-child-joni.png"
+  },
+  {
+    "id": "bretta",
+    "wiki": "Bretta",
+    "name": {
+      "en": "Bretta",
+      "fr": "Bretta"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      },
+      {
+        "en": "Fungal Wastes",
+        "fr": "Caverne nocive"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/bretta.png"
+  },
+  {
+    "id": "broken-vessel",
+    "wiki": "Broken Vessel",
+    "name": {
+      "en": "Broken Vessel",
+      "fr": "Vaisseau Corrompu"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Ancient Basin",
+        "fr": "Bassin Ancestral"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/broken-vessel.png"
+  },
+  {
+    "id": "brooding-mawlek",
+    "wiki": "Brooding Mawlek",
+    "name": {
+      "en": "Brooding Mawlek",
+      "fr": "Mawlek Maussade"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Forgotten Crossroads",
+        "fr": "Routes Oubliées"
+      },
+      {
+        "en": "Colosseum of Fools",
+        "fr": "Le Colisée des Fous"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/brooding-mawlek.png"
+  },
+  {
+    "id": "broodmother",
+    "wiki": "Broodmother",
+    "name": {
+      "en": "Broodmother",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "The Slab",
+        "fr": "Le Bloc"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/broodmother.png"
+  },
+  {
+    "id": "brumm",
+    "wiki": "Brumm",
+    "name": {
+      "en": "Brumm",
+      "fr": "Brumm"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      },
+      {
+        "en": "Deepnest",
+        "fr": "Nid-profond"
+      },
+      {
+        "en": "Howling Cliffs",
+        "fr": "Falaises Hurlantes"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "The Grimm Troupe",
+    "image": "/universes/hollow-knight/brumm.png"
+  },
+  {
+    "id": "caretaker",
+    "wiki": "Caretaker",
+    "name": {
+      "en": "Caretaker",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Choral Chambers",
+        "fr": "Alcôves de la Chorale"
+      },
+      {
+        "en": "The Cradle",
+        "fr": "Le Berceau"
+      },
+      {
+        "en": "Moss Grotto",
+        "fr": "Grotte Verdoyante"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/caretaker.png"
+  },
+  {
+    "id": "chapel-maid",
+    "wiki": "Chapel Maid",
+    "name": {
+      "en": "Chapel Maid",
+      "fr": "Gardien de l'Église"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      },
+      {
+        "en": "Moss Grotto",
+        "fr": "Grotte Verdoyante"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/chapel-maid.png"
+  },
+  {
+    "id": "charm-lover-salubra",
+    "wiki": "Charm Lover Salubra",
+    "name": {
+      "en": "Charm Lover Salubra",
+      "fr": "Salubra"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Forgotten Crossroads",
+        "fr": "Routes Oubliées"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/charm-lover-salubra.png"
+  },
+  {
+    "id": "cloth",
+    "wiki": "Cloth",
+    "name": {
+      "en": "Cloth",
+      "fr": "Cloth"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Fungal Wastes",
+        "fr": "Caverne nocive"
+      },
+      {
+        "en": "Deepnest",
+        "fr": "Nid-profond"
+      },
+      {
+        "en": "Ancient Basin",
+        "fr": "Bassin Ancestral"
+      },
+      {
+        "en": "Queen's Gardens",
+        "fr": "Jardins de la Reine"
+      },
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/cloth.png"
+  },
+  {
+    "id": "clover-dancers",
+    "wiki": "Clover Dancers",
+    "name": {
+      "en": "Clover Dancers",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Verdania",
+        "fr": "Tréfloria"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/clover-dancers.png"
+  },
+  {
+    "id": "cogwork-dancers",
+    "wiki": "Cogwork Dancers",
+    "name": {
+      "en": "Cogwork Dancers",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Cogwork Core",
+        "fr": "Noyau Mécanique"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/cogwork-dancers.png"
+  },
+  {
+    "id": "confessor-jiji",
+    "wiki": "Confessor Jiji",
+    "name": {
+      "en": "Confessor Jiji",
+      "fr": "Prêtresse Jiji"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/confessor-jiji.png"
+  },
+  {
+    "id": "cornifer",
+    "wiki": "Cornifer",
+    "name": {
+      "en": "Cornifer",
+      "fr": "Cornifer"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "The Abyss",
+        "fr": "Les Abysses"
+      },
+      {
+        "en": "Resting Grounds",
+        "fr": "Repos Éternel"
+      },
+      {
+        "en": "The Hive",
+        "fr": "La Ruche"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/cornifer.png"
+  },
+  {
+    "id": "couriers-tipp-and-pill",
+    "wiki": "Couriers Tipp & Pill",
+    "name": {
+      "en": "Couriers Tipp & Pill",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Bellhart",
+        "fr": "Clochelle"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/couriers-tipp-and-pill.png"
+  },
+  {
+    "id": "crawfather",
+    "wiki": "Crawfather",
+    "name": {
+      "en": "Crawfather",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/crawfather.png"
+  },
+  {
+    "id": "creige",
+    "wiki": "Creige",
+    "name": {
+      "en": "Creige",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/creige.png"
+  },
+  {
+    "id": "crull-and-benjin",
+    "wiki": "Crull and Benjin",
+    "name": {
+      "en": "Crull and Benjin",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Sinner's Road",
+        "fr": "Chemin du Pécheur"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/crull-and-benjin.png"
+  },
+  {
+    "id": "crust-king-khann",
+    "wiki": "Crust King Khann",
+    "name": {
+      "en": "Crust King Khann",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Sands of Karak",
+        "fr": "Sables Karak"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/crust-king-khann.png"
+  },
+  {
+    "id": "crystal-guardian",
+    "wiki": "Crystal Guardian",
+    "name": {
+      "en": "Crystal Guardian",
+      "fr": "Gardien de Cristal"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Crystal Peak",
+        "fr": "Mont Cristal"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/crystal-guardian.png"
+  },
+  {
+    "id": "disgraced-chef-lugoli",
+    "wiki": "Disgraced Chef Lugoli",
+    "name": {
+      "en": "Disgraced Chef Lugoli",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Sinner's Road",
+        "fr": "Chemin du Pécheur"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/disgraced-chef-lugoli.png"
+  },
+  {
+    "id": "divine",
+    "wiki": "Divine",
+    "name": {
+      "en": "Divine",
+      "fr": "Divine"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "The Grimm Troupe",
+    "image": "/universes/hollow-knight/divine.png"
+  },
+  {
+    "id": "dung-defender",
+    "wiki": "Dung Defender",
+    "name": {
+      "en": "Dung Defender",
+      "fr": "Défenseur Bousier"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss",
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Royal Waterways",
+        "fr": "Voies d’Eau Royales"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/dung-defender.png"
+  },
+  {
+    "id": "elder-hu",
+    "wiki": "Elder Hu",
+    "name": {
+      "en": "Elder Hu",
+      "fr": "Hu L’Ancien"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Fungal Wastes",
+        "fr": "Caverne nocive"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/elder-hu.png"
+  },
+  {
+    "id": "elderbug",
+    "wiki": "Elderbug",
+    "name": {
+      "en": "Elderbug",
+      "fr": "L'Ancien"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "intro",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/elderbug.png"
+  },
+  {
+    "id": "eternal-emilitia",
+    "wiki": "Eternal Emilitia",
+    "name": {
+      "en": "Eternal Emilitia",
+      "fr": "Emilitia"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "City of Tears",
+        "fr": "Cité des Larmes"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/eternal-emilitia.png"
+  },
+  {
+    "id": "eva",
+    "wiki": "Eva",
+    "name": {
+      "en": "Eva",
+      "fr": "Eva"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Weavenest Atla",
+        "fr": null
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/eva.png"
+  },
+  {
+    "id": "false-knight",
+    "wiki": "False Knight",
+    "name": {
+      "en": "False Knight",
+      "fr": "Faux Chevalier"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Forgotten Crossroads",
+        "fr": "Routes Oubliées"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/false-knight.png"
+  },
+  {
+    "id": "father-of-the-flame",
+    "wiki": "Father of the Flame",
+    "name": {
+      "en": "Father of the Flame",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Wisp Thicket",
+        "fr": null
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/father-of-the-flame.png"
+  },
+  {
+    "id": "fayforn",
+    "wiki": "Fayforn",
+    "name": {
+      "en": "Fayforn",
+      "fr": "Fayneille"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Mount Fay",
+        "fr": "Mont Fay"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/fayforn.png"
+  },
+  {
+    "id": "first-sinner",
+    "wiki": "First Sinner",
+    "name": {
+      "en": "First Sinner",
+      "fr": "Péché Originel"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "The Slab",
+        "fr": "Le Bloc"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/first-sinner.png"
+  },
+  {
+    "id": "fleamaster-mooshka",
+    "wiki": "Fleamaster Mooshka",
+    "name": {
+      "en": "Fleamaster Mooshka",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "The Marrow",
+        "fr": "L'Antre"
+      },
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      },
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      },
+      {
+        "en": "Putrified Ducts",
+        "fr": "Conduits Putrides"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/fleamaster-mooshka.png"
+  },
+  {
+    "id": "flick-the-fixer",
+    "wiki": "Flick the Fixer",
+    "name": {
+      "en": "Flick the Fixer",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      },
+      {
+        "en": "The Marrow",
+        "fr": "L'Antre"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/flick-the-fixer.png"
+  },
+  {
+    "id": "fluke-hermit",
+    "wiki": "Fluke Hermit",
+    "name": {
+      "en": "Fluke Hermit",
+      "fr": "Fluke Ermite"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Godmaster",
+    "image": "/universes/hollow-knight/fluke-hermit.png"
+  },
+  {
+    "id": "flukemarm",
+    "wiki": "Flukemarm",
+    "name": {
+      "en": "Flukemarm",
+      "fr": "Flukemarm"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Royal Waterways",
+        "fr": "Voies d’Eau Royales"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/flukemarm.png"
+  },
+  {
+    "id": "forebrothers-signis-and-gron",
+    "wiki": "Forebrothers Signis & Gron",
+    "name": {
+      "en": "Forebrothers Signis & Gron",
+      "fr": "Frères Précurseurs Signis & Gron"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Deep Docks",
+        "fr": "Quais Profonds"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/forebrothers-signis-and-gron.png"
+  },
+  {
+    "id": "forge-daughter",
+    "wiki": "Forge Daughter",
+    "name": {
+      "en": "Forge Daughter",
+      "fr": "Fille de la Forge"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Deep Docks",
+        "fr": "Quais Profonds"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/forge-daughter.png"
+  },
+  {
+    "id": "fourth-chorus",
+    "wiki": "Fourth Chorus",
+    "name": {
+      "en": "Fourth Chorus",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Far Fields",
+        "fr": "Terres Lointaines"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/fourth-chorus.png"
+  },
+  {
+    "id": "frey",
+    "wiki": "Frey",
+    "name": {
+      "en": "Frey",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Bellhart",
+        "fr": "Clochelle"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/frey.png"
+  },
+  {
+    "id": "galien",
+    "wiki": "Galien",
+    "name": {
+      "en": "Galien",
+      "fr": "Galien"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Deepnest",
+        "fr": "Nid-profond"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/galien.png"
+  },
+  {
+    "id": "garmond-and-zaza",
+    "wiki": "Garmond and Zaza",
+    "name": {
+      "en": "Garmond and Zaza",
+      "fr": "Garmond et Zaza"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss",
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/garmond-and-zaza.png"
+  },
+  {
+    "id": "gilly",
+    "wiki": "Gilly",
+    "name": {
+      "en": "Gilly",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Deep Docks",
+        "fr": "Quais Profonds"
+      },
+      {
+        "en": "Hunter's March",
+        "fr": "Sentier du Chasseur"
+      },
+      {
+        "en": "Far Fields",
+        "fr": "Terres Lointaines"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/gilly.png"
+  },
+  {
+    "id": "god-tamer",
+    "wiki": "God Tamer",
+    "name": {
+      "en": "God Tamer",
+      "fr": "Dompteur de dieux"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Colosseum of Fools",
+        "fr": "Le Colisée des Fous"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/god-tamer.png"
+  },
+  {
+    "id": "godseeker",
+    "wiki": "Godseeker",
+    "name": {
+      "en": "Godseeker",
+      "fr": "Chercheuse de Dieux"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Godhome",
+        "fr": "Maison des Dieux"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "intro",
+    "apparition": "Godmaster",
+    "image": "/universes/hollow-knight/godseeker.png"
+  },
+  {
+    "id": "gorb",
+    "wiki": "Gorb",
+    "name": {
+      "en": "Gorb",
+      "fr": "Gorb"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Howling Cliffs",
+        "fr": "Falaises Hurlantes"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/gorb.png"
+  },
+  {
+    "id": "grand-mother-silk",
+    "wiki": "Grand Mother Silk",
+    "name": {
+      "en": "Grand Mother Silk",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "The Cradle",
+        "fr": "Le Berceau"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/grand-mother-silk.png"
+  },
+  {
+    "id": "great-conchflies",
+    "wiki": "Great Conchflies",
+    "name": {
+      "en": "Great Conchflies",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/great-conchflies.png"
+  },
+  {
+    "id": "great-gourmand",
+    "wiki": "Great Gourmand",
+    "name": {
+      "en": "Great Gourmand",
+      "fr": "Grand Gourmand"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Choral Chambers",
+        "fr": "Alcôves de la Chorale"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/great-gourmand.png"
+  },
+  {
+    "id": "green-prince",
+    "wiki": "Green Prince",
+    "name": {
+      "en": "Green Prince",
+      "fr": "Prince Vert"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Sinner's Road",
+        "fr": "Chemin du Pécheur"
+      },
+      {
+        "en": "Choral Chambers",
+        "fr": "Alcôves de la Chorale"
+      },
+      {
+        "en": "Cogwork Core",
+        "fr": "Noyau Mécanique"
+      },
+      {
+        "en": "Verdania",
+        "fr": "Tréfloria"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/green-prince.png"
+  },
+  {
+    "id": "grey-mourner",
+    "wiki": "Grey Mourner",
+    "name": {
+      "en": "Grey Mourner",
+      "fr": "Endeuillée Grise"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Resting Grounds",
+        "fr": "Repos Éternel"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/grey-mourner.png"
+  },
+  {
+    "id": "grey-prince-zote",
+    "wiki": "Grey Prince Zote",
+    "name": {
+      "en": "Grey Prince Zote",
+      "fr": "Zote le Prince Gris"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Hidden Dreams",
+    "image": "/universes/hollow-knight/grey-prince-zote.png"
+  },
+  {
+    "id": "greyroot",
+    "wiki": "Greyroot",
+    "name": {
+      "en": "Greyroot",
+      "fr": "Griseracine"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Shellwood",
+        "fr": "Coquibois"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/greyroot.png"
+  },
+  {
+    "id": "grindle",
+    "wiki": "Grindle",
+    "name": {
+      "en": "Grindle",
+      "fr": "Grindle"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Various",
+        "fr": "Plusieurs zones"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/grindle.png"
+  },
+  {
+    "id": "grishkin",
+    "wiki": "Grishkin",
+    "name": {
+      "en": "Grishkin",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "The Marrow",
+        "fr": "L'Antre"
+      },
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      },
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      },
+      {
+        "en": "Putrified Ducts",
+        "fr": "Conduits Putrides"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/grishkin.png"
+  },
+  {
+    "id": "groal-the-great",
+    "wiki": "Groal the Great",
+    "name": {
+      "en": "Groal the Great",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Bilewater",
+        "fr": "Bilesac"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/groal-the-great.png"
+  },
+  {
+    "id": "grubfather",
+    "wiki": "Grubfather",
+    "name": {
+      "en": "Grubfather",
+      "fr": "Père-larve"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Forgotten Crossroads",
+        "fr": "Routes Oubliées"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/grubfather.png"
+  },
+  {
+    "id": "gruz-mother",
+    "wiki": "Gruz Mother",
+    "name": {
+      "en": "Gruz Mother",
+      "fr": "Mère Gruz"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Forgotten Crossroads",
+        "fr": "Routes Oubliées"
+      },
+      {
+        "en": "Colosseum of Fools",
+        "fr": "Le Colisée des Fous"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/gruz-mother.png"
+  },
+  {
+    "id": "gurr-the-outcast",
+    "wiki": "Gurr the Outcast",
+    "name": {
+      "en": "Gurr the Outcast",
+      "fr": "Gurr le Banni"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Far Fields",
+        "fr": "Terres Lointaines"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/gurr-the-outcast.png"
+  },
+  {
+    "id": "herrah-the-beast",
+    "wiki": "Herrah the Beast",
+    "name": {
+      "en": "Herrah the Beast",
+      "fr": "Herrah la Bête"
+    },
+    "games": [
+      "Hollow Knight",
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Deepnest",
+        "fr": "Nid-profond"
+      },
+      {
+        "en": "Red Memory",
+        "fr": null
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/herrah-the-beast.png"
+  },
+  {
+    "id": "hive-knight",
+    "wiki": "Hive Knight",
+    "name": {
+      "en": "Hive Knight",
+      "fr": "Chevalier de la Ruche"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "The Hive",
+        "fr": "La Ruche"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Lifeblood",
+    "image": "/universes/hollow-knight/hive-knight.png"
+  },
+  {
+    "id": "hive-queen-vespa",
+    "wiki": "Hive Queen Vespa",
+    "name": {
+      "en": "Hive Queen Vespa",
+      "fr": "Reine Des Abeilles Vespa"
+    },
+    "games": [
+      "Hollow Knight",
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "The Hive",
+        "fr": "La Ruche"
+      },
+      {
+        "en": "Red Memory",
+        "fr": null
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/hive-queen-vespa.png"
+  },
+  {
+    "id": "hornet",
+    "wiki": "Hornet (Hollow Knight)",
+    "name": {
+      "en": "Hornet",
+      "fr": "Hornet"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss",
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Greenpath",
+        "fr": "Vertchemin"
+      },
+      {
+        "en": "Fungal Wastes",
+        "fr": "Caverne nocive"
+      },
+      {
+        "en": "City of Tears",
+        "fr": "Cité des Larmes"
+      },
+      {
+        "en": "Kingdom's Edge",
+        "fr": "Frontières du Royaume"
+      },
+      {
+        "en": "The Abyss",
+        "fr": "Les Abysses"
+      },
+      {
+        "en": "Deepnest",
+        "fr": "Nid-profond"
+      },
+      {
+        "en": "Forgotten Crossroads",
+        "fr": "Routes Oubliées"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/hornet.png"
+  },
+  {
+    "id": "huntress",
+    "wiki": "Huntress",
+    "name": {
+      "en": "Huntress",
+      "fr": "Chasseresse"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Putrified Ducts",
+        "fr": "Conduits Putrides"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/huntress.png"
+  },
+  {
+    "id": "iselda",
+    "wiki": "Iselda",
+    "name": {
+      "en": "Iselda",
+      "fr": "Iselda"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/iselda.png"
+  },
+  {
+    "id": "jubilana",
+    "wiki": "Jubilana",
+    "name": {
+      "en": "Jubilana",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Choral Chambers",
+        "fr": "Alcôves de la Chorale"
+      },
+      {
+        "en": "Memorium",
+        "fr": "Mémorium"
+      },
+      {
+        "en": "High Halls",
+        "fr": "Grandes Galeries"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/jubilana.png"
+  },
+  {
+    "id": "kratt",
+    "wiki": "Kratt",
+    "name": {
+      "en": "Kratt",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "The Marrow",
+        "fr": "L'Antre"
+      },
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      },
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      },
+      {
+        "en": "Putrified Ducts",
+        "fr": "Conduits Putrides"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/kratt.png"
+  },
+  {
+    "id": "lace",
+    "wiki": "Lace",
+    "name": {
+      "en": "Lace",
+      "fr": "Lace"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss",
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Deep Docks",
+        "fr": "Quais Profonds"
+      },
+      {
+        "en": "The Cradle",
+        "fr": "Le Berceau"
+      },
+      {
+        "en": "The Abyss",
+        "fr": null
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/lace.png"
+  },
+  {
+    "id": "last-judge",
+    "wiki": "Last Judge",
+    "name": {
+      "en": "Last Judge",
+      "fr": "Dernier Juge"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/last-judge.png"
+  },
+  {
+    "id": "last-stag",
+    "wiki": "Last Stag",
+    "name": {
+      "en": "Last Stag",
+      "fr": "Le Dernier Coléoptère"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/last-stag.png"
+  },
+  {
+    "id": "leg-eater",
+    "wiki": "Leg Eater",
+    "name": {
+      "en": "Leg Eater",
+      "fr": "Mangepatte"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Fungal Wastes",
+        "fr": "Caverne nocive"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/leg-eater.png"
+  },
+  {
+    "id": "little-fool",
+    "wiki": "Little Fool",
+    "name": {
+      "en": "Little Fool",
+      "fr": "Nigaud"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Colosseum of Fools",
+        "fr": "Le Colisée des Fous"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/little-fool.png"
+  },
+  {
+    "id": "loam",
+    "wiki": "Loam",
+    "name": {
+      "en": "Loam",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Underworks",
+        "fr": null
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/loam.png"
+  },
+  {
+    "id": "loddie",
+    "wiki": "Loddie",
+    "name": {
+      "en": "Loddie",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "The Marrow",
+        "fr": "L'Antre"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/loddie.png"
+  },
+  {
+    "id": "loyal-mergwin",
+    "wiki": "Loyal Mergwin",
+    "name": {
+      "en": "Loyal Mergwin",
+      "fr": "Mergwin le Loyal"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Choral Chambers",
+        "fr": "Alcôves de la Chorale"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/loyal-mergwin.png"
+  },
+  {
+    "id": "lumble-the-lucky",
+    "wiki": "Lumble the Lucky",
+    "name": {
+      "en": "Lumble the Lucky",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/lumble-the-lucky.png"
+  },
+  {
+    "id": "lurien-the-watcher",
+    "wiki": "Lurien the Watcher",
+    "name": {
+      "en": "Lurien the Watcher",
+      "fr": "Lurien le Veilleur"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/lurien-the-watcher.png"
+  },
+  {
+    "id": "mantis-lords",
+    "wiki": "Mantis Lords",
+    "name": {
+      "en": "Mantis Lords",
+      "fr": "Dames Mante"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Fungal Wastes",
+        "fr": "Caverne nocive"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/mantis-lords.png"
+  },
+  {
+    "id": "marissa",
+    "wiki": "Marissa",
+    "name": {
+      "en": "Marissa",
+      "fr": "Marissa"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "City of Tears",
+        "fr": "Cité des Larmes"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "intro",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/marissa.png"
+  },
+  {
+    "id": "markoth",
+    "wiki": "Markoth",
+    "name": {
+      "en": "Markoth",
+      "fr": "Markoth"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Kingdom's Edge",
+        "fr": "Frontières du Royaume"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/markoth.png"
+  },
+  {
+    "id": "marmu",
+    "wiki": "Marmu",
+    "name": {
+      "en": "Marmu",
+      "fr": "Marmu"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Queen's Gardens",
+        "fr": "Jardins de la Reine"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/marmu.png"
+  },
+  {
+    "id": "mask-maker",
+    "wiki": "Mask Maker (Hollow Knight)",
+    "name": {
+      "en": "Mask Maker",
+      "fr": "Faiseur de Masques"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Deepnest",
+        "fr": "Nid-profond"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/mask-maker.png"
+  },
+  {
+    "id": "massive-moss-charger",
+    "wiki": "Massive Moss Charger",
+    "name": {
+      "en": "Massive Moss Charger",
+      "fr": "Emboutisseur Moussu Massif"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Greenpath",
+        "fr": "Vertchemin"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/massive-moss-charger.png"
+  },
+  {
+    "id": "midwife",
+    "wiki": "Midwife",
+    "name": {
+      "en": "Midwife",
+      "fr": "Sage-femme"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Deepnest",
+        "fr": "Nid-profond"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/midwife.png"
+  },
+  {
+    "id": "millibelle-the-banker",
+    "wiki": "Millibelle the Banker",
+    "name": {
+      "en": "Millibelle the Banker",
+      "fr": "Millibelle"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Fog Canyon",
+        "fr": "Brumes Canyon"
+      },
+      {
+        "en": "City of Tears",
+        "fr": "Cité des Larmes"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/millibelle-the-banker.png"
+  },
+  {
+    "id": "mister-mushroom",
+    "wiki": "Mister Mushroom (Hollow Knight)",
+    "name": {
+      "en": "Mister Mushroom",
+      "fr": "Monsieur Champignon"
+    },
+    "games": [
+      "Hollow Knight",
+      "Silksong"
+    ],
+    "roles": [
+      "Quête",
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Fungal Wastes",
+        "fr": "Caverne nocive"
+      },
+      {
+        "en": "Kingdom's Edge",
+        "fr": "Frontières du Royaume"
+      },
+      {
+        "en": "Deepnest",
+        "fr": "Nid-profond"
+      },
+      {
+        "en": "Howling Cliffs",
+        "fr": "Falaises Hurlantes"
+      },
+      {
+        "en": "Ancient Basin",
+        "fr": "Bassin Ancestral"
+      },
+      {
+        "en": "Fog Canyon",
+        "fr": "Brumes Canyon"
+      },
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/mister-mushroom.png"
+  },
+  {
+    "id": "monomon-the-teacher",
+    "wiki": "Monomon the Teacher",
+    "name": {
+      "en": "Monomon the Teacher",
+      "fr": "Monomon l’Érudite"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/monomon-the-teacher.png"
+  },
+  {
+    "id": "moorwing",
+    "wiki": "Moorwing",
+    "name": {
+      "en": "Moorwing",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/moorwing.png"
+  },
+  {
+    "id": "mort",
+    "wiki": "Mort",
+    "name": {
+      "en": "Mort",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Far Fields",
+        "fr": "Terres Lointaines"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/mort.png"
+  },
+  {
+    "id": "moss-druid",
+    "wiki": "Moss Druid",
+    "name": {
+      "en": "Moss Druid",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/moss-druid.png"
+  },
+  {
+    "id": "moss-mother",
+    "wiki": "Moss Mother",
+    "name": {
+      "en": "Moss Mother",
+      "fr": "Mère Forestière"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Moss Grotto",
+        "fr": "Grotte Verdoyante"
+      },
+      {
+        "en": "Weavenest Atla",
+        "fr": null
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/moss-mother.png"
+  },
+  {
+    "id": "moss-prophet",
+    "wiki": "Moss Prophet",
+    "name": {
+      "en": "Moss Prophet",
+      "fr": "Prophète de Mousse"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Queen's Gardens",
+        "fr": "Jardins de la Reine"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/moss-prophet.png"
+  },
+  {
+    "id": "mottled-skarr",
+    "wiki": "Mottled Skarr",
+    "name": {
+      "en": "Mottled Skarr",
+      "fr": "Skarr Tacheté"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Hunter's March",
+        "fr": "Sentier du Chasseur"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/mottled-skarr.png"
+  },
+  {
+    "id": "myla",
+    "wiki": "Myla",
+    "name": {
+      "en": "Myla",
+      "fr": "Myla"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Crystal Peak",
+        "fr": "Mont Cristal"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "intro",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/myla.png"
+  },
+  {
+    "id": "nailmaster-mato",
+    "wiki": "Nailmaster Mato",
+    "name": {
+      "en": "Nailmaster Mato",
+      "fr": "Maître d’Aiguillons Mato"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss",
+      "Maître du clou"
+    ],
+    "zones": [
+      {
+        "en": "Howling Cliffs",
+        "fr": "Falaises Hurlantes"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/nailmaster-mato.png"
+  },
+  {
+    "id": "nailmaster-oro",
+    "wiki": "Nailmaster Oro",
+    "name": {
+      "en": "Nailmaster Oro",
+      "fr": "Maître d’Aiguillons Oro"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss",
+      "Maître du clou"
+    ],
+    "zones": [
+      {
+        "en": "Kingdom's Edge",
+        "fr": "Frontières du Royaume"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/nailmaster-oro.png"
+  },
+  {
+    "id": "nailmaster-sheo",
+    "wiki": "Nailmaster Sheo",
+    "name": {
+      "en": "Nailmaster Sheo",
+      "fr": "Maître d'Aiguillons Sheo"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss",
+      "Maître du clou"
+    ],
+    "zones": [
+      {
+        "en": "Greenpath",
+        "fr": "Vertchemin"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/nailmaster-sheo.png"
+  },
+  {
+    "id": "nailsmith",
+    "wiki": "Nailsmith",
+    "name": {
+      "en": "Nailsmith",
+      "fr": null
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "City of Tears",
+        "fr": "Cité des Larmes"
+      },
+      {
+        "en": "Greenpath",
+        "fr": "Vertchemin"
+      },
+      {
+        "en": "Royal Waterways",
+        "fr": "Voies d’Eau Royales"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/nailsmith.png"
+  },
+  {
+    "id": "no-eyes",
+    "wiki": "No Eyes",
+    "name": {
+      "en": "No Eyes",
+      "fr": "Sans-yeux"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Greenpath",
+        "fr": "Vertchemin"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/no-eyes.png"
+  },
+  {
+    "id": "nosk",
+    "wiki": "Nosk",
+    "name": {
+      "en": "Nosk",
+      "fr": "Nosk"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Deepnest",
+        "fr": "Nid-profond"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/nosk.png"
+  },
+  {
+    "id": "nuu",
+    "wiki": "Nuu",
+    "name": {
+      "en": "Nuu",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      },
+      {
+        "en": "The Marrow",
+        "fr": "L'Antre"
+      },
+      {
+        "en": "Shellwood",
+        "fr": "Coquibois"
+      },
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      },
+      {
+        "en": "Sands of Karak",
+        "fr": "Sables Karak"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/nuu.png"
+  },
+  {
+    "id": "nyleth",
+    "wiki": "Nyleth",
+    "name": {
+      "en": "Nyleth",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Grand Gate",
+        "fr": "Grand Portail"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/nyleth.png"
+  },
+  {
+    "id": "nymm",
+    "wiki": "Nymm",
+    "name": {
+      "en": "Nymm",
+      "fr": "Nymm"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "The Grimm Troupe",
+    "image": "/universes/hollow-knight/nymm.png"
+  },
+  {
+    "id": "oblobbles",
+    "wiki": "Oblobbles",
+    "name": {
+      "en": "Oblobbles",
+      "fr": "Oblobble"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Colosseum of Fools",
+        "fr": "Le Colisée des Fous"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/oblobbles.png"
+  },
+  {
+    "id": "old-penitent",
+    "wiki": "Old Penitent",
+    "name": {
+      "en": "Old Penitent",
+      "fr": "Vieux Pénitent"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "The Slab",
+        "fr": "Le Bloc"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/old-penitent.png"
+  },
+  {
+    "id": "palestag",
+    "wiki": "Palestag",
+    "name": {
+      "en": "Palestag",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Verdania",
+        "fr": "Tréfloria"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/palestag.png"
+  },
+  {
+    "id": "pavo",
+    "wiki": "Pavo",
+    "name": {
+      "en": "Pavo",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Bellhart",
+        "fr": "Clochelle"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/pavo.png"
+  },
+  {
+    "id": "pebb",
+    "wiki": "Pebb",
+    "name": {
+      "en": "Pebb",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/pebb.png"
+  },
+  {
+    "id": "phantom",
+    "wiki": "Phantom",
+    "name": {
+      "en": "Phantom",
+      "fr": "Fantôme"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Bilewater",
+        "fr": "Bilesac"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/phantom.png"
+  },
+  {
+    "id": "pilby",
+    "wiki": "Pilby",
+    "name": {
+      "en": "Pilby",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      },
+      {
+        "en": "Far Fields",
+        "fr": "Terres Lointaines"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/pilby.png"
+  },
+  {
+    "id": "pinmaster-plinney",
+    "wiki": "Pinmaster Plinney",
+    "name": {
+      "en": "Pinmaster Plinney",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Bellhart",
+        "fr": "Clochelle"
+      },
+      {
+        "en": "Shellwood",
+        "fr": "Coquibois"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/pinmaster-plinney.png"
+  },
+  {
+    "id": "pinstress",
+    "wiki": "Pinstress",
+    "name": {
+      "en": "Pinstress",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      },
+      {
+        "en": "Mount Fay",
+        "fr": "Mont Fay"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/pinstress.png"
+  },
+  {
+    "id": "pious-isamor",
+    "wiki": "Pious Isamor",
+    "name": {
+      "en": "Pious Isamor",
+      "fr": "Isamor le Dévot"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Whispering Vaults",
+        "fr": "Voûtes des Murmures"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/pious-isamor.png"
+  },
+  {
+    "id": "plasmified-zango",
+    "wiki": "Plasmified Zango",
+    "name": {
+      "en": "Plasmified Zango",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Wormways",
+        "fr": null
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/plasmified-zango.png"
+  },
+  {
+    "id": "pondcatcher-reed",
+    "wiki": "Pondcatcher Reed",
+    "name": {
+      "en": "Pondcatcher Reed",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Bellhart",
+        "fr": "Clochelle"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/pondcatcher-reed.png"
+  },
+  {
+    "id": "pure-vessel",
+    "wiki": "Pure Vessel",
+    "name": {
+      "en": "Pure Vessel",
+      "fr": "Vaisseau Pur"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Godhome",
+        "fr": "Maison des Dieux"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Godmaster",
+    "image": "/universes/hollow-knight/pure-vessel.png"
+  },
+  {
+    "id": "quirrel",
+    "wiki": "Quirrel",
+    "name": {
+      "en": "Quirrel",
+      "fr": "Quirrel"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Forgotten Crossroads",
+        "fr": "Routes Oubliées"
+      },
+      {
+        "en": "Greenpath",
+        "fr": "Vertchemin"
+      },
+      {
+        "en": "Fungal Wastes",
+        "fr": "Caverne nocive"
+      },
+      {
+        "en": "City of Tears",
+        "fr": "Cité des Larmes"
+      },
+      {
+        "en": "Deepnest",
+        "fr": "Nid-profond"
+      },
+      {
+        "en": "Crystal Peak",
+        "fr": "Mont Cristal"
+      },
+      {
+        "en": "Fog Canyon",
+        "fr": "Brumes Canyon"
+      },
+      {
+        "en": "Resting Grounds",
+        "fr": "Repos Éternel"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/quirrel.png"
+  },
+  {
+    "id": "raging-conchfly",
+    "wiki": "Raging Conchfly",
+    "name": {
+      "en": "Raging Conchfly",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Sands of Karak",
+        "fr": "Sables Karak"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/raging-conchfly.png"
+  },
+  {
+    "id": "relic-seeker-lemm",
+    "wiki": "Relic Seeker Lemm",
+    "name": {
+      "en": "Relic Seeker Lemm",
+      "fr": "Chercheur de Reliques Lemm"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "City of Tears",
+        "fr": "Cité des Larmes"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/relic-seeker-lemm.png"
+  },
+  {
+    "id": "relic-seeker-scrounge",
+    "wiki": "Relic Seeker Scrounge",
+    "name": {
+      "en": "Relic Seeker Scrounge",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Bellhart",
+        "fr": "Clochelle"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/relic-seeker-scrounge.png"
+  },
+  {
+    "id": "revek",
+    "wiki": "Revek",
+    "name": {
+      "en": "Revek",
+      "fr": "Revek"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Resting Grounds",
+        "fr": "Repos Éternel"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/revek.png"
+  },
+  {
+    "id": "runt",
+    "wiki": "Runt",
+    "name": {
+      "en": "Runt",
+      "fr": "Chasserette"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Putrified Ducts",
+        "fr": "Conduits Putrides"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/runt.png"
+  },
+  {
+    "id": "savage-beastfly",
+    "wiki": "Savage Beastfly",
+    "name": {
+      "en": "Savage Beastfly",
+      "fr": "Volpeste Enragée"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Hunter's March",
+        "fr": "Sentier du Chasseur"
+      },
+      {
+        "en": "Far Fields",
+        "fr": "Terres Lointaines"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/savage-beastfly.png"
+  },
+  {
+    "id": "seamstress",
+    "wiki": "Seamstress",
+    "name": {
+      "en": "Seamstress",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Far Fields",
+        "fr": "Terres Lointaines"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/seamstress.png"
+  },
+  {
+    "id": "second-sentinel",
+    "wiki": "Second Sentinel",
+    "name": {
+      "en": "Second Sentinel",
+      "fr": "Seconde Sentinelle"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss",
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Cogwork Core",
+        "fr": "Noyau Mécanique"
+      },
+      {
+        "en": "Choral Chambers",
+        "fr": "Alcôves de la Chorale"
+      },
+      {
+        "en": "High Halls",
+        "fr": "Grandes Galeries"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/second-sentinel.png"
+  },
+  {
+    "id": "seer",
+    "wiki": "Seer",
+    "name": {
+      "en": "Seer",
+      "fr": "La Voyante"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Resting Grounds",
+        "fr": "Repos Éternel"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/seer.png"
+  },
+  {
+    "id": "shakra",
+    "wiki": "Shakra",
+    "name": {
+      "en": "Shakra",
+      "fr": "Shakra"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss",
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Various",
+        "fr": "Plusieurs zones"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/shakra.png"
+  },
+  {
+    "id": "sherma",
+    "wiki": "Sherma",
+    "name": {
+      "en": "Sherma",
+      "fr": "Sherma"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Various",
+        "fr": "Plusieurs zones"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/sherma.png"
+  },
+  {
+    "id": "shrine-guardian-seth",
+    "wiki": "Shrine Guardian Seth",
+    "name": {
+      "en": "Shrine Guardian Seth",
+      "fr": "Seth"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss",
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Grand Gate",
+        "fr": "Grand Portail"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/shrine-guardian-seth.png"
+  },
+  {
+    "id": "sister-splinter",
+    "wiki": "Sister Splinter",
+    "name": {
+      "en": "Sister Splinter",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Shellwood",
+        "fr": "Coquibois"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/sister-splinter.png"
+  },
+  {
+    "id": "sisters-of-battle",
+    "wiki": "Sisters of Battle",
+    "name": {
+      "en": "Sisters of Battle",
+      "fr": "Soeurs d'Armes"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Godhome",
+        "fr": "Maison des Dieux"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Godmaster",
+    "image": "/universes/hollow-knight/sisters-of-battle.png"
+  },
+  {
+    "id": "skarrsinger-karmelita",
+    "wiki": "Skarrsinger Karmelita",
+    "name": {
+      "en": "Skarrsinger Karmelita",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss",
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Far Fields",
+        "fr": "Terres Lointaines"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/skarrsinger-karmelita.png"
+  },
+  {
+    "id": "skull-tyrant",
+    "wiki": "Skull Tyrant",
+    "name": {
+      "en": "Skull Tyrant",
+      "fr": "Crâne-Tyran"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "The Marrow",
+        "fr": "L'Antre"
+      },
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/skull-tyrant.png"
+  },
+  {
+    "id": "skynx",
+    "wiki": "Skynx",
+    "name": {
+      "en": "Skynx",
+      "fr": "Skynx"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Sinner's Road",
+        "fr": "Chemin du Pécheur"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/skynx.png"
+  },
+  {
+    "id": "sly",
+    "wiki": "Sly",
+    "name": {
+      "en": "Sly",
+      "fr": "Sly"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss",
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Forgotten Crossroads",
+        "fr": "Routes Oubliées"
+      },
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/sly.png"
+  },
+  {
+    "id": "snail-shaman",
+    "wiki": "Snail Shaman",
+    "name": {
+      "en": "Snail Shaman",
+      "fr": "Shaman Escargot"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Forgotten Crossroads",
+        "fr": "Routes Oubliées"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/snail-shaman.png"
+  },
+  {
+    "id": "soul-master",
+    "wiki": "Soul Master",
+    "name": {
+      "en": "Soul Master",
+      "fr": "Maître de l'Âme"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "City of Tears",
+        "fr": "Cité des Larmes"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/soul-master.png"
+  },
+  {
+    "id": "soul-warrior",
+    "wiki": "Soul Warrior",
+    "name": {
+      "en": "Soul Warrior",
+      "fr": "Guerrier de l'Âme"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "City of Tears",
+        "fr": "Cité des Larmes"
+      },
+      {
+        "en": "Colosseum of Fools",
+        "fr": "Le Colisée des Fous"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/soul-warrior.png"
+  },
+  {
+    "id": "sprintmaster-swift",
+    "wiki": "Sprintmaster Swift",
+    "name": {
+      "en": "Sprintmaster Swift",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Far Fields",
+        "fr": "Terres Lointaines"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/sprintmaster-swift.png"
+  },
+  {
+    "id": "steel-seer-zi",
+    "wiki": "Steel Seer Zi",
+    "name": {
+      "en": "Steel Seer Zi",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/steel-seer-zi.png"
+  },
+  {
+    "id": "steel-soul-jinn",
+    "wiki": "Steel Soul Jinn",
+    "name": {
+      "en": "Steel Soul Jinn",
+      "fr": "Jinn Âme d’Acier"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/steel-soul-jinn.png"
+  },
+  {
+    "id": "styx",
+    "wiki": "Styx",
+    "name": {
+      "en": "Styx",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Sinner's Road",
+        "fr": "Chemin du Pécheur"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/styx.png"
+  },
+  {
+    "id": "sula",
+    "wiki": "Sula",
+    "name": {
+      "en": "Sula",
+      "fr": "Sula"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/sula.png"
+  },
+  {
+    "id": "summoned-saviour",
+    "wiki": "Summoned Saviour",
+    "name": {
+      "en": "Summoned Saviour",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/summoned-saviour.png"
+  },
+  {
+    "id": "the-collector",
+    "wiki": "The Collector",
+    "name": {
+      "en": "The Collector",
+      "fr": "Le Collectionneur"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "City of Tears",
+        "fr": "Cité des Larmes"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/the-collector.png"
+  },
+  {
+    "id": "the-hollow-knight",
+    "wiki": "The Hollow Knight",
+    "name": {
+      "en": "The Hollow Knight",
+      "fr": "Hollow Knight"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Forgotten Crossroads",
+        "fr": "Routes Oubliées"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/the-hollow-knight.png"
+  },
+  {
+    "id": "the-hunter",
+    "wiki": "The Hunter",
+    "name": {
+      "en": "The Hunter",
+      "fr": "Le Chasseur"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss",
+      "Quête"
+    ],
+    "zones": [],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/the-hunter.png"
+  },
+  {
+    "id": "the-radiance",
+    "wiki": "The Radiance",
+    "name": {
+      "en": "The Radiance",
+      "fr": "Radiance"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Forgotten Crossroads",
+        "fr": "Routes Oubliées"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/the-radiance.png"
+  },
+  {
+    "id": "the-traitors-child",
+    "wiki": "The Traitors' Child",
+    "name": {
+      "en": "The Traitors' Child",
+      "fr": "L’enfant des traîtres"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/the-traitors-child.png"
+  },
+  {
+    "id": "the-unravelled",
+    "wiki": "The Unravelled",
+    "name": {
+      "en": "The Unravelled",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Whiteward",
+        "fr": "Aile Blanche"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/the-unravelled.png"
+  },
+  {
+    "id": "tiso",
+    "wiki": "Tiso",
+    "name": {
+      "en": "Tiso",
+      "fr": "Tiso"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss",
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "Colosseum of Fools",
+        "fr": "Le Colisée des Fous"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "intro",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/tiso.png"
+  },
+  {
+    "id": "traitor-lord",
+    "wiki": "Traitor Lord",
+    "name": {
+      "en": "Traitor Lord",
+      "fr": "Seigneur Traître"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Queen's Gardens",
+        "fr": "Jardins de la Reine"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/traitor-lord.png"
+  },
+  {
+    "id": "trobbio",
+    "wiki": "Trobbio",
+    "name": {
+      "en": "Trobbio",
+      "fr": "Trobbio"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss",
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Whispering Vaults",
+        "fr": "Voûtes des Murmures"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/trobbio.png"
+  },
+  {
+    "id": "troupe-master-grimm",
+    "wiki": "Troupe Master Grimm",
+    "name": {
+      "en": "Troupe Master Grimm",
+      "fr": "Grimm Maître de la troupe"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss",
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Dirtmouth",
+        "fr": "Dirtmouth"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "The Grimm Troupe",
+    "image": "/universes/hollow-knight/troupe-master-grimm.png"
+  },
+  {
+    "id": "tuk",
+    "wiki": "Tuk",
+    "name": {
+      "en": "Tuk",
+      "fr": "Tuk"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Royal Waterways",
+        "fr": "Voies d’Eau Royales"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/tuk.png"
+  },
+  {
+    "id": "twelfth-architect",
+    "wiki": "Twelfth Architect",
+    "name": {
+      "en": "Twelfth Architect",
+      "fr": "Douzième Architecte"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Underworks",
+        "fr": null
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/twelfth-architect.png"
+  },
+  {
+    "id": "uumuu",
+    "wiki": "Uumuu",
+    "name": {
+      "en": "Uumuu",
+      "fr": "Uumuu"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Fog Canyon",
+        "fr": "Brumes Canyon"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/uumuu.png"
+  },
+  {
+    "id": "varga",
+    "wiki": "Varga",
+    "name": {
+      "en": "Varga",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Voyageur"
+    ],
+    "zones": [
+      {
+        "en": "The Marrow",
+        "fr": "L'Antre"
+      },
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      },
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      },
+      {
+        "en": "Putrified Ducts",
+        "fr": "Conduits Putrides"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/varga.png"
+  },
+  {
+    "id": "vaultkeeper-cardinius",
+    "wiki": "Vaultkeeper Cardinius",
+    "name": {
+      "en": "Vaultkeeper Cardinius",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Whispering Vaults",
+        "fr": "Voûtes des Murmures"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/vaultkeeper-cardinius.png"
+  },
+  {
+    "id": "vengefly-king",
+    "wiki": "Vengefly King",
+    "name": {
+      "en": "Vengefly King",
+      "fr": "Mouche Vengeresse Royale"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Greenpath",
+        "fr": "Vertchemin"
+      },
+      {
+        "en": "Colosseum of Fools",
+        "fr": "Le Colisée des Fous"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/vengefly-king.png"
+  },
+  {
+    "id": "vog",
+    "wiki": "Vog",
+    "name": {
+      "en": "Vog",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Marchand"
+    ],
+    "zones": [
+      {
+        "en": "Putrified Ducts",
+        "fr": "Conduits Putrides"
+      },
+      {
+        "en": "The Marrow",
+        "fr": "L'Antre"
+      },
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      },
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/vog.png"
+  },
+  {
+    "id": "voltvyrm",
+    "wiki": "Voltvyrm",
+    "name": {
+      "en": "Voltvyrm",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Sands of Karak",
+        "fr": "Sables Karak"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/voltvyrm.png"
+  },
+  {
+    "id": "watcher-at-the-edge",
+    "wiki": "Watcher at the Edge",
+    "name": {
+      "en": "Watcher at the Edge",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Sands of Karak",
+        "fr": "Sables Karak"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/watcher-at-the-edge.png"
+  },
+  {
+    "id": "watcher-knight",
+    "wiki": "Watcher Knight",
+    "name": {
+      "en": "Watcher Knight",
+      "fr": "Veilleur"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "City of Tears",
+        "fr": "Cité des Larmes"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/watcher-knight.png"
+  },
+  {
+    "id": "white-defender",
+    "wiki": "White Defender",
+    "name": {
+      "en": "White Defender",
+      "fr": "Protecteur Blanc"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Royal Waterways",
+        "fr": "Voies d’Eau Royales"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Hidden Dreams",
+    "image": "/universes/hollow-knight/white-defender.png"
+  },
+  {
+    "id": "white-lady",
+    "wiki": "White Lady",
+    "name": {
+      "en": "White Lady",
+      "fr": null
+    },
+    "games": [
+      "Hollow Knight",
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Queen's Gardens",
+        "fr": "Jardins de la Reine"
+      },
+      {
+        "en": "Red Memory",
+        "fr": null
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/white-lady.png"
+  },
+  {
+    "id": "widow",
+    "wiki": "Widow",
+    "name": {
+      "en": "Widow",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Bellhart",
+        "fr": "Clochelle"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/widow.png"
+  },
+  {
+    "id": "willoh",
+    "wiki": "Willoh",
+    "name": {
+      "en": "Willoh",
+      "fr": "Willoh"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Fungal Wastes",
+        "fr": "Caverne nocive"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/willoh.png"
+  },
+  {
+    "id": "xero",
+    "wiki": "Xero",
+    "name": {
+      "en": "Xero",
+      "fr": "Xero"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss"
+    ],
+    "zones": [
+      {
+        "en": "Resting Grounds",
+        "fr": "Repos Éternel"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/xero.png"
+  },
+  {
+    "id": "yarnaby",
+    "wiki": "Yarnaby",
+    "name": {
+      "en": "Yarnaby",
+      "fr": "Yarnaby"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "image": "/universes/hollow-knight/yarnaby.png"
+  },
+  {
+    "id": "zote-the-mighty",
+    "wiki": "Zote the Mighty",
+    "name": {
+      "en": "Zote the Mighty",
+      "fr": "Zote le Redoutable"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "Boss",
+      "Voyageur"
+    ],
+    "zones": [],
+    "gender": "Masculin",
+    "genderSource": "infobox",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "image": "/universes/hollow-knight/zote-the-mighty.png"
+  }
+]

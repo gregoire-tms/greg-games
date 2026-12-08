@@ -12,7 +12,15 @@ function initials(name: string): string {
 export function Avatar({ entity, size = 36 }: { entity: Entity; size?: number }) {
   const style = { width: size, height: size };
   if (entity.image) {
-    return <img src={entity.image} alt="" style={style} className="shrink-0 rounded-md object-cover" />;
+    return (
+      <img
+        src={entity.image}
+        alt=""
+        loading="lazy"
+        style={style}
+        className="shrink-0 rounded-md bg-black/25 object-contain ring-1 ring-white/5"
+      />
+    );
   }
   return (
     <span
