@@ -124,6 +124,61 @@ export async function pages(wiki: Wiki, titles: readonly string[], lang = "fr", 
   return out;
 }
 
+export interface IntroInfo {
+  title: string;
+  /** Le wikitexte de l'introduction seulement (infobox comprise), bien plus léger que la page entière. */
+  wikitext: string;
+  /** Catégories visibles, sans « Catégorie: ». */
+  categories: string[];
+  /** Titre de la page dans une autre langue. */
+  translation?: string;
+}
+
+/** Introduction, catégories et traduction de plusieurs pages (par lots de 50), clé : le titre demandé. */
+export async function intros(wiki: Wiki, titles: readonly string[], lang = "en"): Promise<Map<string, IntroInfo>> {
+  const out = new Map<string, IntroInfo>();
+  for (let i = 0; i < titles.length; i += BATCH) {
+    const batch = titles.slice(i, i + BATCH);
+    let cont: Record<string, string> = {};
+    do {
+      const json = await call(wiki, {
+        action: "query",
+        titles: batch.join("|"),
+        redirects: "1",
+        prop: "revisions|categories|langlinks",
+        rvprop: "content",
+        rvslots: "main",
+        rvsection: "0",
+        cllimit: "max",
+        clshow: "!hidden",
+        lllang: lang,
+        lllimit: "max",
+        ...cont,
+      });
+      const redirectedFrom = new Map<string, string[]>();
+      for (const r of json.query.redirects ?? []) redirectedFrom.set(r.to, [...(redirectedFrom.get(r.to) ?? []), r.from]);
+      for (const p of json.query.pages ?? []) {
+        if (p.missing) continue;
+        const keys = batch.includes(p.title) ? [p.title] : [];
+        keys.push(...(redirectedFrom.get(p.title) ?? []));
+        for (const key of keys) {
+          const prev = out.get(key);
+          out.set(key, {
+            title: p.title,
+            wikitext: p.revisions?.[0]?.slots?.main?.content ?? prev?.wikitext ?? "",
+            categories: [
+              ...new Set([...(prev?.categories ?? []), ...(p.categories ?? []).map((c: { title: string }) => c.title.replace(/^[^:]+:/, ""))]),
+            ],
+            translation: p.langlinks?.[0]?.title ?? prev?.translation,
+          });
+        }
+      }
+      cont = json.continue ?? {};
+    } while (Object.keys(cont).length > 0);
+  }
+  return out;
+}
+
 /** URL d'une miniature pour chaque fichier, tenant dans un carré de `size` pixels. */
 export async function imageUrls(wiki: Wiki, files: readonly string[], size = 160): Promise<Map<string, string>> {
   const out = new Map<string, string>();
@@ -245,6 +300,45 @@ export function plainText(text: string): string {
     .replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1")
     .replace(/<[^>]+>/g, "")
     .replace(/'{2,}/g, "");
+}
+
+/** Abréviations après lesquelles un point ne termine pas la phrase. */
+const ABBREVIATIONS = /(?:^|[\s(])(?:[A-Z]|M|Mr|Mrs|Mme|Mlle|Dr|Jr|Sr|St|Ste|av|apr|J\.-C|etc)\.$/;
+
+/**
+ * Les premières phrases de l'introduction de la page (après l'infobox et la
+ * citation d'ouverture), en texte : « Dobby est un elfe de maison contraint à
+ * servir la famille Malefoy. », … Pour les modes Description.
+ */
+export function leadSentences(wikitext: string, max = 3): string[] {
+  const lead = wikitext
+    .split(/\n==/)[0]
+    .replace(/\{\|[\s\S]*?\|\}/g, "")
+    .replace(/__[A-Z]+__/g, "")
+    .replace(/^-{4,}/gm, "");
+  const paragraphs = plainText(lead)
+    .split("\n")
+    .map((l) => l.trim())
+    .filter((l) => l && !/^[*:#|!;]/.test(l));
+  const prose = paragraphs
+    .join(" ")
+    .replace(/\(\s*[-–,;]?\s*\)/g, "")
+    .replace(/\s+([,.)])/g, "$1")
+    .replace(/\(\s+/g, "(")
+    .replace(/\s+/g, " ")
+    .trim();
+  const sentences: string[] = [];
+  let current = "";
+  for (const part of prose.split(/(?<=[.!?…])\s+/)) {
+    current = current ? `${current} ${part}` : part;
+    if (ABBREVIATIONS.test(current)) continue;
+    sentences.push(current);
+    current = "";
+  }
+  if (current) sentences.push(current);
+  // « Cet article concerne le frère de… » : un bandeau, pas une description.
+  const hatnote = /^(Cet article|Pour (?:l'article|les autres|le personnage)|Ne pas confondre|Voir aussi)/;
+  return sentences.filter((s) => s.length >= 25 && s.length <= 400 && /[.!?…]$/.test(s) && !hatnote.test(s)).slice(0, max);
 }
 
 export type Gender = "Masculin" | "Féminin" | "Inconnu";

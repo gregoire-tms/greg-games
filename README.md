@@ -113,6 +113,17 @@ npm run wiki:harry-potter -- --refresh  # relit toutes les pages
 - **Mode Description** : les premières phrases de la page du personnage, nom masqué, de la dernière (la moins évidente) à la première.
 - Pas d'images : le serveur d'images des wikis Fandom refuse les téléchargements automatiques. Le mode Zoom attendra une autre source.
 
+**Game of Thrones** : les personnages de la série viennent du [Wiki Game of Thrones](https://gameofthrones.fandom.com/fr) en français. Seule l'introduction de chaque page est lue (infobox et catégories : allégeances, région, statut, saisons, nombre d'épisodes, acteur, religion).
+
+```bash
+npm run wiki:game-of-thrones               # met à jour characters.json (reprend où il s'était arrêté si le réseau coupe)
+npm run wiki:game-of-thrones -- --offline  # sans réseau, à partir du cache
+```
+
+- `src/universes/game-of-thrones/characters.json` : généré par le script, ne pas modifier à la main.
+- `src/universes/game-of-thrones/overrides.ts` : les corrections. Les personnages vus dans au moins 8 épisodes sont en mode normal, ceux d'au moins 2 en hardcore ; `known: true` remonte un personnage culte en mode normal (Robert, Viserys, Oberyn…).
+- **Mode Description** : comme pour Harry Potter, sans les phrases qui parlent de la série elle-même (saisons, acteur).
+
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
 
 ## Ajouter un univers au mode Classique
@@ -135,7 +146,8 @@ npm run wiki:harry-potter -- --refresh  # relit toutes les pages
 - [x] Mode Quiz (questions fabriquées à partir des données + culture générale)
 - [ ] Pharloom dans le mode Carte, répliques de Silksong (pas encore sur le wiki français)
 - [x] Harry Potter : Classique, Description, Quiz
-- [ ] Autres univers : Outer Wilds, Clair Obscur, MCU, Game of Thrones
+- [x] Game of Thrones : Classique, Description, Quiz
+- [ ] Autres univers : Outer Wilds, Clair Obscur, MCU
 - [ ] Plus tard : comptes, classements, version anglaise
 
 ## Droits

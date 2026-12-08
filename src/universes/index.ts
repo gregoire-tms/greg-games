@@ -8,6 +8,9 @@ import { clashRoyaleClassic } from "./clash-royale/classique";
 import { clashRoyaleDescription } from "./clash-royale/description";
 import { clashRoyaleQuiz } from "./clash-royale/quiz";
 import { clashRoyaleZoom } from "./clash-royale/zoom";
+import { gameOfThronesClassic } from "./game-of-thrones/classique";
+import { gameOfThronesDescription } from "./game-of-thrones/description";
+import { gameOfThronesQuiz } from "./game-of-thrones/quiz";
 import { harryPotterClassic } from "./harry-potter/classique";
 import { harryPotterDescription } from "./harry-potter/description";
 import { harryPotterQuiz } from "./harry-potter/quiz";
@@ -114,9 +117,13 @@ export const UNIVERSES: readonly Universe[] = [
     kind: "Série",
     tagline: "Les maisons et les personnages de Westeros.",
     accent: "#9fb3bd",
-    owner: "HBO",
-    modes: {},
-    planned: ["classique", "citation", "carte", "quiz"],
+    owner: "HBO / George R. R. Martin",
+    sources: [{ label: "Wiki Game of Thrones", url: "https://gameofthrones.fandom.com/fr", license: "CC BY-SA 3.0" }],
+    modes: { classique: true, description: true, quiz: true },
+    planned: ["classique", "description", "quiz", "citation", "carte"],
+    classique: gameOfThronesClassic,
+    description: gameOfThronesDescription,
+    quiz: gameOfThronesQuiz,
   },
   {
     id: "harry-potter",

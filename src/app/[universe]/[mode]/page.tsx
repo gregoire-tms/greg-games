@@ -79,7 +79,7 @@ async function ModeContent({ params }: { params: Params }) {
         {game}
         {universe.sources && (
           <p className="mt-10 text-center text-xs text-muted">
-            Données et images :{" "}
+            Sources :{" "}
             {universe.sources.map((s, i) => (
               <span key={s.url}>
                 {i > 0 && ", "}
