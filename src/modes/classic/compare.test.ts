@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { compareAttribute, normalize, searchEntities } from "./compare";
+import { compareAttribute, entityPool, normalize, searchEntities } from "./compare";
 import { buildShareText } from "./share";
 import { currentStreak, EMPTY_STATS, recordWin } from "./stats";
 import type { AttributeDef, Entity } from "./types";
@@ -91,5 +91,26 @@ describe("partage", () => {
     expect(text).toContain("Défi du 08/12/2026 : trouvé en 2 essais");
     expect(text).toContain("⬆️🟧");
     expect(text).not.toContain("Hornet");
+    expect(text).not.toContain("Hardcore");
+  });
+
+  it("signale le mode hardcore", () => {
+    const text = buildShareText({ universeName: "Hollow Knight", dayKey: "2026-12-08", rows: [], url: "", hardcore: true });
+    expect(text.split("\n")[0]).toBe("Greg Games · Hollow Knight · Classique · Hardcore 💀");
+  });
+});
+
+describe("mode hardcore", () => {
+  const entities: Entity[] = [
+    { id: "a", name: "A", attrs: {} },
+    { id: "b", name: "B", attrs: {}, hardcoreOnly: true },
+  ];
+
+  it("le mode normal écarte les personnages obscurs", () => {
+    expect(entityPool(entities, false).map((e) => e.id)).toEqual(["a"]);
+  });
+
+  it("le mode hardcore les garde tous", () => {
+    expect(entityPool(entities, true)).toBe(entities);
   });
 });

@@ -6,7 +6,7 @@ import { Countdown } from "@/components/Countdown";
 import { getDayKey, pickDaily, shiftDayKey } from "@/lib/daily";
 import { randomItem } from "@/lib/random";
 import { loadJSON, saveJSON } from "@/lib/storage";
-import { compareEntities } from "./compare";
+import { compareEntities, entityPool } from "./compare";
 import { GuessInput } from "./GuessInput";
 import { GuessTable, Legend } from "./GuessTable";
 import { buildShareText } from "./share";
@@ -32,6 +32,10 @@ interface DailySave extends GameState {
   dayKey: string;
 }
 
+interface Prefs {
+  hardcore: boolean;
+}
+
 const noopSubscribe = () => () => {};
 
 /**
@@ -50,7 +54,10 @@ export function ClassicGame(props: Props) {
 function GameSkeleton() {
   return (
     <div className="space-y-6" aria-busy>
-      <div className="mx-auto h-11 w-72 animate-pulse rounded-full bg-card" />
+      <div className="flex flex-col items-center gap-3">
+        <div className="h-11 w-72 animate-pulse rounded-full bg-card" />
+        <div className="h-9 w-48 animate-pulse rounded-full bg-card" />
+      </div>
       <div className="h-12 animate-pulse rounded-xl bg-card" />
     </div>
   );
@@ -60,27 +67,121 @@ function newFreeGame(entities: readonly Entity[]): GameState {
   return { targetId: randomItem(entities).id, guesses: [], won: false };
 }
 
+/**
+ * Onglets + interrupteur hardcore. Chaque mode (normal / hardcore) a son propre
+ * défi du jour, sa sauvegarde et ses statistiques.
+ */
 function Game({ universeId, universeName, config }: Props) {
-  const salt = `${universeId}:classique`;
+  const prefsKey = `gg:${universeId}:classique:prefs`;
+  const hasHardcore = useMemo(() => config.entities.some((e) => e.hardcoreOnly), [config]);
+  const [tab, setTab] = useState<Tab>("daily");
+  const [hardcore, setHardcore] = useState(
+    () => hasHardcore && loadJSON<Prefs>(prefsKey, { hardcore: false }).hardcore === true,
+  );
+  useEffect(() => saveJSON(prefsKey, { hardcore }), [prefsKey, hardcore]);
+
+  const pool = useMemo(() => entityPool(config.entities, hardcore), [config, hardcore]);
+  const salt = `${universeId}:classique${hardcore ? ":hardcore" : ""}`;
+
+  return (
+    <div className="space-y-6">
+      <div className="flex flex-col items-center gap-3">
+        <div role="tablist" aria-label="Type de partie" className="flex rounded-full border border-line bg-card p-1">
+          {(
+            [
+              ["daily", "Défi du jour"],
+              ["free", "Illimité"],
+            ] as const
+          ).map(([id, text]) => (
+            <button
+              key={id}
+              role="tab"
+              aria-selected={tab === id}
+              onClick={() => setTab(id)}
+              className={`rounded-full px-5 py-2 text-sm font-semibold transition ${
+                tab === id ? "bg-accent text-page" : "text-muted hover:text-fg"
+              }`}
+            >
+              {text}
+            </button>
+          ))}
+        </div>
+        {hasHardcore && <HardcoreSwitch checked={hardcore} onChange={setHardcore} />}
+      </div>
+
+      <Round
+        key={salt}
+        salt={salt}
+        universeName={universeName}
+        config={config}
+        pool={pool}
+        hardcore={hardcore}
+        tab={tab}
+        setTab={setTab}
+      />
+    </div>
+  );
+}
+
+function HardcoreSwitch({ checked, onChange }: { checked: boolean; onChange: (value: boolean) => void }) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={checked}
+      onClick={() => onChange(!checked)}
+      className={`flex items-center gap-2.5 rounded-full border px-3.5 py-1.5 text-sm font-semibold transition ${
+        checked ? "border-wrong/70 bg-wrong/15 text-fg" : "border-line bg-card text-muted hover:text-fg"
+      }`}
+    >
+      <span aria-hidden className={`relative h-5 w-9 shrink-0 rounded-full transition-colors ${checked ? "bg-wrong" : "bg-line"}`}>
+        <span
+          className={`absolute top-0.5 left-0.5 h-4 w-4 rounded-full bg-white shadow transition-transform ${
+            checked ? "translate-x-4" : ""
+          }`}
+        />
+      </span>
+      Mode hardcore
+      <span aria-hidden>{checked ? "💀" : ""}</span>
+    </button>
+  );
+}
+
+/** Une partie (défi du jour ou illimitée) dans un mode donné. */
+function Round({
+  salt,
+  universeName,
+  config,
+  pool,
+  hardcore,
+  tab,
+  setTab,
+}: {
+  /** Sert au tirage du défi du jour et aux clés de sauvegarde. */
+  salt: string;
+  universeName: string;
+  config: ClassicConfig;
+  /** Les entités jouables dans ce mode. */
+  pool: readonly Entity[];
+  hardcore: boolean;
+  tab: Tab;
+  setTab: (tab: Tab) => void;
+}) {
   const dailyStorageKey = `gg:${salt}:daily`;
   const statsStorageKey = `gg:${salt}:stats`;
 
-  const byId = useMemo(() => new Map(config.entities.map((e) => [e.id, e])), [config]);
+  const byId = useMemo(() => new Map(pool.map((e) => [e.id, e])), [pool]);
   const [dayKey] = useState(() => getDayKey());
-  const yesterday = useMemo(
-    () => pickDaily(config.entities, salt, shiftDayKey(dayKey, -1)),
-    [config, salt, dayKey],
-  );
+  const yesterday = useMemo(() => pickDaily(pool, salt, shiftDayKey(dayKey, -1)), [pool, salt, dayKey]);
 
-  const [tab, setTab] = useState<Tab>("daily");
   const [daily, setDaily] = useState<DailySave>(() => {
     const saved = loadJSON<DailySave | null>(dailyStorageKey, null);
     if (saved && saved.dayKey === dayKey && byId.has(saved.targetId)) {
       return { ...saved, guesses: saved.guesses.filter((id) => byId.has(id)) };
     }
-    return { dayKey, targetId: pickDaily(config.entities, salt, dayKey).id, guesses: [], won: false };
+    return { dayKey, targetId: pickDaily(pool, salt, dayKey).id, guesses: [], won: false };
   });
-  const [free, setFree] = useState<GameState>(() => newFreeGame(config.entities));
+  const [free, setFree] = useState<GameState>(() => newFreeGame(pool));
   const [stats, setStats] = useState<Stats>(() => loadJSON(statsStorageKey, EMPTY_STATS));
   const [copied, setCopied] = useState<"ok" | "error" | null>(null);
 
@@ -110,6 +211,7 @@ function Game({ universeId, universeName, config }: Props) {
       dayKey,
       rows: daily.guesses.map((id) => compareEntities(config, byId.get(id) as Entity, target)),
       url: window.location.href,
+      hardcore,
     });
     try {
       await navigator.clipboard.writeText(text);
@@ -120,36 +222,16 @@ function Game({ universeId, universeName, config }: Props) {
     setTimeout(() => setCopied(null), 2500);
   }
 
-  const count = config.entities.length;
+  const count = pool.length;
   const label = config.entityLabel;
+  const among = hardcore ? `parmi les ${count}, même les plus obscurs` : `parmi ${count}`;
 
   return (
-    <div className="space-y-6">
-      <div role="tablist" aria-label="Type de partie" className="mx-auto flex w-fit rounded-full border border-line bg-card p-1">
-        {(
-          [
-            ["daily", "Défi du jour"],
-            ["free", "Illimité"],
-          ] as const
-        ).map(([id, text]) => (
-          <button
-            key={id}
-            role="tab"
-            aria-selected={tab === id}
-            onClick={() => setTab(id)}
-            className={`rounded-full px-5 py-2 text-sm font-semibold transition ${
-              tab === id ? "bg-accent text-page" : "text-muted hover:text-fg"
-            }`}
-          >
-            {text}
-          </button>
-        ))}
-      </div>
-
+    <>
       <p className="text-center text-muted">
         {tab === "daily"
-          ? `Devine le ${label} du jour parmi ${count}. Même réponse pour tout le monde, nouvelle chaque nuit à minuit.`
-          : `Un ${label} au hasard parmi ${count}, autant de parties que tu veux.`}
+          ? `Devine le ${label} du jour ${among}. Même réponse pour tout le monde, nouvelle chaque nuit à minuit.`
+          : `Un ${label} au hasard ${among}, autant de parties que tu veux.`}
       </p>
 
       {finished ? (
@@ -202,7 +284,7 @@ function Game({ universeId, universeName, config }: Props) {
             </>
           ) : (
             <button
-              onClick={() => setFree(newFreeGame(config.entities))}
+              onClick={() => setFree(newFreeGame(pool))}
               className="mt-5 rounded-xl bg-accent px-5 py-2.5 font-semibold text-page transition hover:brightness-110"
             >
               Nouvelle partie
@@ -211,7 +293,7 @@ function Game({ universeId, universeName, config }: Props) {
         </section>
       ) : (
         <div className="space-y-2">
-          <GuessInput entities={config.entities} excludeIds={guessedIds} entityLabel={label} onSelect={guess} />
+          <GuessInput entities={pool} excludeIds={guessedIds} entityLabel={label} onSelect={guess} />
           <div className="flex justify-between px-1 text-sm text-muted">
             <span>
               {guesses.length} essai{guesses.length > 1 ? "s" : ""}
@@ -233,6 +315,6 @@ function Game({ universeId, universeName, config }: Props) {
           Réponse d&apos;hier : <span className="font-semibold text-fg">{yesterday.name}</span>
         </p>
       )}
-    </div>
+    </>
   );
 }

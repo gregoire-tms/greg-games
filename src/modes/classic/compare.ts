@@ -75,6 +75,11 @@ export function normalize(text: string): string {
     .trim();
 }
 
+/** Les entités jouables : toutes en mode hardcore, sans les plus obscures sinon. */
+export function entityPool(entities: readonly Entity[], hardcore: boolean): readonly Entity[] {
+  return hardcore ? entities : entities.filter((e) => !e.hardcoreOnly);
+}
+
 /** Les entités dont le nom ou un alias contient la recherche, celles qui commencent par elle en premier. */
 export function searchEntities(
   entities: readonly Entity[],

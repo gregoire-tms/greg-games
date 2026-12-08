@@ -35,6 +35,8 @@ export interface Entity {
   attrs: Record<string, AttributeValue>;
   /** Image optionnelle, chemin depuis /public (ex. "/universes/hollow-knight/hornet.webp"). */
   image?: string;
+  /** Personnage obscur, générique ou anonyme : n'apparaît qu'en mode hardcore. */
+  hardcoreOnly?: boolean;
 }
 
 export interface ClassicConfig {

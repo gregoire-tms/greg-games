@@ -58,6 +58,8 @@ npm run wiki:hollow-knight -- --force  # retélécharge toutes les images
 - `src/universes/hollow-knight/overrides.ts` : les corrections manuelles (zones manquantes, genres, personnages à exclure…).
 - `public/universes/hollow-knight/` : une image par personnage, hébergée sur le site (pas de lien direct vers le wiki).
 
+**Mode hardcore** : le script range chaque personnage en « connu » ou « hardcore » (champ `hardcore` de `wiki.json`, avec la raison). Tous les boss et les PNJ marchands, voyageurs, de quête et maîtres du clou sont en mode normal ; les PNJ « divers », les pèlerins, les personnages génériques ou anonymes et ceux du mode Âme d'acier sont réservés au mode hardcore. Pour corriger un classement : `hardcore: false` (ou `true`) dans `overrides.ts`. Chaque mode a son propre défi du jour et ses propres stats.
+
 Le script affiche à la fin les personnages sans zone, sans image ou au genre inconnu. Quand le wiki ne donne pas le genre, il est deviné à partir des pronoms (`"genderSource": "pronoms"` dans `wiki.json`) : à relire.
 
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
@@ -74,6 +76,7 @@ Le script affiche à la fin les personnages sans zone, sans image ou au genre in
 
 - [x] Setup : Next.js, TypeScript, Tailwind, tests, CI, déploiement
 - [x] Mode Classique générique + Hollow Knight & Silksong (import depuis le wiki, images)
+- [x] Mode hardcore (tous les personnages, même les plus obscurs)
 - [ ] Clash Royale dans le mode Classique (valide que le moteur est vraiment générique)
 - [ ] Modes Image, Citation, Carte, Quiz
 - [ ] Autres univers : Outer Wilds, Clair Obscur, MCU, Game of Thrones, Harry Potter

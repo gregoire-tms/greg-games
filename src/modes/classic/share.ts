@@ -17,12 +17,13 @@ export function buildShareText(options: {
   /** Une ligne par essai, dans l'ordre où ils ont été joués. */
   rows: readonly (readonly CellResult[])[];
   url: string;
+  hardcore?: boolean;
 }): string {
-  const { universeName, dayKey, rows, url } = options;
+  const { universeName, dayKey, rows, url, hardcore } = options;
   const [y, m, d] = dayKey.split("-");
   const n = rows.length;
   const lines = [
-    `Greg Games · ${universeName} · Classique`,
+    `Greg Games · ${universeName} · Classique${hardcore ? " · Hardcore 💀" : ""}`,
     `Défi du ${d}/${m}/${y} : trouvé en ${n} essai${n > 1 ? "s" : ""}`,
     "",
     ...rows.slice(0, MAX_ROWS).map((row) => row.map(cellEmoji).join("")),

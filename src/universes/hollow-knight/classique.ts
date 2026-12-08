@@ -43,6 +43,7 @@ const entities: Entity[] = wiki.flatMap((entry): Entity[] => {
       name,
       aliases,
       image: entry.image ?? undefined,
+      hardcoreOnly: o.hardcore ?? entry.hardcore !== null,
       attrs: {
         jeux: o.games ?? entry.games,
         roles,

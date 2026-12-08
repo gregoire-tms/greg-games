@@ -33,12 +33,12 @@ const FORCE = process.argv.includes("--force");
 
 type Game = "Hollow Knight" | "Silksong";
 
-/** Pages ignorées : groupes, personnages anonymes, pages génériques. */
-const EXCLUDE = new Set([
-  "Unnamed NPCs (Hollow Knight)",
-  "Dreamers",
+/** Pages ignorées : ce sont des listes, pas des personnages. */
+const EXCLUDE = new Set(["Unnamed NPCs (Hollow Knight)", "Dreamers", "Spirits"]);
+
+/** Personnages génériques, anonymes ou très secondaires : réservés au mode hardcore. */
+const OBSCURE = new Set([
   "Grub",
-  "Spirits",
   "Unnamed Moth",
   "Flea",
   "Flea Caravan",
@@ -52,7 +52,10 @@ const EXCLUDE = new Set([
   "Thistlewind",
   "Conductor Ballador",
 ]);
-const EXCLUDE_PATTERN = /Pilgrim/;
+const OBSCURE_PATTERN = /Pilgrim/;
+
+/** Sections des pages « NPCs » dont les PNJ sont réservés au mode hardcore (sauf correction dans overrides.ts). */
+const HARDCORE_SECTIONS = new Set(["Miscellaneous", "Pilgrims", ""]);
 
 /** Variantes (boss de rêve, versions Godhome, retours en acte 3…) rattachées au personnage principal. */
 const MERGE: Record<string, string[]> = {
@@ -90,6 +93,7 @@ interface Draft {
   titles: Set<string>;
   games: Set<Game>;
   roles: Set<string>;
+  sections: Set<string>;
   npc: boolean;
 }
 
@@ -104,6 +108,8 @@ interface Entry {
   genderSource: "infobox" | "pronoms";
   zonesSource: "infobox" | "intro";
   apparition: string;
+  /** Réservé au mode hardcore, et pourquoi. */
+  hardcore: string | null;
   image: string | null;
 }
 
@@ -137,7 +143,9 @@ function readNpcIndex(text: string) {
     }
     for (const t of links(line)) if (!section.has(t)) section.set(t, current);
   }
-  return { section, icon };
+  // {{Steel Soul Icon Mini|…}} [[Titre]] : PNJ qu'on ne croise qu'en mode Âme d'acier.
+  const steelSoul = new Set([...text.matchAll(/\{\{Steel Soul Icon Mini\|[^}]*\}\}\s*\[\[([^|\]]+)/g)].map((m) => m[1].trim()));
+  return { section, icon, steelSoul };
 }
 
 /** Les extensions marquées par {{HK CP Icon Mini|<pack>}} [[Titre]]. */
@@ -147,6 +155,16 @@ function readPacks(text: string): Map<string, string> {
     if (!out.has(m[2].trim())) out.set(m[2].trim(), m[1].trim());
   }
   return out;
+}
+
+/** Pourquoi un personnage est réservé au mode hardcore (null s'il est assez connu). */
+function hardcoreReason(d: Draft): string | null {
+  const titles = [d.base, ...d.titles];
+  if (titles.some((t) => OBSCURE.has(t) || OBSCURE_PATTERN.test(t))) return "générique ou anonyme";
+  if (d.sections.has("Steel Soul")) return "mode Âme d'acier seulement";
+  if (d.roles.has("Boss")) return null;
+  if ([...d.sections].every((s) => HARDCORE_SECTIONS.has(s))) return "PNJ secondaire";
+  return null;
 }
 
 async function main() {
@@ -174,16 +192,18 @@ async function main() {
   // Regroupe les pages par personnage.
   const drafts = new Map<string, Draft>();
   for (const { title, game, kind } of sources) {
-    if (EXCLUDE.has(title) || EXCLUDE_PATTERN.test(title)) continue;
+    if (EXCLUDE.has(title)) continue;
     for (const base of MERGE[title] ?? [title]) {
-      const d = drafts.get(base) ?? { base, titles: new Set(), games: new Set(), roles: new Set(), npc: false };
+      const d = drafts.get(base) ?? { base, titles: new Set(), games: new Set(), roles: new Set(), sections: new Set(), npc: false };
       d.titles.add(title);
       d.games.add(game);
       if (kind === "boss") d.roles.add("Boss");
       if (kind === "npc") {
         if (title === base) d.npc = true;
         const index = game === "Hollow Knight" ? hkIndex : ssIndex;
-        d.roles.add(SECTION_ROLE[index.section.get(title) ?? ""] ?? "PNJ");
+        const section = index.section.get(title) ?? "";
+        d.sections.add(index.steelSoul.has(title) ? "Steel Soul" : section);
+        d.roles.add(SECTION_ROLE[section] ?? "PNJ");
       }
       drafts.set(base, d);
     }
@@ -221,9 +241,16 @@ async function main() {
   }
 
   const entries: Entry[] = [];
+  const usedIds = new Set<string>();
+  const enNames = new Map<string, number>();
+  for (const d of drafts.values()) enNames.set(stripGame(d.base), (enNames.get(stripGame(d.base)) ?? 0) + 1);
   const imageFiles = new Map<string, string>();
   for (const d of drafts.values()) {
-    const id = slug(d.base);
+    // Même nom dans les deux jeux (ex. Mask Maker) : on garde « (Silksong) » pour les distinguer.
+    const ambiguous = (enNames.get(stripGame(d.base)) ?? 0) > 1;
+    let id = slug(d.base);
+    if (usedIds.has(id) || (ambiguous && d.base.endsWith("(Silksong)"))) id += "-silksong";
+    usedIds.add(id);
     const page = info.get(d.base);
     const text = page?.wikitext ?? "";
 
@@ -276,7 +303,10 @@ async function main() {
     entries.push({
       id,
       wiki: d.base,
-      name: { en: stripGame(page?.title ?? d.base), fr: page?.translation ? stripGame(page.translation) : null },
+      name: {
+        en: ambiguous ? (page?.title ?? d.base) : stripGame(page?.title ?? d.base),
+        fr: page?.translation ? stripGame(page.translation) : null,
+      },
       games,
       roles: [...d.roles].sort((a, b) => (a === "Boss" ? -1 : b === "Boss" ? 1 : a.localeCompare(b, "fr"))),
       zones: [...zones.values()],
@@ -284,6 +314,7 @@ async function main() {
       genderSource: infoboxGender ? "infobox" : "pronoms",
       zonesSource: zonesFromLead ? "intro" : "infobox",
       apparition,
+      hardcore: hardcoreReason(d),
       image: null,
     });
   }
@@ -313,6 +344,8 @@ async function main() {
   missing("Sans zone", entries.filter((e) => e.zones.length === 0));
   missing("Genre inconnu", entries.filter((e) => e.gender === "Inconnu"));
   missing("Sans image", entries.filter((e) => !e.image));
+  console.log(`
+Mode normal : ${entries.filter((e) => !e.hardcore).length} · mode hardcore : ${entries.length}`);
 }
 
 main().catch((error) => {

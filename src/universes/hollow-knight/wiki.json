@@ -1,5 +1,31 @@
 [
   {
+    "id": "aged-pilgrim",
+    "wiki": "Aged Pilgrim",
+    "name": {
+      "en": "Aged Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/aged-pilgrim.png"
+  },
+  {
     "id": "alchemist-zylotol",
     "wiki": "Alchemist Zylotol",
     "name": {
@@ -22,6 +48,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/alchemist-zylotol.png"
   },
   {
@@ -47,6 +74,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/ballow.png"
   },
   {
@@ -72,7 +100,55 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/bardoon.png"
+  },
+  {
+    "id": "bay-hermit-crab",
+    "wiki": "Bay Hermit Crab",
+    "name": {
+      "en": "Bay Hermit Crab",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Pharloom Bay",
+        "fr": null
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/bay-hermit-crab.png"
+  },
+  {
+    "id": "beastlings",
+    "wiki": "Beastlings",
+    "name": {
+      "en": "Beastlings",
+      "fr": "Bestiots"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/beastlings.png"
   },
   {
     "id": "bell-beast",
@@ -98,6 +174,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/bell-beast.png"
   },
   {
@@ -118,6 +195,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/bell-eater.png"
   },
   {
@@ -143,6 +221,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/bell-hermit.png"
   },
   {
@@ -163,6 +242,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/blue-child-joni.png"
   },
   {
@@ -192,6 +272,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/bretta.png"
   },
   {
@@ -217,6 +298,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/broken-vessel.png"
   },
   {
@@ -246,7 +328,34 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/brooding-mawlek.png"
+  },
+  {
+    "id": "broodling",
+    "wiki": "Broodling",
+    "name": {
+      "en": "Broodling",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "The Slab",
+        "fr": "Le Bloc"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/broodling.png"
   },
   {
     "id": "broodmother",
@@ -271,6 +380,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/broodmother.png"
   },
   {
@@ -304,6 +414,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "The Grimm Troupe",
+    "hardcore": null,
     "image": "/universes/hollow-knight/brumm.png"
   },
   {
@@ -337,6 +448,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/caretaker.png"
   },
   {
@@ -366,6 +478,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/chapel-maid.png"
   },
   {
@@ -391,6 +504,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/charm-lover-salubra.png"
   },
   {
@@ -432,6 +546,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/cloth.png"
   },
   {
@@ -457,6 +572,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/clover-dancers.png"
   },
   {
@@ -482,7 +598,55 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/cogwork-dancers.png"
+  },
+  {
+    "id": "cogwork-statues",
+    "wiki": "Cogwork Statues",
+    "name": {
+      "en": "Cogwork Statues",
+      "fr": "Statues Mécaniques"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Cogwork Core",
+        "fr": "Noyau Mécanique"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/cogwork-statues.png"
+  },
+  {
+    "id": "conductor-ballador",
+    "wiki": "Conductor Ballador",
+    "name": {
+      "en": "Conductor Ballador",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/conductor-ballador.png"
   },
   {
     "id": "confessor-jiji",
@@ -507,6 +671,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/confessor-jiji.png"
   },
   {
@@ -540,6 +705,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/cornifer.png"
   },
   {
@@ -565,6 +731,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/couriers-tipp-and-pill.png"
   },
   {
@@ -590,6 +757,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/crawfather.png"
   },
   {
@@ -615,6 +783,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/creige.png"
   },
   {
@@ -640,6 +809,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/crull-and-benjin.png"
   },
   {
@@ -665,6 +835,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/crust-king-khann.png"
   },
   {
@@ -690,7 +861,34 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/crystal-guardian.png"
+  },
+  {
+    "id": "dejected-pilgrim",
+    "wiki": "Dejected Pilgrim",
+    "name": {
+      "en": "Dejected Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Choral Chambers",
+        "fr": "Alcôves de la Chorale"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/dejected-pilgrim.png"
   },
   {
     "id": "disgraced-chef-lugoli",
@@ -715,6 +913,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/disgraced-chef-lugoli.png"
   },
   {
@@ -740,6 +939,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "The Grimm Troupe",
+    "hardcore": null,
     "image": "/universes/hollow-knight/divine.png"
   },
   {
@@ -766,6 +966,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/dung-defender.png"
   },
   {
@@ -791,6 +992,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/elder-hu.png"
   },
   {
@@ -816,6 +1018,7 @@
     "genderSource": "infobox",
     "zonesSource": "intro",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/elderbug.png"
   },
   {
@@ -841,6 +1044,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/eternal-emilitia.png"
   },
   {
@@ -866,7 +1070,34 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/eva.png"
+  },
+  {
+    "id": "exhausted-pilgrim",
+    "wiki": "Exhausted Pilgrim",
+    "name": {
+      "en": "Exhausted Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Greymoor",
+        "fr": "Sombrevale"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/exhausted-pilgrim.png"
   },
   {
     "id": "false-knight",
@@ -891,6 +1122,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/false-knight.png"
   },
   {
@@ -916,6 +1148,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/father-of-the-flame.png"
   },
   {
@@ -941,7 +1174,34 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/fayforn.png"
+  },
+  {
+    "id": "fearful-pilgrim",
+    "wiki": "Fearful Pilgrim",
+    "name": {
+      "en": "Fearful Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/fearful-pilgrim.png"
   },
   {
     "id": "first-sinner",
@@ -966,7 +1226,55 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/first-sinner.png"
+  },
+  {
+    "id": "flea",
+    "wiki": "Flea",
+    "name": {
+      "en": "Flea",
+      "fr": "Puce"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Various",
+        "fr": "Plusieurs zones"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/flea.png"
+  },
+  {
+    "id": "flea-caravan",
+    "wiki": "Flea Caravan",
+    "name": {
+      "en": "Flea Caravan",
+      "fr": "Caravane des puces"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/flea-caravan.png"
   },
   {
     "id": "fleamaster-mooshka",
@@ -1003,6 +1311,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/fleamaster-mooshka.png"
   },
   {
@@ -1032,6 +1341,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/flick-the-fixer.png"
   },
   {
@@ -1052,6 +1362,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Godmaster",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/fluke-hermit.png"
   },
   {
@@ -1077,6 +1388,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/flukemarm.png"
   },
   {
@@ -1102,6 +1414,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/forebrothers-signis-and-gron.png"
   },
   {
@@ -1127,6 +1440,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/forge-daughter.png"
   },
   {
@@ -1152,6 +1466,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/fourth-chorus.png"
   },
   {
@@ -1177,6 +1492,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/frey.png"
   },
   {
@@ -1202,6 +1518,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/galien.png"
   },
   {
@@ -1228,6 +1545,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/garmond-and-zaza.png"
   },
   {
@@ -1261,6 +1579,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/gilly.png"
   },
   {
@@ -1286,6 +1605,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/god-tamer.png"
   },
   {
@@ -1311,6 +1631,7 @@
     "genderSource": "infobox",
     "zonesSource": "intro",
     "apparition": "Godmaster",
+    "hardcore": null,
     "image": "/universes/hollow-knight/godseeker.png"
   },
   {
@@ -1336,6 +1657,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/gorb.png"
   },
   {
@@ -1361,6 +1683,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/grand-mother-silk.png"
   },
   {
@@ -1386,6 +1709,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/great-conchflies.png"
   },
   {
@@ -1411,6 +1735,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/great-gourmand.png"
   },
   {
@@ -1448,6 +1773,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/green-prince.png"
   },
   {
@@ -1473,6 +1799,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/grey-mourner.png"
   },
   {
@@ -1498,6 +1825,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Hidden Dreams",
+    "hardcore": null,
     "image": "/universes/hollow-knight/grey-prince-zote.png"
   },
   {
@@ -1523,6 +1851,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/greyroot.png"
   },
   {
@@ -1548,6 +1877,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/grindle.png"
   },
   {
@@ -1585,6 +1915,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/grishkin.png"
   },
   {
@@ -1610,7 +1941,34 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/groal-the-great.png"
+  },
+  {
+    "id": "grub",
+    "wiki": "Grub",
+    "name": {
+      "en": "Grub",
+      "fr": "Larve"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Various",
+        "fr": "Plusieurs zones"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/grub.png"
   },
   {
     "id": "grubfather",
@@ -1635,6 +1993,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/grubfather.png"
   },
   {
@@ -1664,6 +2023,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/gruz-mother.png"
   },
   {
@@ -1689,6 +2049,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/gurr-the-outcast.png"
   },
   {
@@ -1719,6 +2080,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/herrah-the-beast.png"
   },
   {
@@ -1744,6 +2106,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Lifeblood",
+    "hardcore": null,
     "image": "/universes/hollow-knight/hive-knight.png"
   },
   {
@@ -1774,7 +2137,34 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/hive-queen-vespa.png"
+  },
+  {
+    "id": "horned-pilgrim",
+    "wiki": "Horned Pilgrim",
+    "name": {
+      "en": "Horned Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/horned-pilgrim.png"
   },
   {
     "id": "hornet",
@@ -1824,7 +2214,34 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/hornet.png"
+  },
+  {
+    "id": "humble-pilgrim",
+    "wiki": "Humble Pilgrim",
+    "name": {
+      "en": "Humble Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Choral Chambers",
+        "fr": "Alcôves de la Chorale"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/humble-pilgrim.png"
   },
   {
     "id": "huntress",
@@ -1849,6 +2266,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/huntress.png"
   },
   {
@@ -1874,6 +2292,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/iselda.png"
   },
   {
@@ -1907,6 +2326,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/jubilana.png"
   },
   {
@@ -1944,6 +2364,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/kratt.png"
   },
   {
@@ -1978,6 +2399,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/lace.png"
   },
   {
@@ -2003,6 +2425,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/last-judge.png"
   },
   {
@@ -2023,6 +2446,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/last-stag.png"
   },
   {
@@ -2048,6 +2472,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/leg-eater.png"
   },
   {
@@ -2073,6 +2498,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/little-fool.png"
   },
   {
@@ -2098,6 +2524,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/loam.png"
   },
   {
@@ -2123,6 +2550,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/loddie.png"
   },
   {
@@ -2148,6 +2576,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/loyal-mergwin.png"
   },
   {
@@ -2173,6 +2602,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/lumble-the-lucky.png"
   },
   {
@@ -2193,6 +2623,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/lurien-the-watcher.png"
   },
   {
@@ -2218,6 +2649,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/mantis-lords.png"
   },
   {
@@ -2243,6 +2675,7 @@
     "genderSource": "infobox",
     "zonesSource": "intro",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/marissa.png"
   },
   {
@@ -2268,6 +2701,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/markoth.png"
   },
   {
@@ -2293,13 +2727,14 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/marmu.png"
   },
   {
     "id": "mask-maker",
     "wiki": "Mask Maker (Hollow Knight)",
     "name": {
-      "en": "Mask Maker",
+      "en": "Mask Maker (Hollow Knight)",
       "fr": "Faiseur de Masques"
     },
     "games": [
@@ -2318,7 +2753,34 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/mask-maker.png"
+  },
+  {
+    "id": "mask-maker-silksong",
+    "wiki": "Mask Maker (Silksong)",
+    "name": {
+      "en": "Mask Maker (Silksong)",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Mount Fay",
+        "fr": "Mont Fay"
+      }
+    ],
+    "gender": "Masculin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/mask-maker-silksong.png"
   },
   {
     "id": "massive-moss-charger",
@@ -2343,6 +2805,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/massive-moss-charger.png"
   },
   {
@@ -2368,6 +2831,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/midwife.png"
   },
   {
@@ -2397,6 +2861,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/millibelle-the-banker.png"
   },
   {
@@ -2448,6 +2913,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/mister-mushroom.png"
   },
   {
@@ -2468,6 +2934,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/monomon-the-teacher.png"
   },
   {
@@ -2493,6 +2960,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/moorwing.png"
   },
   {
@@ -2518,6 +2986,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/mort.png"
   },
   {
@@ -2543,6 +3012,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/moss-druid.png"
   },
   {
@@ -2572,6 +3042,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/moss-mother.png"
   },
   {
@@ -2597,6 +3068,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/moss-prophet.png"
   },
   {
@@ -2622,6 +3094,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/mottled-skarr.png"
   },
   {
@@ -2647,6 +3120,7 @@
     "genderSource": "infobox",
     "zonesSource": "intro",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/myla.png"
   },
   {
@@ -2673,6 +3147,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/nailmaster-mato.png"
   },
   {
@@ -2699,6 +3174,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/nailmaster-oro.png"
   },
   {
@@ -2725,6 +3201,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/nailmaster-sheo.png"
   },
   {
@@ -2758,6 +3235,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/nailsmith.png"
   },
   {
@@ -2783,6 +3261,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/no-eyes.png"
   },
   {
@@ -2808,6 +3287,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/nosk.png"
   },
   {
@@ -2849,6 +3329,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/nuu.png"
   },
   {
@@ -2874,6 +3355,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/nyleth.png"
   },
   {
@@ -2894,6 +3376,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "The Grimm Troupe",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/nymm.png"
   },
   {
@@ -2919,6 +3402,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/oblobbles.png"
   },
   {
@@ -2944,6 +3428,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/old-penitent.png"
   },
   {
@@ -2969,6 +3454,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/palestag.png"
   },
   {
@@ -2994,6 +3480,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/pavo.png"
   },
   {
@@ -3019,6 +3506,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/pebb.png"
   },
   {
@@ -3044,6 +3532,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/phantom.png"
   },
   {
@@ -3073,7 +3562,34 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/pilby.png"
+  },
+  {
+    "id": "pilgrim-preacher",
+    "wiki": "Pilgrim Preacher",
+    "name": {
+      "en": "Pilgrim Preacher",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Choral Chambers",
+        "fr": "Alcôves de la Chorale"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/pilgrim-preacher.png"
   },
   {
     "id": "pinmaster-plinney",
@@ -3102,6 +3618,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/pinmaster-plinney.png"
   },
   {
@@ -3131,6 +3648,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/pinstress.png"
   },
   {
@@ -3156,6 +3674,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/pious-isamor.png"
   },
   {
@@ -3181,6 +3700,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/plasmified-zango.png"
   },
   {
@@ -3206,6 +3726,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/pondcatcher-reed.png"
   },
   {
@@ -3231,7 +3752,34 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Godmaster",
+    "hardcore": null,
     "image": "/universes/hollow-knight/pure-vessel.png"
+  },
+  {
+    "id": "quiet-pilgrim",
+    "wiki": "Quiet Pilgrim",
+    "name": {
+      "en": "Quiet Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/quiet-pilgrim.png"
   },
   {
     "id": "quirrel",
@@ -3284,6 +3832,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/quirrel.png"
   },
   {
@@ -3309,6 +3858,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/raging-conchfly.png"
   },
   {
@@ -3334,6 +3884,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/relic-seeker-lemm.png"
   },
   {
@@ -3359,6 +3910,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/relic-seeker-scrounge.png"
   },
   {
@@ -3384,6 +3936,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/revek.png"
   },
   {
@@ -3409,6 +3962,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/runt.png"
   },
   {
@@ -3438,7 +3992,34 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/savage-beastfly.png"
+  },
+  {
+    "id": "scared-pilgrim",
+    "wiki": "Scared Pilgrim",
+    "name": {
+      "en": "Scared Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Choral Chambers",
+        "fr": "Alcôves de la Chorale"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/scared-pilgrim.png"
   },
   {
     "id": "seamstress",
@@ -3463,6 +4044,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/seamstress.png"
   },
   {
@@ -3497,6 +4079,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/second-sentinel.png"
   },
   {
@@ -3522,6 +4105,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/seer.png"
   },
   {
@@ -3548,6 +4132,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/shakra.png"
   },
   {
@@ -3573,6 +4158,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/sherma.png"
   },
   {
@@ -3599,6 +4185,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/shrine-guardian-seth.png"
   },
   {
@@ -3624,6 +4211,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/sister-splinter.png"
   },
   {
@@ -3649,6 +4237,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Godmaster",
+    "hardcore": null,
     "image": "/universes/hollow-knight/sisters-of-battle.png"
   },
   {
@@ -3675,6 +4264,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/skarrsinger-karmelita.png"
   },
   {
@@ -3704,6 +4294,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/skull-tyrant.png"
   },
   {
@@ -3729,6 +4320,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "mode Âme d'acier seulement",
     "image": "/universes/hollow-knight/skynx.png"
   },
   {
@@ -3759,6 +4351,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/sly.png"
   },
   {
@@ -3784,7 +4377,60 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/snail-shaman.png"
+  },
+  {
+    "id": "snail-shamans",
+    "wiki": "Snail Shamans (Silksong)",
+    "name": {
+      "en": "Snail Shamans",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "Quête"
+    ],
+    "zones": [
+      {
+        "en": "Moss Grotto",
+        "fr": "Grotte Verdoyante"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/snail-shamans.png"
+  },
+  {
+    "id": "solemn-pilgrim",
+    "wiki": "Solemn Pilgrim",
+    "name": {
+      "en": "Solemn Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Bone Bottom",
+        "fr": "Gouffre d'Os"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/solemn-pilgrim.png"
   },
   {
     "id": "soul-master",
@@ -3809,6 +4455,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/soul-master.png"
   },
   {
@@ -3838,6 +4485,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/soul-warrior.png"
   },
   {
@@ -3863,6 +4511,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/sprintmaster-swift.png"
   },
   {
@@ -3888,6 +4537,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "mode Âme d'acier seulement",
     "image": "/universes/hollow-knight/steel-seer-zi.png"
   },
   {
@@ -3913,6 +4563,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "mode Âme d'acier seulement",
     "image": "/universes/hollow-knight/steel-soul-jinn.png"
   },
   {
@@ -3938,6 +4589,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/styx.png"
   },
   {
@@ -3963,6 +4615,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": "mode Âme d'acier seulement",
     "image": "/universes/hollow-knight/sula.png"
   },
   {
@@ -3988,7 +4641,34 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/summoned-saviour.png"
+  },
+  {
+    "id": "tall-pilgrim",
+    "wiki": "Tall Pilgrim",
+    "name": {
+      "en": "Tall Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Blasted Steps",
+        "fr": null
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/tall-pilgrim.png"
   },
   {
     "id": "the-collector",
@@ -4013,6 +4693,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/the-collector.png"
   },
   {
@@ -4038,6 +4719,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/the-hollow-knight.png"
   },
   {
@@ -4059,6 +4741,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/the-hunter.png"
   },
   {
@@ -4084,6 +4767,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/the-radiance.png"
   },
   {
@@ -4104,6 +4788,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/the-traitors-child.png"
   },
   {
@@ -4129,7 +4814,29 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/the-unravelled.png"
+  },
+  {
+    "id": "thistlewind",
+    "wiki": "Thistlewind",
+    "name": {
+      "en": "Thistlewind",
+      "fr": "Chardon-de-vent"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/thistlewind.png"
   },
   {
     "id": "tiso",
@@ -4155,6 +4862,7 @@
     "genderSource": "infobox",
     "zonesSource": "intro",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/tiso.png"
   },
   {
@@ -4180,6 +4888,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/traitor-lord.png"
   },
   {
@@ -4206,6 +4915,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/trobbio.png"
   },
   {
@@ -4232,6 +4942,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "The Grimm Troupe",
+    "hardcore": null,
     "image": "/universes/hollow-knight/troupe-master-grimm.png"
   },
   {
@@ -4257,6 +4968,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/tuk.png"
   },
   {
@@ -4282,7 +4994,60 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/twelfth-architect.png"
+  },
+  {
+    "id": "unnamed-moth",
+    "wiki": "Unnamed Moth",
+    "name": {
+      "en": "Unnamed Moth",
+      "fr": "Papillon de Nuit sans nom"
+    },
+    "games": [
+      "Hollow Knight"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Resting Grounds",
+        "fr": "Repos Éternel"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Jeu de base",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/unnamed-moth.png"
+  },
+  {
+    "id": "unnamed-skarr",
+    "wiki": "Unnamed Skarr",
+    "name": {
+      "en": "Unnamed Skarr",
+      "fr": "Skarr sans nom"
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Far Fields",
+        "fr": "Terres Lointaines"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/unnamed-skarr.png"
   },
   {
     "id": "uumuu",
@@ -4307,6 +5072,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/uumuu.png"
   },
   {
@@ -4344,6 +5110,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/varga.png"
   },
   {
@@ -4369,6 +5136,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/vaultkeeper-cardinius.png"
   },
   {
@@ -4398,6 +5166,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/vengefly-king.png"
   },
   {
@@ -4435,6 +5204,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/vog.png"
   },
   {
@@ -4460,6 +5230,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/voltvyrm.png"
   },
   {
@@ -4485,6 +5256,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/watcher-at-the-edge.png"
   },
   {
@@ -4510,7 +5282,34 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/watcher-knight.png"
+  },
+  {
+    "id": "weary-pilgrim",
+    "wiki": "Weary Pilgrim",
+    "name": {
+      "en": "Weary Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Far Fields",
+        "fr": "Terres Lointaines"
+      }
+    ],
+    "gender": "Féminin",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/weary-pilgrim.png"
   },
   {
     "id": "white-defender",
@@ -4535,6 +5334,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Hidden Dreams",
+    "hardcore": null,
     "image": "/universes/hollow-knight/white-defender.png"
   },
   {
@@ -4565,6 +5365,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/white-lady.png"
   },
   {
@@ -4590,6 +5391,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/widow.png"
   },
   {
@@ -4615,7 +5417,34 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": "PNJ secondaire",
     "image": "/universes/hollow-knight/willoh.png"
+  },
+  {
+    "id": "worried-pilgrim",
+    "wiki": "Worried Pilgrim",
+    "name": {
+      "en": "Worried Pilgrim",
+      "fr": null
+    },
+    "games": [
+      "Silksong"
+    ],
+    "roles": [
+      "PNJ"
+    ],
+    "zones": [
+      {
+        "en": "Choral Chambers",
+        "fr": "Alcôves de la Chorale"
+      }
+    ],
+    "gender": "Inconnu",
+    "genderSource": "pronoms",
+    "zonesSource": "infobox",
+    "apparition": "Silksong",
+    "hardcore": "générique ou anonyme",
+    "image": "/universes/hollow-knight/worried-pilgrim.png"
   },
   {
     "id": "xero",
@@ -4640,6 +5469,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/xero.png"
   },
   {
@@ -4665,6 +5495,7 @@
     "genderSource": "pronoms",
     "zonesSource": "infobox",
     "apparition": "Silksong",
+    "hardcore": null,
     "image": "/universes/hollow-knight/yarnaby.png"
   },
   {
@@ -4686,6 +5517,7 @@
     "genderSource": "infobox",
     "zonesSource": "infobox",
     "apparition": "Jeu de base",
+    "hardcore": null,
     "image": "/universes/hollow-knight/zote-the-mighty.png"
   }
 ]

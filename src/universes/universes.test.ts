@@ -1,7 +1,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { validateClassicConfig } from "@/modes/classic/compare";
+import { entityPool, validateClassicConfig } from "@/modes/classic/compare";
 import { UNIVERSES } from ".";
 
 describe("univers", () => {
@@ -22,6 +22,10 @@ describe("univers", () => {
       it(`${universe.name} : les données du mode Classique sont valides`, () => {
         expect(validateClassicConfig(classique)).toEqual([]);
         expect(classique.entities.length).toBeGreaterThanOrEqual(20);
+      });
+
+      it(`${universe.name} : le mode normal garde assez de choix`, () => {
+        expect(entityPool(classique.entities, false).length).toBeGreaterThanOrEqual(20);
       });
 
       it(`${universe.name} : chaque image existe dans public/`, () => {
