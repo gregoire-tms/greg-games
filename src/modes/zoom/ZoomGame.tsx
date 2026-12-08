@@ -1,8 +1,9 @@
 "use client";
 
-import { Avatar } from "@/components/Avatar";
 import { DailyGame, type RoundView } from "@/modes/shared/DailyGame";
-import { FREE_MISSES, FULL_VIEW, hintsUnlocked, missesForHint, STEPS, viewFor, zoomShareLines } from "./reveal";
+import { GuessChips } from "@/modes/shared/GuessChips";
+import { squareShareLines } from "@/modes/shared/share";
+import { FREE_MISSES, FULL_VIEW, hintsUnlocked, missesForHint, STEPS, viewFor } from "./reveal";
 import { ZoomCanvas } from "./ZoomCanvas";
 import type { ZoomConfig, ZoomEntity } from "./types";
 
@@ -23,8 +24,8 @@ export function ZoomGame({
       entityLabel={config.entityLabel}
       entities={config.entities}
       renderTop={(round) => <Board round={round} entityLabel={config.entityLabel} />}
-      renderBottom={(round) => <Guesses round={round} />}
-      shareLines={({ guesses, won }) => zoomShareLines(guesses.length, won)}
+      renderBottom={(round) => <GuessChips round={round} />}
+      shareLines={({ guesses, won }) => squareShareLines(guesses.length, won)}
       freeMissLimit={FREE_MISSES}
     />
   );
@@ -83,28 +84,5 @@ function Board({ round, entityLabel }: { round: RoundView<ZoomEntity>; entityLab
         </ul>
       )}
     </div>
-  );
-}
-
-function Guesses({ round }: { round: RoundView<ZoomEntity> }) {
-  if (round.guesses.length === 0) return null;
-  return (
-    <ul aria-label="Essais" className="flex flex-wrap justify-center gap-2">
-      {[...round.guesses].reverse().map((g) => {
-        const right = g.id === round.target.id;
-        return (
-          <li
-            key={g.id}
-            className={`cell-reveal flex items-center gap-2 rounded-full border py-1 pr-3.5 pl-1 text-sm font-semibold text-fg ${
-              right ? "border-correct bg-correct/20" : "border-wrong/60 bg-wrong/15"
-            }`}
-          >
-            <Avatar entity={g} size={28} />
-            {g.name}
-            <span className="sr-only">{right ? " : juste" : " : faux"}</span>
-          </li>
-        );
-      })}
-    </ul>
   );
 }

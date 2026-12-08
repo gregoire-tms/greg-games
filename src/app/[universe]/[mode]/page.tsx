@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/PageSkeleton";
 import { getMode, type ModeId } from "@/modes";
+import { CarteGame } from "@/modes/carte/CarteGame";
+import { CitationGame } from "@/modes/citation/CitationGame";
 import { ClassicGame } from "@/modes/classic/ClassicGame";
 import { ZoomGame } from "@/modes/zoom/ZoomGame";
 import { getUniverse, UNIVERSES } from "@/universes";
@@ -50,6 +52,12 @@ async function ModeContent({ params }: { params: Params }) {
   if (mode.id === "zoom" && universe.zoom) {
     game = <ZoomGame universeId={universe.id} universeName={universe.name} config={universe.zoom} />;
   }
+  if (mode.id === "citation" && universe.citation) {
+    game = <CitationGame universeId={universe.id} universeName={universe.name} config={universe.citation} />;
+  }
+  if (mode.id === "carte" && universe.carte) {
+    game = <CarteGame universeId={universe.id} universeName={universe.name} config={universe.carte} />;
+  }
   if (!game) notFound();
 
   return (
@@ -74,7 +82,7 @@ async function ModeContent({ params }: { params: Params }) {
                 {s.license && ` (${s.license})`}
               </span>
             ))}
-            . Personnages © {universe.owner}.
+            . {universe.name} © {universe.owner}.
           </p>
         )}
       </div>

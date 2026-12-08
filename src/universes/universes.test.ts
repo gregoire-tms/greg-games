@@ -2,7 +2,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { validateClassicConfig } from "@/modes/classic/compare";
-import { entityPool } from "@/modes/shared/search";
+import { entityPool, normalize } from "@/modes/shared/search";
 import { UNIVERSES } from ".";
 
 describe("univers", () => {
@@ -51,6 +51,43 @@ describe("univers", () => {
         const files = zoom.entities.flatMap((e) => [e.picture, e.image ?? ""]).filter(Boolean);
         expect(files.filter((f) => !existsSync(join(process.cwd(), "public", f)))).toEqual([]);
         expect(zoom.entities.filter((e) => e.picture.includes(e.id)).map((e) => e.id)).toEqual([]);
+      });
+    }
+
+    const citation = universe.citation;
+    if (citation) {
+      it(`${universe.name} : le mode Citation a assez de personnages, des ids uniques et des répliques`, () => {
+        const ids = citation.entities.map((e) => e.id);
+        expect(new Set(ids).size).toBe(ids.length);
+        expect(entityPool(citation.entities, false).length).toBeGreaterThanOrEqual(20);
+        expect(citation.entities.filter((e) => e.quotes.length === 0).map((e) => e.id)).toEqual([]);
+      });
+
+      it(`${universe.name} : aucune réplique ne contient le nom du personnage`, () => {
+        const words = (s: string) => normalize(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 4);
+        const leaks = citation.entities.flatMap((e) => {
+          const names = new Set(words(e.name));
+          return e.quotes.filter((q) => words(q).some((w) => names.has(w))).map((q) => `${e.id} : ${q}`);
+        });
+        expect(leaks).toEqual([]);
+      });
+    }
+
+    const carte = universe.carte;
+    if (carte) {
+      it(`${universe.name} : le mode Carte a assez de lieux, des ids uniques, tous sur la carte`, () => {
+        const ids = carte.places.map((p) => p.id);
+        expect(new Set(ids).size).toBe(ids.length);
+        expect(carte.places.length).toBeGreaterThanOrEqual(50);
+        const { width, height } = carte.map;
+        const outside = carte.places.filter((p) => !(p.x >= 0 && p.x <= width && p.y >= 0 && p.y <= height));
+        expect(outside.map((p) => p.id)).toEqual([]);
+      });
+
+      it(`${universe.name} : la carte et chaque capture existent dans public/ sans dévoiler la réponse`, () => {
+        const files = [carte.map.src, ...carte.places.map((p) => p.picture)];
+        expect(files.filter((f) => !existsSync(join(process.cwd(), "public", f)))).toEqual([]);
+        expect(carte.places.filter((p) => p.picture.includes(p.id)).map((p) => p.id)).toEqual([]);
       });
     }
   }

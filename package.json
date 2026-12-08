@@ -10,7 +10,9 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "wiki:hollow-knight": "tsx scripts/hollow-knight.ts"
+    "wiki:hollow-knight": "tsx scripts/hollow-knight.ts",
+    "carte:hollow-knight": "tsx scripts/hollow-knight-carte.ts",
+    "citations:hollow-knight": "tsx scripts/hollow-knight-citations.ts"
   },
   "dependencies": {
     "next": "16.5.1",

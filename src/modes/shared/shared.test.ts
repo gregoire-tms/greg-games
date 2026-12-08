@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { entityPool, normalize, searchEntities } from "./search";
-import { buildShareText } from "./share";
+import { buildShareText, squareShareLines } from "./share";
 import { currentStreak, EMPTY_STATS, recordWin } from "./stats";
 import type { GuessEntity } from "./types";
 
@@ -82,5 +82,13 @@ describe("partage", () => {
   it("signale le mode hardcore", () => {
     const text = buildShareText({ ...base, guessCount: 1, lines: [], hardcore: true });
     expect(text.split("\n")[0]).toBe("Greg Games · Hollow Knight · Classique · Hardcore 💀");
+  });
+});
+
+describe("partage en carrés", () => {
+  it("un carré par essai, 10 par ligne", () => {
+    expect(squareShareLines(3, true)).toEqual(["🟥🟥🟩"]);
+    expect(squareShareLines(12, true)).toEqual(["🟥".repeat(10), "🟥🟩"]);
+    expect(squareShareLines(0, false)).toEqual([]);
   });
 });

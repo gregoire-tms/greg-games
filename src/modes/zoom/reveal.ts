@@ -71,11 +71,3 @@ export function missesForHint(index: number): number {
 export function hintsUnlocked(misses: number): number {
   return misses < FIRST_HINT_AT ? 0 : Math.floor((misses - FIRST_HINT_AT) / HINT_EVERY) + 1;
 }
-
-/** Le partage : un carré rouge par essai raté, vert pour le bon, 10 par ligne. */
-export function zoomShareLines(guessCount: number, won: boolean): string[] {
-  const squares = [...Array(Math.max(0, guessCount - (won ? 1 : 0))).fill("🟥"), ...(won ? ["🟩"] : [])];
-  const lines: string[] = [];
-  for (let i = 0; i < squares.length; i += 10) lines.push(squares.slice(i, i + 10).join(""));
-  return lines;
-}

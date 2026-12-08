@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { FIRST_HINT_AT, FREE_MISSES, FULL_VIEW, hintsUnlocked, missesForHint, STEPS, viewCenter, viewFor, zoomShareLines } from "./reveal";
+import { FIRST_HINT_AT, FREE_MISSES, FULL_VIEW, hintsUnlocked, missesForHint, STEPS, viewCenter, viewFor } from "./reveal";
 
 describe("zoom", () => {
   it("dézoome et se dépixelise à chaque essai raté, jusqu'à l'image entière", () => {
@@ -27,11 +27,5 @@ describe("zoom", () => {
     expect(hintsUnlocked(FIRST_HINT_AT)).toBe(1);
     expect(hintsUnlocked(FIRST_HINT_AT + 1)).toBe(1);
     expect(hintsUnlocked(missesForHint(2))).toBe(3);
-  });
-
-  it("partage un carré par essai, 10 par ligne", () => {
-    expect(zoomShareLines(3, true)).toEqual(["🟥🟥🟩"]);
-    expect(zoomShareLines(12, true)).toEqual(["🟥".repeat(10), "🟥🟩"]);
-    expect(zoomShareLines(0, false)).toEqual([]);
   });
 });

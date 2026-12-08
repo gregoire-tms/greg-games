@@ -1,0 +1,1437 @@
+{
+  "map": {
+    "src": "/universes/hollow-knight/carte/hallownest.webp",
+    "width": 4498,
+    "height": 2901
+  },
+  "places": [
+    {
+      "id": "abyss-07",
+      "picture": "/universes/hollow-knight/carte/a49752577a79.webp",
+      "x": 3647,
+      "y": 2744,
+      "file": "Screenshot HK Abyss 07.png"
+    },
+    {
+      "id": "aluba-01",
+      "picture": "/universes/hollow-knight/carte/f0b4a6966b19.webp",
+      "x": 510,
+      "y": 748,
+      "file": "Screenshot HK Aluba 01.png"
+    },
+    {
+      "id": "aluba-02",
+      "picture": "/universes/hollow-knight/carte/560843c3ced9.webp",
+      "x": 537,
+      "y": 1133,
+      "file": "Screenshot HK Aluba 02.png"
+    },
+    {
+      "id": "ancestral-mound-arena-1",
+      "picture": "/universes/hollow-knight/carte/386d74e846f9.webp",
+      "x": 2055,
+      "y": 832,
+      "file": "Screenshot HK Ancestral Mound Arena 1.png"
+    },
+    {
+      "id": "ancient-basin-07",
+      "picture": "/universes/hollow-knight/carte/ab778d28a2da.webp",
+      "x": 1859,
+      "y": 2264,
+      "file": "Screenshot HK Ancient Basin 07.png"
+    },
+    {
+      "id": "baldur-01",
+      "picture": "/universes/hollow-knight/carte/08cb84a8a5ac.webp",
+      "x": 3295,
+      "y": 752,
+      "file": "Screenshot HK Baldur 01.png"
+    },
+    {
+      "id": "battle-obble-01",
+      "picture": "/universes/hollow-knight/carte/1e9fb45c3284.webp",
+      "x": 3653,
+      "y": 1258,
+      "file": "Screenshot HK Battle Obble 01.png"
+    },
+    {
+      "id": "bretta-01",
+      "picture": "/universes/hollow-knight/carte/fad061735ab8.webp",
+      "x": 2023,
+      "y": 1770,
+      "file": "Screenshot HK Bretta 01.png"
+    },
+    {
+      "id": "broken-vessel-01",
+      "picture": "/universes/hollow-knight/carte/66465a35fd01.webp",
+      "x": 2101,
+      "y": 2243,
+      "file": "Screenshot HK Broken Vessel 01.png"
+    },
+    {
+      "id": "brooding-mawlek-01",
+      "picture": "/universes/hollow-knight/carte/d1c0972a96d9.webp",
+      "x": 1924,
+      "y": 872,
+      "file": "Screenshot HK Brooding Mawlek 01.png"
+    },
+    {
+      "id": "brumm-01",
+      "picture": "/universes/hollow-knight/carte/cb7866e06eab.webp",
+      "x": 1927,
+      "y": 618,
+      "file": "Screenshot HK Brumm 01.png"
+    },
+    {
+      "id": "brumm-02",
+      "picture": "/universes/hollow-knight/carte/852a66375a1e.webp",
+      "x": 301,
+      "y": 1909,
+      "file": "Screenshot HK Brumm 02.png"
+    },
+    {
+      "id": "brumm-03",
+      "picture": "/universes/hollow-knight/carte/ccfc65e322ea.webp",
+      "x": 1279,
+      "y": 541,
+      "file": "Screenshot HK Brumm 03.png"
+    },
+    {
+      "id": "city-crest-use",
+      "picture": "/universes/hollow-knight/carte/ec768816efd3.webp",
+      "x": 2209,
+      "y": 1444,
+      "file": "Screenshot HK City Crest Use.png"
+    },
+    {
+      "id": "city-of-tears-02",
+      "picture": "/universes/hollow-knight/carte/75154d7f2fe2.webp",
+      "x": 2687,
+      "y": 1468,
+      "file": "Screenshot HK City of Tears 02.png"
+    },
+    {
+      "id": "city-of-tears-12",
+      "picture": "/universes/hollow-knight/carte/161801220da6.webp",
+      "x": 3270,
+      "y": 1407,
+      "file": "Screenshot HK City of Tears 12.png"
+    },
+    {
+      "id": "city-of-tears-16",
+      "picture": "/universes/hollow-knight/carte/507969825ed6.webp",
+      "x": 3421,
+      "y": 1474,
+      "file": "Screenshot HK City of Tears 16.png"
+    },
+    {
+      "id": "city-of-tears-arena-2",
+      "picture": "/universes/hollow-knight/carte/6c80afde7f08.webp",
+      "x": 3265,
+      "y": 1691,
+      "file": "Screenshot HK City of Tears Arena 2.png"
+    },
+    {
+      "id": "cloth-01",
+      "picture": "/universes/hollow-knight/carte/d7d1d9661be1.webp",
+      "x": 2066,
+      "y": 1359,
+      "file": "Screenshot HK Cloth 01.png"
+    },
+    {
+      "id": "cloth-02",
+      "picture": "/universes/hollow-knight/carte/f848a12a0d59.webp",
+      "x": 1321,
+      "y": 1725,
+      "file": "Screenshot HK Cloth 02.png"
+    },
+    {
+      "id": "cloth-03",
+      "picture": "/universes/hollow-knight/carte/fcc542e2fbb9.webp",
+      "x": 2381,
+      "y": 2075,
+      "file": "Screenshot HK Cloth 03.png"
+    },
+    {
+      "id": "cloth-05",
+      "picture": "/universes/hollow-knight/carte/a0416bc24926.webp",
+      "x": 2006,
+      "y": 620,
+      "file": "Screenshot HK Cloth 05.png"
+    },
+    {
+      "id": "collector-01",
+      "picture": "/universes/hollow-knight/carte/757da100f1c7.webp",
+      "x": 3614,
+      "y": 1543,
+      "file": "Screenshot HK Collector 01.png"
+    },
+    {
+      "id": "colosseum-of-fools-05",
+      "picture": "/universes/hollow-knight/carte/88d53cdf2b4a.webp",
+      "x": 3653,
+      "y": 1258,
+      "file": "Screenshot HK Colosseum of Fools 05.png"
+    },
+    {
+      "id": "crystal-guardian-01",
+      "picture": "/universes/hollow-knight/carte/217c225b509a.webp",
+      "x": 2864,
+      "y": 528,
+      "file": "Screenshot HK Crystal Guardian 01.png"
+    },
+    {
+      "id": "crystal-heart-01",
+      "picture": "/universes/hollow-knight/carte/6801c4079897.webp",
+      "x": 3399,
+      "y": 639,
+      "file": "Screenshot HK Crystal Heart 01.png"
+    },
+    {
+      "id": "death-loodle-01",
+      "picture": "/universes/hollow-knight/carte/4fde1f2d60cb.webp",
+      "x": 3653,
+      "y": 1258,
+      "file": "Screenshot HK Death Loodle 01.png"
+    },
+    {
+      "id": "deepnest-arena-1",
+      "picture": "/universes/hollow-knight/carte/57161fcea500.webp",
+      "x": 1269,
+      "y": 1842,
+      "file": "Screenshot HK Deepnest Arena 1.png"
+    },
+    {
+      "id": "defender-s-crest-01",
+      "picture": "/universes/hollow-knight/carte/b9981d026cd8.webp",
+      "x": 2947,
+      "y": 1799,
+      "file": "Screenshot HK Defender's Crest 01.png"
+    },
+    {
+      "id": "desolate-dive-01",
+      "picture": "/universes/hollow-knight/carte/6e4f382375c3.webp",
+      "x": 2643,
+      "y": 1254,
+      "file": "Screenshot HK Desolate Dive 01.png"
+    },
+    {
+      "id": "divine-01",
+      "picture": "/universes/hollow-knight/carte/0e42520b1213.webp",
+      "x": 1900,
+      "y": 621,
+      "file": "Screenshot HK Divine 01.png"
+    },
+    {
+      "id": "dreamers-02",
+      "picture": "/universes/hollow-knight/carte/63713aa17555.webp",
+      "x": 3322,
+      "y": 939,
+      "file": "Screenshot HK Dreamers 02.png"
+    },
+    {
+      "id": "dung-defender-01",
+      "picture": "/universes/hollow-knight/carte/c8a33aace0c6.webp",
+      "x": 2947,
+      "y": 1799,
+      "file": "Screenshot HK Dung Defender 01.png"
+    },
+    {
+      "id": "durandoo-02",
+      "picture": "/universes/hollow-knight/carte/77412ef47211.webp",
+      "x": 1228,
+      "y": 1534,
+      "file": "Screenshot HK Durandoo 02.png"
+    },
+    {
+      "id": "elder-hu-01",
+      "picture": "/universes/hollow-knight/carte/61515b19f9d7.webp",
+      "x": 2261,
+      "y": 1362,
+      "file": "Screenshot HK Elder Hu 01.png"
+    },
+    {
+      "id": "elegant-key-use",
+      "picture": "/universes/hollow-knight/carte/200dde02c6b6.webp",
+      "x": 2721,
+      "y": 1356,
+      "file": "Screenshot HK Elegant Key Use.png"
+    },
+    {
+      "id": "emilitia-01",
+      "picture": "/universes/hollow-knight/carte/5d3ac0a586da.webp",
+      "x": 3284,
+      "y": 1722,
+      "file": "Screenshot HK Emilitia 01.png"
+    },
+    {
+      "id": "enraged-guardian-01",
+      "picture": "/universes/hollow-knight/carte/2c2696cac415.webp",
+      "x": 2872,
+      "y": 487,
+      "file": "Screenshot HK Enraged Guardian 01.png"
+    },
+    {
+      "id": "false-knight-01",
+      "picture": "/universes/hollow-knight/carte/e7d4324d4bbf.webp",
+      "x": 2142,
+      "y": 837,
+      "file": "Screenshot HK False Knight 01.png"
+    },
+    {
+      "id": "fluke-hermit-01",
+      "picture": "/universes/hollow-knight/carte/c3cb55d8c75c.webp",
+      "x": 2238,
+      "y": 1899,
+      "file": "Screenshot HK Fluke Hermit 01.png"
+    },
+    {
+      "id": "flukemarm-01",
+      "picture": "/universes/hollow-knight/carte/c88027e9b60c.webp",
+      "x": 2435,
+      "y": 1940,
+      "file": "Screenshot HK Flukemarm 01.png"
+    },
+    {
+      "id": "fog-canyon-09",
+      "picture": "/universes/hollow-knight/carte/ff8548b4ce7d.webp",
+      "x": 1091,
+      "y": 1185,
+      "file": "Screenshot HK Fog Canyon 09.png"
+    },
+    {
+      "id": "folly-01",
+      "picture": "/universes/hollow-knight/carte/b97698bcf8eb.webp",
+      "x": 2662,
+      "y": 1203,
+      "file": "Screenshot HK Folly 01.png"
+    },
+    {
+      "id": "fool-eater-02",
+      "picture": "/universes/hollow-knight/carte/c0cf31fd3a5c.webp",
+      "x": 1036,
+      "y": 1404,
+      "file": "Screenshot HK Fool Eater 02.png"
+    },
+    {
+      "id": "forgotten-crossroads-07",
+      "picture": "/universes/hollow-knight/carte/1646314a484e.webp",
+      "x": 2309,
+      "y": 816,
+      "file": "Screenshot HK Forgotten Crossroads 07.png"
+    },
+    {
+      "id": "forgotten-crossroads-08",
+      "picture": "/universes/hollow-knight/carte/c29b7b18ebbf.webp",
+      "x": 2329,
+      "y": 811,
+      "file": "Screenshot HK Forgotten Crossroads 08.png"
+    },
+    {
+      "id": "forgotten-crossroads-arena-1",
+      "picture": "/universes/hollow-knight/carte/f1b86c6f5e71.webp",
+      "x": 2077,
+      "y": 930,
+      "file": "Screenshot HK Forgotten Crossroads Arena 1.png"
+    },
+    {
+      "id": "forgotten-crossroads-arena-3",
+      "picture": "/universes/hollow-knight/carte/5522ab760ab6.webp",
+      "x": 1891,
+      "y": 770,
+      "file": "Screenshot HK Forgotten Crossroads Arena 3.png"
+    },
+    {
+      "id": "fungal-wastes-arena-1",
+      "picture": "/universes/hollow-knight/carte/efc321c33c88.webp",
+      "x": 1907,
+      "y": 1262,
+      "file": "Screenshot HK Fungal Wastes Arena 1.png"
+    },
+    {
+      "id": "galien-01",
+      "picture": "/universes/hollow-knight/carte/9807423bda95.webp",
+      "x": 959,
+      "y": 1852,
+      "file": "Screenshot HK Galien 01.png"
+    },
+    {
+      "id": "goam-03",
+      "picture": "/universes/hollow-knight/carte/1a4a608fca31.webp",
+      "x": 2045,
+      "y": 997,
+      "file": "Screenshot HK Goam 03.png"
+    },
+    {
+      "id": "godseeker-01",
+      "picture": "/universes/hollow-knight/carte/a00179aa32dd.webp",
+      "x": 2095,
+      "y": 1974,
+      "file": "Screenshot HK Godseeker 01.png"
+    },
+    {
+      "id": "godtuner-01",
+      "picture": "/universes/hollow-knight/carte/d07838fcadc3.webp",
+      "x": 2095,
+      "y": 1974,
+      "file": "Screenshot HK Godtuner 01.png"
+    },
+    {
+      "id": "gorb-01",
+      "picture": "/universes/hollow-knight/carte/03d60166c398.webp",
+      "x": 1288,
+      "y": 331,
+      "file": "Screenshot HK Gorb 01.png"
+    },
+    {
+      "id": "gorgeous-husk-01",
+      "picture": "/universes/hollow-knight/carte/95dd4c026fa3.webp",
+      "x": 3191,
+      "y": 1674,
+      "file": "Screenshot HK Gorgeous Husk 01.png"
+    },
+    {
+      "id": "great-husk-sentry-01",
+      "picture": "/universes/hollow-knight/carte/27b3023a61bc.webp",
+      "x": 3235,
+      "y": 995,
+      "file": "Screenshot HK Great Husk Sentry 01.png"
+    },
+    {
+      "id": "greenpath-05",
+      "picture": "/universes/hollow-knight/carte/f89a5497e49d.webp",
+      "x": 1111,
+      "y": 720,
+      "file": "Screenshot HK Greenpath 05.png"
+    },
+    {
+      "id": "greenpath-arena-2",
+      "picture": "/universes/hollow-knight/carte/a85af4dd97bb.webp",
+      "x": 1015,
+      "y": 708,
+      "file": "Screenshot HK Greenpath Arena 2.png"
+    },
+    {
+      "id": "grey-mourner-01",
+      "picture": "/universes/hollow-knight/carte/7c4416f392e4.webp",
+      "x": 3661,
+      "y": 950,
+      "file": "Screenshot HK Grey Mourner 01.png"
+    },
+    {
+      "id": "grey-mourner-03",
+      "picture": "/universes/hollow-knight/carte/9a6f43e9e217.webp",
+      "x": 827,
+      "y": 1315,
+      "file": "Screenshot HK Grey Mourner 03.png"
+    },
+    {
+      "id": "grimmkin-master-01",
+      "picture": "/universes/hollow-knight/carte/dceceac82a0a.webp",
+      "x": 1642,
+      "y": 624,
+      "file": "Screenshot HK Grimmkin Master 01.png"
+    },
+    {
+      "id": "grimmkin-master-02",
+      "picture": "/universes/hollow-knight/carte/75eebe7d43cf.webp",
+      "x": 3196,
+      "y": 986,
+      "file": "Screenshot HK Grimmkin Master 02.png"
+    },
+    {
+      "id": "grimmkin-master-03",
+      "picture": "/universes/hollow-knight/carte/11a7ec5e3151.webp",
+      "x": 3733,
+      "y": 1790,
+      "file": "Screenshot HK Grimmkin Master 03.png"
+    },
+    {
+      "id": "grimmkin-nightmare-01",
+      "picture": "/universes/hollow-knight/carte/a7368de213dc.webp",
+      "x": 1728,
+      "y": 1764,
+      "file": "Screenshot HK Grimmkin Nightmare 01.png"
+    },
+    {
+      "id": "grimmkin-nightmare-02",
+      "picture": "/universes/hollow-knight/carte/90b4a3189a4d.webp",
+      "x": 2913,
+      "y": 2007,
+      "file": "Screenshot HK Grimmkin Nightmare 02.png"
+    },
+    {
+      "id": "grimmkin-nightmare-03",
+      "picture": "/universes/hollow-knight/carte/e9c216669b2c.webp",
+      "x": 3670,
+      "y": 1969,
+      "file": "Screenshot HK Grimmkin Nightmare 03.png"
+    },
+    {
+      "id": "grimmkin-novice-01",
+      "picture": "/universes/hollow-knight/carte/5507573f569e.webp",
+      "x": 1239,
+      "y": 973,
+      "file": "Screenshot HK Grimmkin Novice 01.png"
+    },
+    {
+      "id": "grimmkin-novice-02",
+      "picture": "/universes/hollow-knight/carte/9bc2fbc2d61c.webp",
+      "x": 2414,
+      "y": 583,
+      "file": "Screenshot HK Grimmkin Novice 02.png"
+    },
+    {
+      "id": "grimmkin-novice-03",
+      "picture": "/universes/hollow-knight/carte/04cb64d44b34.webp",
+      "x": 2333,
+      "y": 1275,
+      "file": "Screenshot HK Grimmkin Novice 03.png"
+    },
+    {
+      "id": "grub-mimic-01",
+      "picture": "/universes/hollow-knight/carte/cca43b962af5.webp",
+      "x": 1628,
+      "y": 1629,
+      "file": "Screenshot HK Grub Mimic 01.png"
+    },
+    {
+      "id": "gruz-mother-01",
+      "picture": "/universes/hollow-knight/carte/761e2b2b2318.webp",
+      "x": 2596,
+      "y": 985,
+      "file": "Screenshot HK Gruz Mother 01.png"
+    },
+    {
+      "id": "hive-knight-01",
+      "picture": "/universes/hollow-knight/carte/ab29ceae6abe.webp",
+      "x": 4077,
+      "y": 1948,
+      "file": "Screenshot HK Hive Knight 01.png"
+    },
+    {
+      "id": "hornet-01",
+      "picture": "/universes/hollow-knight/carte/2d0e574d7df6.webp",
+      "x": 2680,
+      "y": 2361,
+      "file": "Screenshot HK Hornet 01.png"
+    },
+    {
+      "id": "hornet-02",
+      "picture": "/universes/hollow-knight/carte/f615a9e8012e.webp",
+      "x": 2824,
+      "y": 1701,
+      "file": "Screenshot HK Hornet 02.png"
+    },
+    {
+      "id": "hornet-03",
+      "picture": "/universes/hollow-knight/carte/d89d0e7f7cfc.webp",
+      "x": 2238,
+      "y": 694,
+      "file": "Screenshot HK Hornet 03.png"
+    },
+    {
+      "id": "hornet-04",
+      "picture": "/universes/hollow-knight/carte/f3bb67d2a6e6.webp",
+      "x": 326,
+      "y": 1857,
+      "file": "Screenshot HK Hornet 04.png"
+    },
+    {
+      "id": "hornet-sentinel-01",
+      "picture": "/universes/hollow-knight/carte/30775e86b54b.webp",
+      "x": 4322,
+      "y": 1688,
+      "file": "Screenshot HK Hornet Sentinel 01.png"
+    },
+    {
+      "id": "howling-wraiths-01",
+      "picture": "/universes/hollow-knight/carte/601c3f47a393.webp",
+      "x": 1091,
+      "y": 1185,
+      "file": "Screenshot HK Howling Wraiths 01.png"
+    },
+    {
+      "id": "husk-bully-03",
+      "picture": "/universes/hollow-knight/carte/c8b5ef96df48.webp",
+      "x": 1137,
+      "y": 765,
+      "file": "Screenshot HK Husk Bully 03.png"
+    },
+    {
+      "id": "husk-guard-01",
+      "picture": "/universes/hollow-knight/carte/97290001eaa2.webp",
+      "x": 2524,
+      "y": 701,
+      "file": "Screenshot HK Husk Guard 01.png"
+    },
+    {
+      "id": "husk-hornhead-01",
+      "picture": "/universes/hollow-knight/carte/f978b9c64cc4.webp",
+      "x": 2792,
+      "y": 2013,
+      "file": "Screenshot HK Husk Hornhead 01.png"
+    },
+    {
+      "id": "husk-hornhead-03",
+      "picture": "/universes/hollow-knight/carte/6282f065dccd.webp",
+      "x": 1766,
+      "y": 1403,
+      "file": "Screenshot HK Husk Hornhead 03.png"
+    },
+    {
+      "id": "iselda-01",
+      "picture": "/universes/hollow-knight/carte/8d78e5c1a6c1.webp",
+      "x": 2041,
+      "y": 621,
+      "file": "Screenshot HK Iselda 01.png"
+    },
+    {
+      "id": "isma-s-grove-arena-1",
+      "picture": "/universes/hollow-knight/carte/0d4e69ff1f4f.webp",
+      "x": 3331,
+      "y": 1871,
+      "file": "Screenshot HK Isma's Grove Arena 1.png"
+    },
+    {
+      "id": "jiji-01",
+      "picture": "/universes/hollow-knight/carte/bc21b02e50b5.webp",
+      "x": 2199,
+      "y": 629,
+      "file": "Screenshot HK Jiji 01.png"
+    },
+    {
+      "id": "joni-01",
+      "picture": "/universes/hollow-knight/carte/d20836921b66.webp",
+      "x": 1462,
+      "y": 506,
+      "file": "Screenshot HK Joni 01.png"
+    },
+    {
+      "id": "leaping-husk-02",
+      "picture": "/universes/hollow-knight/carte/9e47c6ffc5b0.webp",
+      "x": 1524,
+      "y": 1036,
+      "file": "Screenshot HK Leaping Husk 02.png"
+    },
+    {
+      "id": "leg-eater-01",
+      "picture": "/universes/hollow-knight/carte/39eaef6eb38a.webp",
+      "x": 2113,
+      "y": 1189,
+      "file": "Screenshot HK Leg Eater 01.png"
+    },
+    {
+      "id": "lemm-01",
+      "picture": "/universes/hollow-knight/carte/e771d1f6f546.webp",
+      "x": 2739,
+      "y": 1679,
+      "file": "Screenshot HK Lemm 01.png"
+    },
+    {
+      "id": "lightseed-02",
+      "picture": "/universes/hollow-knight/carte/891f060aa2e8.webp",
+      "x": 2459,
+      "y": 702,
+      "file": "Screenshot HK Lightseed 02.png"
+    },
+    {
+      "id": "little-fool-01",
+      "picture": "/universes/hollow-knight/carte/4ef08a56c365.webp",
+      "x": 3653,
+      "y": 1258,
+      "file": "Screenshot HK Little Fool 01.png"
+    },
+    {
+      "id": "love-key-use",
+      "picture": "/universes/hollow-knight/carte/26247af45c86.webp",
+      "x": 3589,
+      "y": 1587,
+      "file": "Screenshot HK Love Key Use.png"
+    },
+    {
+      "id": "mantis-claw-01",
+      "picture": "/universes/hollow-knight/carte/aba8cf4f4bfe.webp",
+      "x": 1814,
+      "y": 1649,
+      "file": "Screenshot HK Mantis Claw 01.png"
+    },
+    {
+      "id": "mantis-lords-01",
+      "picture": "/universes/hollow-knight/carte/375ce6ac6946.webp",
+      "x": 1866,
+      "y": 1840,
+      "file": "Screenshot HK Mantis Lords 01.png"
+    },
+    {
+      "id": "markoth-01",
+      "picture": "/universes/hollow-knight/carte/44594194fbc9.webp",
+      "x": 4108,
+      "y": 1781,
+      "file": "Screenshot HK Markoth 01.png"
+    },
+    {
+      "id": "marmu-01",
+      "picture": "/universes/hollow-knight/carte/9f4bfcadf7be.webp",
+      "x": 694,
+      "y": 1371,
+      "file": "Screenshot HK Marmu 01.png"
+    },
+    {
+      "id": "mask-maker-01",
+      "picture": "/universes/hollow-knight/carte/d629547e9d8d.webp",
+      "x": 632,
+      "y": 1705,
+      "file": "Screenshot HK Mask Maker 01.png"
+    },
+    {
+      "id": "mask-shard-02",
+      "picture": "/universes/hollow-knight/carte/ce4190767b3b.webp",
+      "x": 1893,
+      "y": 715,
+      "file": "Screenshot HK Mask Shard 02.png"
+    },
+    {
+      "id": "mask-shard-03",
+      "picture": "/universes/hollow-knight/carte/9c7e6e49152c.webp",
+      "x": 2125,
+      "y": 941,
+      "file": "Screenshot HK Mask Shard 03.png"
+    },
+    {
+      "id": "mask-shard-04",
+      "picture": "/universes/hollow-knight/carte/a9abfc49f9b8.webp",
+      "x": 1613,
+      "y": 1422,
+      "file": "Screenshot HK Mask Shard 04.png"
+    },
+    {
+      "id": "mask-shard-07",
+      "picture": "/universes/hollow-knight/carte/370ad5a16925.webp",
+      "x": 2162,
+      "y": 1814,
+      "file": "Screenshot HK Mask Shard 07.png"
+    },
+    {
+      "id": "mask-shard-08",
+      "picture": "/universes/hollow-knight/carte/281c7c82a5df.webp",
+      "x": 1702,
+      "y": 1849,
+      "file": "Screenshot HK Mask Shard 08.png"
+    },
+    {
+      "id": "mask-shard-09",
+      "picture": "/universes/hollow-knight/carte/b85a2cfb61b6.webp",
+      "x": 2840,
+      "y": 495,
+      "file": "Screenshot HK Mask Shard 09.png"
+    },
+    {
+      "id": "mask-shard-10",
+      "picture": "/universes/hollow-knight/carte/399d633bf274.webp",
+      "x": 3807,
+      "y": 1970,
+      "file": "Screenshot HK Mask Shard 10.png"
+    },
+    {
+      "id": "massive-moss-charger-01",
+      "picture": "/universes/hollow-knight/carte/a324557c13ca.webp",
+      "x": 1354,
+      "y": 1050,
+      "file": "Screenshot HK Massive Moss Charger 01.png"
+    },
+    {
+      "id": "menderbug-01",
+      "picture": "/universes/hollow-knight/carte/b1149a1d98a6.webp",
+      "x": 2097,
+      "y": 707,
+      "file": "Screenshot HK Menderbug 01.png"
+    },
+    {
+      "id": "millibelle-01",
+      "picture": "/universes/hollow-knight/carte/7d256007e36d.webp",
+      "x": 1402,
+      "y": 1383,
+      "file": "Screenshot HK Millibelle 01.png"
+    },
+    {
+      "id": "millibelle-02",
+      "picture": "/universes/hollow-knight/carte/1c29c3aaa19b.webp",
+      "x": 3269,
+      "y": 1360,
+      "file": "Screenshot HK Millibelle 02.png"
+    },
+    {
+      "id": "mister-mushroom-01",
+      "picture": "/universes/hollow-knight/carte/86ae22440735.webp",
+      "x": 1672,
+      "y": 1461,
+      "file": "Screenshot HK Mister Mushroom 01.png"
+    },
+    {
+      "id": "mister-mushroom-02",
+      "picture": "/universes/hollow-knight/carte/2bcceedc4424.webp",
+      "x": 3447,
+      "y": 1969,
+      "file": "Screenshot HK Mister Mushroom 02.png"
+    },
+    {
+      "id": "mister-mushroom-03",
+      "picture": "/universes/hollow-knight/carte/e29f07c1959f.webp",
+      "x": 932,
+      "y": 1849,
+      "file": "Screenshot HK Mister Mushroom 03.png"
+    },
+    {
+      "id": "mister-mushroom-05",
+      "picture": "/universes/hollow-knight/carte/5146988c9edd.webp",
+      "x": 1997,
+      "y": 2251,
+      "file": "Screenshot HK Mister Mushroom 05.png"
+    },
+    {
+      "id": "mister-mushroom-07",
+      "picture": "/universes/hollow-knight/carte/02f3e8821ae8.webp",
+      "x": 1562,
+      "y": 648,
+      "file": "Screenshot HK Mister Mushroom 07.png"
+    },
+    {
+      "id": "moth-tribe-01",
+      "picture": "/universes/hollow-knight/carte/79640d3abaad.webp",
+      "x": 3617,
+      "y": 723,
+      "file": "Screenshot HK Moth Tribe 01.png"
+    },
+    {
+      "id": "mothwing-cloak-01",
+      "picture": "/universes/hollow-knight/carte/84e23c1533d5.webp",
+      "x": 813,
+      "y": 724,
+      "file": "Screenshot HK Mothwing Cloak 01.png"
+    },
+    {
+      "id": "myla-01",
+      "picture": "/universes/hollow-knight/carte/473dc1ab7500.webp",
+      "x": 2569,
+      "y": 771,
+      "file": "Screenshot HK Myla 01.png"
+    },
+    {
+      "id": "nailmaster-mato-01",
+      "picture": "/universes/hollow-knight/carte/c89a08e992d5.webp",
+      "x": 1409,
+      "y": 384,
+      "file": "Screenshot HK Nailmaster Mato 01.png"
+    },
+    {
+      "id": "nailmaster-oro-01",
+      "picture": "/universes/hollow-knight/carte/c9c5f5684f2a.webp",
+      "x": 4291,
+      "y": 1839,
+      "file": "Screenshot HK Nailmaster Oro 01.png"
+    },
+    {
+      "id": "nailmaster-sheo-01",
+      "picture": "/universes/hollow-knight/carte/3599ed737172.webp",
+      "x": 475,
+      "y": 943,
+      "file": "Screenshot HK Nailmaster Sheo 01.png"
+    },
+    {
+      "id": "nailsmith-01",
+      "picture": "/universes/hollow-knight/carte/f870d783723f.webp",
+      "x": 2185,
+      "y": 1682,
+      "file": "Screenshot HK Nailsmith 01.png"
+    },
+    {
+      "id": "no-eyes-01",
+      "picture": "/universes/hollow-knight/carte/d837c84467bd.webp",
+      "x": 1667,
+      "y": 1031,
+      "file": "Screenshot HK No Eyes 01.png"
+    },
+    {
+      "id": "nosk-01",
+      "picture": "/universes/hollow-knight/carte/df9054440611.webp",
+      "x": 1429,
+      "y": 2124,
+      "file": "Screenshot HK Nosk 01.png"
+    },
+    {
+      "id": "nymm-01",
+      "picture": "/universes/hollow-knight/carte/27d34a0b4931.webp",
+      "x": 2028,
+      "y": 619,
+      "file": "Screenshot HK Nymm 01.png"
+    },
+    {
+      "id": "pale-lurker-01",
+      "picture": "/universes/hollow-knight/carte/aa4f459baa95.webp",
+      "x": 4136,
+      "y": 1332,
+      "file": "Screenshot HK Pale Lurker 01.png"
+    },
+    {
+      "id": "pale-lurker-arena",
+      "picture": "/universes/hollow-knight/carte/b6702479b90e.webp",
+      "x": 4136,
+      "y": 1332,
+      "file": "Screenshot HK Pale Lurker Arena.png"
+    },
+    {
+      "id": "pale-ore-01",
+      "picture": "/universes/hollow-knight/carte/337273ff9ef4.webp",
+      "x": 2357,
+      "y": 2137,
+      "file": "Screenshot HK Pale Ore 01.png"
+    },
+    {
+      "id": "pale-ore-03",
+      "picture": "/universes/hollow-knight/carte/df2c944f8742.webp",
+      "x": 3115,
+      "y": 136,
+      "file": "Screenshot HK Pale Ore 03.png"
+    },
+    {
+      "id": "queen-s-gardens-arena-1",
+      "picture": "/universes/hollow-knight/carte/192ffb53a8b3.webp",
+      "x": 906,
+      "y": 1436,
+      "file": "Screenshot HK Queen's Gardens Arena 1.png"
+    },
+    {
+      "id": "queen-s-gardens-arena-2",
+      "picture": "/universes/hollow-knight/carte/adb94ca8ec47.webp",
+      "x": 1056,
+      "y": 1380,
+      "file": "Screenshot HK Queen's Gardens Arena 2.png"
+    },
+    {
+      "id": "queen-s-gardens-arena-3",
+      "picture": "/universes/hollow-knight/carte/949a9038fe40.webp",
+      "x": 1307,
+      "y": 1479,
+      "file": "Screenshot HK Queen's Gardens Arena 3.png"
+    },
+    {
+      "id": "quirrel-02",
+      "picture": "/universes/hollow-knight/carte/96cda5885664.webp",
+      "x": 584,
+      "y": 753,
+      "file": "Screenshot HK Quirrel 02.png"
+    },
+    {
+      "id": "quirrel-04",
+      "picture": "/universes/hollow-knight/carte/9eb6d7d004d4.webp",
+      "x": 2483,
+      "y": 1517,
+      "file": "Screenshot HK Quirrel 04.png"
+    },
+    {
+      "id": "quirrel-05",
+      "picture": "/universes/hollow-knight/carte/702a9e6b58e1.webp",
+      "x": 1419,
+      "y": 2069,
+      "file": "Screenshot HK Quirrel 05.png"
+    },
+    {
+      "id": "quirrel-06",
+      "picture": "/universes/hollow-knight/carte/b2efc7679929.webp",
+      "x": 2788,
+      "y": 435,
+      "file": "Screenshot HK Quirrel 06.png"
+    },
+    {
+      "id": "quirrel-08",
+      "picture": "/universes/hollow-knight/carte/2fb4092b85e8.webp",
+      "x": 1599,
+      "y": 1221,
+      "file": "Screenshot HK Quirrel 08.png"
+    },
+    {
+      "id": "quirrel-09",
+      "picture": "/universes/hollow-knight/carte/e259fb64f185.webp",
+      "x": 3068,
+      "y": 1002,
+      "file": "Screenshot HK Quirrel 09.png"
+    },
+    {
+      "id": "revek-01",
+      "picture": "/universes/hollow-knight/carte/0682ebf5ec94.webp",
+      "x": 3552,
+      "y": 817,
+      "file": "Screenshot HK Revek 01.png"
+    },
+    {
+      "id": "royal-waterways-11",
+      "picture": "/universes/hollow-knight/carte/1b446c28c4a4.webp",
+      "x": 2101,
+      "y": 1811,
+      "file": "Screenshot HK Royal Waterways 11.png"
+    },
+    {
+      "id": "salubra-01",
+      "picture": "/universes/hollow-knight/carte/26b5c3fbc0f5.webp",
+      "x": 2674,
+      "y": 1013,
+      "file": "Screenshot HK Salubra 01.png"
+    },
+    {
+      "id": "salubra-02",
+      "picture": "/universes/hollow-knight/carte/c5fe614d3f94.webp",
+      "x": 2674,
+      "y": 1013,
+      "file": "Screenshot HK Salubra 02.png"
+    },
+    {
+      "id": "seer-01",
+      "picture": "/universes/hollow-knight/carte/2c5e70b3d31a.webp",
+      "x": 3421,
+      "y": 813,
+      "file": "Screenshot HK Seer 01.png"
+    },
+    {
+      "id": "shade-gate-01",
+      "picture": "/universes/hollow-knight/carte/b8ae3a55d83c.webp",
+      "x": 1112,
+      "y": 1235,
+      "file": "Screenshot HK Shade Gate 01.png"
+    },
+    {
+      "id": "shade-gate-02",
+      "picture": "/universes/hollow-knight/carte/4ebe45715ccd.webp",
+      "x": 1568,
+      "y": 1143,
+      "file": "Screenshot HK Shade Gate 02.png"
+    },
+    {
+      "id": "shade-gate-03",
+      "picture": "/universes/hollow-knight/carte/5988c6a8f54d.webp",
+      "x": 1675,
+      "y": 2140,
+      "file": "Screenshot HK Shade Gate 03.png"
+    },
+    {
+      "id": "shade-gate-04",
+      "picture": "/universes/hollow-knight/carte/2c0ce6774198.webp",
+      "x": 4037,
+      "y": 1790,
+      "file": "Screenshot HK Shade Gate 04.png"
+    },
+    {
+      "id": "shade-gate-05",
+      "picture": "/universes/hollow-knight/carte/297e50e056cf.webp",
+      "x": 805,
+      "y": 1195,
+      "file": "Screenshot HK Shade Gate 05.png"
+    },
+    {
+      "id": "shade-gate-06",
+      "picture": "/universes/hollow-knight/carte/7b62fcf15a91.webp",
+      "x": 3584,
+      "y": 2729,
+      "file": "Screenshot HK Shade Gate 06.png"
+    },
+    {
+      "id": "simple-key-01",
+      "picture": "/universes/hollow-knight/carte/1b8c322ddc2e.webp",
+      "x": 2477,
+      "y": 1325,
+      "file": "Screenshot HK Simple Key 01.png"
+    },
+    {
+      "id": "simple-key-02",
+      "picture": "/universes/hollow-knight/carte/6f6aaa33c674.webp",
+      "x": 2145,
+      "y": 2378,
+      "file": "Screenshot HK Simple Key 02.png"
+    },
+    {
+      "id": "sly-02",
+      "picture": "/universes/hollow-knight/carte/7cdcae4db8e4.webp",
+      "x": 1988,
+      "y": 627,
+      "file": "Screenshot HK Sly 02.png"
+    },
+    {
+      "id": "snail-shaman-01",
+      "picture": "/universes/hollow-knight/carte/58e74e8b19d0.webp",
+      "x": 2055,
+      "y": 832,
+      "file": "Screenshot HK Snail Shaman 01.png"
+    },
+    {
+      "id": "soul-master-01",
+      "picture": "/universes/hollow-knight/carte/594fad2a7c8b.webp",
+      "x": 2636,
+      "y": 1222,
+      "file": "Screenshot HK Soul Master 01.png"
+    },
+    {
+      "id": "soul-sanctum-arena-1",
+      "picture": "/universes/hollow-knight/carte/be5068f230a5.webp",
+      "x": 2813,
+      "y": 1450,
+      "file": "Screenshot HK Soul Sanctum Arena 1.png"
+    },
+    {
+      "id": "spore-shroom-01",
+      "picture": "/universes/hollow-knight/carte/a9fcd4a06676.webp",
+      "x": 1548,
+      "y": 1552,
+      "file": "Screenshot HK Spore Shroom 01.png"
+    },
+    {
+      "id": "squit-02",
+      "picture": "/universes/hollow-knight/carte/92a7feb10af3.webp",
+      "x": 1092,
+      "y": 1183,
+      "file": "Screenshot HK Squit 02.png"
+    },
+    {
+      "id": "the-hunter-01",
+      "picture": "/universes/hollow-knight/carte/d91e6bc77c72.webp",
+      "x": 1665,
+      "y": 939,
+      "file": "Screenshot HK The Hunter 01.png"
+    },
+    {
+      "id": "tiso-01",
+      "picture": "/universes/hollow-knight/carte/248b4a0b5256.webp",
+      "x": 2082,
+      "y": 625,
+      "file": "Screenshot HK Tiso 01.png"
+    },
+    {
+      "id": "tiso-02",
+      "picture": "/universes/hollow-knight/carte/f9f3ffe9d16f.webp",
+      "x": 2361,
+      "y": 905,
+      "file": "Screenshot HK Tiso 02.png"
+    },
+    {
+      "id": "tiso-03",
+      "picture": "/universes/hollow-knight/carte/7ffc4737358d.webp",
+      "x": 2739,
+      "y": 1003,
+      "file": "Screenshot HK Tiso 03.png"
+    },
+    {
+      "id": "traitor-lord-01",
+      "picture": "/universes/hollow-knight/carte/039cc5bd1dfd.webp",
+      "x": 734,
+      "y": 1151,
+      "file": "Screenshot HK Traitor Lord 01.png"
+    },
+    {
+      "id": "traitors-child-01",
+      "picture": "/universes/hollow-knight/carte/cb14b33c8da0.webp",
+      "x": 827,
+      "y": 1315,
+      "file": "Screenshot HK Traitors' Child 01.png"
+    },
+    {
+      "id": "tram-pass-01",
+      "picture": "/universes/hollow-knight/carte/003c457c8af3.webp",
+      "x": 2601,
+      "y": 933,
+      "file": "Screenshot HK Tram Pass 01.png"
+    },
+    {
+      "id": "tram-pass-02",
+      "picture": "/universes/hollow-knight/carte/88526274c790.webp",
+      "x": 2934,
+      "y": 935,
+      "file": "Screenshot HK Tram Pass 02.png"
+    },
+    {
+      "id": "tram-pass-03",
+      "picture": "/universes/hollow-knight/carte/54dc5cab9b82.webp",
+      "x": 1762,
+      "y": 2076,
+      "file": "Screenshot HK Tram Pass 03.png"
+    },
+    {
+      "id": "tram-pass-04",
+      "picture": "/universes/hollow-knight/carte/a147bdb72860.webp",
+      "x": 2777,
+      "y": 2078,
+      "file": "Screenshot HK Tram Pass 04.png"
+    },
+    {
+      "id": "tram-pass-05",
+      "picture": "/universes/hollow-knight/carte/dc90988f0dc1.webp",
+      "x": 3319,
+      "y": 2075,
+      "file": "Screenshot HK Tram Pass 05.png"
+    },
+    {
+      "id": "tuk-01",
+      "picture": "/universes/hollow-knight/carte/e9a8f77ca983.webp",
+      "x": 2907,
+      "y": 1746,
+      "file": "Screenshot HK Tuk 01.png"
+    },
+    {
+      "id": "unn-01",
+      "picture": "/universes/hollow-knight/carte/23beb284a41f.webp",
+      "x": 398,
+      "y": 911,
+      "file": "Screenshot HK Unn 01.png"
+    },
+    {
+      "id": "vengefly-king-01",
+      "picture": "/universes/hollow-knight/carte/912ae4a2ed95.webp",
+      "x": 987,
+      "y": 630,
+      "file": "Screenshot HK Vengefly King 01.png"
+    },
+    {
+      "id": "vengeful-spirit-01",
+      "picture": "/universes/hollow-knight/carte/7ee2859d44b0.webp",
+      "x": 2055,
+      "y": 832,
+      "file": "Screenshot HK Vengeful Spirit 01.png"
+    },
+    {
+      "id": "vessel-fragment-02",
+      "picture": "/universes/hollow-knight/carte/72b15d432615.webp",
+      "x": 1035,
+      "y": 1057,
+      "file": "Screenshot HK Vessel Fragment 02.png"
+    },
+    {
+      "id": "vessel-fragment-03",
+      "picture": "/universes/hollow-knight/carte/2e00bfacb03e.webp",
+      "x": 2087,
+      "y": 985,
+      "file": "Screenshot HK Vessel Fragment 03.png"
+    },
+    {
+      "id": "vessel-fragment-04",
+      "picture": "/universes/hollow-knight/carte/b25349e7b37c.webp",
+      "x": 3463,
+      "y": 1480,
+      "file": "Screenshot HK Vessel Fragment 04.png"
+    },
+    {
+      "id": "vessel-fragment-05",
+      "picture": "/universes/hollow-knight/carte/d4c2e464bc4e.webp",
+      "x": 1802,
+      "y": 1984,
+      "file": "Screenshot HK Vessel Fragment 05.png"
+    },
+    {
+      "id": "vessel-fragment-06",
+      "picture": "/universes/hollow-knight/carte/d0bf8f929969.webp",
+      "x": 1221,
+      "y": 298,
+      "file": "Screenshot HK Vessel Fragment 06.png"
+    },
+    {
+      "id": "volatile-gruzzer-01",
+      "picture": "/universes/hollow-knight/carte/0018b3657e18.webp",
+      "x": 1854,
+      "y": 829,
+      "file": "Screenshot HK Volatile Gruzzer 01.png"
+    },
+    {
+      "id": "wandering-husk-01",
+      "picture": "/universes/hollow-knight/carte/31acc046cc25.webp",
+      "x": 2169,
+      "y": 1686,
+      "file": "Screenshot HK Wandering Husk 01.png"
+    },
+    {
+      "id": "wandering-husk-03",
+      "picture": "/universes/hollow-knight/carte/f6bcdfe96013.webp",
+      "x": 2073,
+      "y": 711,
+      "file": "Screenshot HK Wandering Husk 03.png"
+    },
+    {
+      "id": "watcher-s-spire-arena-1",
+      "picture": "/universes/hollow-knight/carte/4d255d1c820c.webp",
+      "x": 2947,
+      "y": 1598,
+      "file": "Screenshot HK Watcher's Spire Arena 1.png"
+    },
+    {
+      "id": "watcher-s-spire-arena-2",
+      "picture": "/universes/hollow-knight/carte/fca484287547.webp",
+      "x": 3007,
+      "y": 1441,
+      "file": "Screenshot HK Watcher's Spire Arena 2.png"
+    },
+    {
+      "id": "whispering-root-01",
+      "picture": "/universes/hollow-knight/carte/542201d3c968.webp",
+      "x": 2055,
+      "y": 832,
+      "file": "Screenshot HK Whispering Root 01.png"
+    },
+    {
+      "id": "whispering-root-02",
+      "picture": "/universes/hollow-knight/carte/0404f9c666ff.webp",
+      "x": 2463,
+      "y": 1367,
+      "file": "Screenshot HK Whispering Root 02.png"
+    },
+    {
+      "id": "whispering-root-03",
+      "picture": "/universes/hollow-knight/carte/21ca539c5148.webp",
+      "x": 3184,
+      "y": 440,
+      "file": "Screenshot HK Whispering Root 03.png"
+    },
+    {
+      "id": "whispering-root-04",
+      "picture": "/universes/hollow-knight/carte/934d0d665421.webp",
+      "x": 748,
+      "y": 1982,
+      "file": "Screenshot HK Whispering Root 04.png"
+    },
+    {
+      "id": "whispering-root-06",
+      "picture": "/universes/hollow-knight/carte/d61e29b1b873.webp",
+      "x": 1921,
+      "y": 1187,
+      "file": "Screenshot HK Whispering Root 06.png"
+    },
+    {
+      "id": "whispering-root-07",
+      "picture": "/universes/hollow-knight/carte/cccac61de78d.webp",
+      "x": 1878,
+      "y": 1599,
+      "file": "Screenshot HK Whispering Root 07.png"
+    },
+    {
+      "id": "whispering-root-08",
+      "picture": "/universes/hollow-knight/carte/5badd009b9c6.webp",
+      "x": 914,
+      "y": 1069,
+      "file": "Screenshot HK Whispering Root 08.png"
+    },
+    {
+      "id": "whispering-root-09",
+      "picture": "/universes/hollow-knight/carte/8b58c3ad1b38.webp",
+      "x": 3886,
+      "y": 2097,
+      "file": "Screenshot HK Whispering Root 09.png"
+    },
+    {
+      "id": "whispering-root-10",
+      "picture": "/universes/hollow-knight/carte/a52eae0f22f8.webp",
+      "x": 1091,
+      "y": 553,
+      "file": "Screenshot HK Whispering Root 10.png"
+    },
+    {
+      "id": "whispering-root-11",
+      "picture": "/universes/hollow-knight/carte/1f6c3c05f2ba.webp",
+      "x": 3758,
+      "y": 1608,
+      "file": "Screenshot HK Whispering Root 11.png"
+    },
+    {
+      "id": "whispering-root-12",
+      "picture": "/universes/hollow-knight/carte/49001a10e2af.webp",
+      "x": 1169,
+      "y": 1473,
+      "file": "Screenshot HK Whispering Root 12.png"
+    },
+    {
+      "id": "whispering-root-13",
+      "picture": "/universes/hollow-knight/carte/2856f97fc69f.webp",
+      "x": 3448,
+      "y": 885,
+      "file": "Screenshot HK Whispering Root 13.png"
+    },
+    {
+      "id": "white-defender-01",
+      "picture": "/universes/hollow-knight/carte/caf46c7b1435.webp",
+      "x": 2957,
+      "y": 1843,
+      "file": "Screenshot HK White Defender 01.png"
+    },
+    {
+      "id": "white-lady-01",
+      "picture": "/universes/hollow-knight/carte/5b1689383513.webp",
+      "x": 548,
+      "y": 1139,
+      "file": "Screenshot HK White Lady 01.png"
+    },
+    {
+      "id": "white-palace-arena-1",
+      "picture": "/universes/hollow-knight/carte/7b70d00e9385.webp",
+      "x": 3074,
+      "y": 2230,
+      "file": "Screenshot HK White Palace Arena 1.png"
+    },
+    {
+      "id": "willoh-01",
+      "picture": "/universes/hollow-knight/carte/782af1b099c3.webp",
+      "x": 1492,
+      "y": 1422,
+      "file": "Screenshot HK Willoh 01.png"
+    },
+    {
+      "id": "winged-fool-01",
+      "picture": "/universes/hollow-knight/carte/730b929990c0.webp",
+      "x": 3653,
+      "y": 1258,
+      "file": "Screenshot HK Winged Fool 01.png"
+    },
+    {
+      "id": "winged-sentry-02",
+      "picture": "/universes/hollow-knight/carte/e512a2c65b78.webp",
+      "x": 3258,
+      "y": 984,
+      "file": "Screenshot HK Winged Sentry 02.png"
+    },
+    {
+      "id": "xero-01",
+      "picture": "/universes/hollow-knight/carte/ea5f4ef42e31.webp",
+      "x": 3179,
+      "y": 933,
+      "file": "Screenshot HK Xero 01.png"
+    },
+    {
+      "id": "zote-01",
+      "picture": "/universes/hollow-knight/carte/1c33632be6f1.webp",
+      "x": 987,
+      "y": 650,
+      "file": "Screenshot HK Zote 01.png"
+    },
+    {
+      "id": "zote-02",
+      "picture": "/universes/hollow-knight/carte/48c3c5fb8c89.webp",
+      "x": 2051,
+      "y": 623,
+      "file": "Screenshot HK Zote 02.png"
+    },
+    {
+      "id": "zote-03",
+      "picture": "/universes/hollow-knight/carte/7a3bcf33d13d.webp",
+      "x": 2553,
+      "y": 1403,
+      "file": "Screenshot HK Zote 03.png"
+    },
+    {
+      "id": "zote-04",
+      "picture": "/universes/hollow-knight/carte/55524d6dea7b.webp",
+      "x": 1300,
+      "y": 1842,
+      "file": "Screenshot HK Zote 04.png"
+    },
+    {
+      "id": "zote-05",
+      "picture": "/universes/hollow-knight/carte/ef359ebb384f.webp",
+      "x": 3653,
+      "y": 1258,
+      "file": "Screenshot HK Zote 05.png"
+    }
+  ]
+}

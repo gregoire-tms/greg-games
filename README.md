@@ -2,7 +2,7 @@
 
 Des mini-jeux quotidiens sur des univers qu'on aime : Hollow Knight, Clash Royale, Outer Wilds, Clair Obscur, MCU, Game of Thrones, Harry Potter…
 
-Chaque univers propose plusieurs modes (Classique, Image, Citation, Carte, Quiz), avec un **défi du jour** identique pour tout le monde et un mode **illimité**.
+Chaque univers propose plusieurs modes (Classique, Zoom, Citation, Carte, Quiz), avec un **défi du jour** identique pour tout le monde et un mode **illimité**.
 
 ## Lancer le projet
 
@@ -35,7 +35,8 @@ src/
 │   ├── index.ts              Liste des modes (Classique, Zoom, Citation…)
 │   ├── shared/               Commun à tous les modes : défi du jour / illimité, hardcore, stats, partage, recherche
 │   ├── classic/              Mode Classique (générique)
-│   └── zoom/                 Mode Zoom (générique)
+│   ├── zoom/                 Mode Zoom (générique)
+│   └── carte/                Mode Carte, façon GeoGuessr (générique)
 ├── universes/
 │   ├── index.ts              Registre des univers (nom, couleur, modes dispo)
 │   └── hollow-knight/        Données de chaque univers
@@ -63,6 +64,16 @@ npm run wiki:hollow-knight -- --force  # retélécharge toutes les images
 
 **Mode hardcore** : le script range chaque personnage en « connu » ou « hardcore » (champ `hardcore` de `wiki.json`, avec la raison). Tous les boss et les PNJ marchands, voyageurs, de quête et maîtres du clou sont en mode normal ; les PNJ « divers », les pèlerins, les personnages génériques ou anonymes et ceux du mode Âme d'acier sont réservés au mode hardcore. Pour corriger un classement : `hardcore: false` (ou `true`) dans `overrides.ts`. Chaque mode a son propre défi du jour et ses propres stats.
 
+**Mode Carte** (Hallownest) : sur le wiki, beaucoup de pages montrent une capture d'écran d'un endroit et un extrait de la carte du jeu où il est entouré en rouge. Un second script reconstitue la carte complète sans les cercles, retrouve chaque extrait sur la carte (corrélation d'images avec `sharp`, voir `scripts/lib/maplocate.ts`) et en déduit la position de chaque capture.
+
+```bash
+npm run carte:hollow-knight   # met à jour carte.json + les images de public/universes/hollow-knight/carte/
+```
+
+- `src/universes/hollow-knight/carte.json` : généré par le script, ne pas modifier à la main.
+- `src/universes/hollow-knight/carte.ts` : les captures à écarter (mal placées, trop difficiles…).
+- Les téléchargements et les positions calculées sont en cache dans `node_modules/.cache/` : relancer le script est rapide.
+
 Le script affiche à la fin les personnages sans zone, sans image ou au genre inconnu. Quand le wiki ne donne pas le genre, il est deviné à partir des pronoms (`"genderSource": "pronoms"` dans `wiki.json`) : à relire.
 
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
@@ -82,7 +93,8 @@ Le script affiche à la fin les personnages sans zone, sans image ou au genre in
 - [x] Mode hardcore (tous les personnages, même les plus obscurs)
 - [x] Mode Zoom (Hollow Knight & Silksong)
 - [ ] Clash Royale dans le mode Classique (valide que le moteur est vraiment générique)
-- [ ] Modes Citation, Carte, Quiz
+- [x] Mode Carte (Hallownest)
+- [ ] Modes Citation, Quiz ; Pharloom dans le mode Carte
 - [ ] Autres univers : Outer Wilds, Clair Obscur, MCU, Game of Thrones, Harry Potter
 - [ ] Plus tard : comptes, classements, version anglaise
 

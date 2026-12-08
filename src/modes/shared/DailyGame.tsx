@@ -1,11 +1,12 @@
 "use client";
 
-import { type ReactNode, useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { type ReactNode, useEffect, useMemo, useState } from "react";
 import { Avatar } from "@/components/Avatar";
 import { Countdown } from "@/components/Countdown";
 import { getDayKey, pickDaily, shiftDayKey } from "@/lib/daily";
 import { randomItem } from "@/lib/random";
 import { loadJSON, saveJSON } from "@/lib/storage";
+import { GameTabs, type Tab, useIsClient } from "./GameTabs";
 import { GuessInput } from "./GuessInput";
 import { entityPool } from "./search";
 import { buildShareText } from "./share";
@@ -24,6 +25,8 @@ export interface RoundView<E extends GuessEntity> {
   daily: boolean;
   /** Illimité avec limite (`freeMissLimit`) : essais ratés encore permis. Sinon null. */
   missesLeft: number | null;
+  /** Propre à la partie (la date pour le défi du jour) : pour varier ce qu'on montre d'une partie à l'autre. */
+  seed: string;
 }
 
 export interface DailyGameProps<E extends GuessEntity> {
@@ -44,10 +47,10 @@ export interface DailyGameProps<E extends GuessEntity> {
   freeMissLimit?: number;
 }
 
-type Tab = "daily" | "free";
-
 interface GameState {
   targetId: string;
+  /** Illimité : tirée au hasard à chaque partie. Défi du jour : la date. */
+  seed?: string;
   guesses: string[];
   won: boolean;
   gaveUp?: boolean;
@@ -61,8 +64,6 @@ interface Prefs {
   hardcore: boolean;
 }
 
-const noopSubscribe = () => () => {};
-
 /**
  * La coquille commune à tous les modes : onglets « Défi du jour » / « Illimité »,
  * interrupteur hardcore, sauvegarde, statistiques, partage.
@@ -71,12 +72,7 @@ const noopSubscribe = () => () => {};
  * qu'une fois côté client (le serveur rend un squelette).
  */
 export function DailyGame<E extends GuessEntity>(props: DailyGameProps<E>) {
-  const isClient = useSyncExternalStore(
-    noopSubscribe,
-    () => true,
-    () => false,
-  );
-  return isClient ? <Game {...props} /> : <GameSkeleton />;
+  return useIsClient() ? <Game {...props} /> : <GameSkeleton />;
 }
 
 function GameSkeleton() {
@@ -92,7 +88,7 @@ function GameSkeleton() {
 }
 
 function newFreeGame(entities: readonly GuessEntity[]): GameState {
-  return { targetId: randomItem(entities).id, guesses: [], won: false };
+  return { targetId: randomItem(entities).id, guesses: [], won: false, seed: String(Math.random()) };
 }
 
 /** Chaque mode (normal / hardcore) a son propre défi du jour, sa sauvegarde et ses statistiques. */
@@ -113,26 +109,7 @@ function Game<E extends GuessEntity>(props: DailyGameProps<E>) {
   return (
     <div className="space-y-6">
       <div className="flex flex-col items-center gap-3">
-        <div role="tablist" aria-label="Type de partie" className="flex rounded-full border border-line bg-card p-1">
-          {(
-            [
-              ["daily", "Défi du jour"],
-              ["free", "Illimité"],
-            ] as const
-          ).map(([id, text]) => (
-            <button
-              key={id}
-              role="tab"
-              aria-selected={tab === id}
-              onClick={() => setTab(id)}
-              className={`rounded-full px-5 py-2 text-sm font-semibold transition ${
-                tab === id ? "bg-accent text-page" : "text-muted hover:text-fg"
-              }`}
-            >
-              {text}
-            </button>
-          ))}
-        </div>
+        <GameTabs tab={tab} onChange={setTab} />
         {hasHardcore && <HardcoreSwitch checked={hardcore} onChange={setHardcore} />}
       </div>
 
@@ -216,7 +193,8 @@ function Round<E extends GuessEntity>({
   const finished = game.won || Boolean(game.gaveUp);
   const misses = guesses.length - (game.won ? 1 : 0);
   const missesLeft = tab === "free" && freeMissLimit !== undefined ? Math.max(0, freeMissLimit - misses) : null;
-  const round: RoundView<E> = { target, guesses, won: game.won, finished, daily: tab === "daily", missesLeft };
+  const seed = tab === "daily" ? dayKey : (free.seed ?? "");
+  const round: RoundView<E> = { target, guesses, won: game.won, finished, daily: tab === "daily", missesLeft, seed };
 
   function guess(entity: E) {
     if (finished) return;
