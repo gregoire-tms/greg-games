@@ -4,6 +4,9 @@ import type { CitationConfig } from "@/modes/citation/types";
 import type { QuizConfig } from "@/modes/quiz/types";
 import type { ClassicConfig } from "@/modes/classic/types";
 import type { ZoomConfig } from "@/modes/zoom/types";
+import { clairObscurClassic } from "./clair-obscur/classique";
+import { clairObscurDescription } from "./clair-obscur/description";
+import { clairObscurQuiz } from "./clair-obscur/quiz";
 import { clashRoyaleClassic } from "./clash-royale/classique";
 import { clashRoyaleDescription } from "./clash-royale/description";
 import { clashRoyaleQuiz } from "./clash-royale/quiz";
@@ -104,8 +107,15 @@ export const UNIVERSES: readonly Universe[] = [
     tagline: "Expéditionnaires, Nevrons et Pictos.",
     accent: "#d9b77e",
     owner: "Sandfall Interactive",
-    modes: {},
-    planned: ["classique", "zoom", "citation", "quiz"],
+    sources: [
+      { label: "Clair Obscur Wiki", url: "https://clair-obscur.fandom.com", license: "CC BY-SA 3.0" },
+      { label: "Wiki Clair Obscur", url: "https://clair-obscur.fandom.com/fr", license: "CC BY-SA 3.0" },
+    ],
+    modes: { classique: true, description: true, quiz: true },
+    planned: ["classique", "description", "quiz", "zoom", "citation"],
+    classique: clairObscurClassic,
+    description: clairObscurDescription,
+    quiz: clairObscurQuiz,
   },
   {
     id: "mcu",

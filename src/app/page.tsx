@@ -75,16 +75,18 @@ export default function Home() {
         </ul>
       </section>
 
-      <section className="mt-12">
-        <h2 className="mb-4 text-sm font-semibold tracking-wide text-muted uppercase">En préparation</h2>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {soon.map((u) => (
-            <li key={u.id}>
-              <UniverseCard universe={u} />
-            </li>
-          ))}
-        </ul>
-      </section>
+      {soon.length > 0 && (
+        <section className="mt-12">
+          <h2 className="mb-4 text-sm font-semibold tracking-wide text-muted uppercase">En préparation</h2>
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {soon.map((u) => (
+              <li key={u.id}>
+                <UniverseCard universe={u} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </main>
   );
 }

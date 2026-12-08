@@ -135,6 +135,17 @@ npm run wiki:mcu -- --offline  # sans réseau, à partir du cache
 - `src/universes/mcu/overrides.ts` : les corrections.
 - **À chaque nouveau film** : l'ajouter avec sa date de sortie dans `FILMS` (`scripts/mcu.ts`), puis relancer le script (les films pas encore sortis sont ignorés).
 
+**Clair Obscur : Expedition 33** : les Nevrons et boss viennent du [Clair Obscur Wiki](https://clair-obscur.fandom.com) anglais (le seul à avoir une page par ennemi : faiblesses, résistances, zones), les noms des zones et les Pictos du [Wiki Clair Obscur](https://clair-obscur.fandom.com/fr) français.
+
+```bash
+npm run wiki:clair-obscur               # met à jour nevrons.json et pictos.json
+npm run wiki:clair-obscur -- --offline  # sans réseau, à partir du cache
+```
+
+- `src/universes/clair-obscur/overrides.ts` : les corrections, dont les noms français des Nevrons qui ont un nom anglais sur le wiki (« Chromatic X » devient automatiquement « X chromatique »).
+- **Mode Description** : on devine le Picto d'après son effet.
+- Une zone anglaise sans nom français est signalée par le script : l'ajouter dans `ZONES_FR` (`scripts/clair-obscur.ts`).
+
 **Outer Wilds** : le système solaire est petit, donc le Quiz est écrit à la main dans `src/universes/outer-wilds/quiz.ts`, avec les noms de la version française (Âtrebois, Cravité, Léviathe…) vérifiés sur le [Wiki Outer Wilds](https://outer-wilds.fandom.com/fr) français. Pas de mode Classique pour l'instant : les villageois d'Âtrebois auraient tous les mêmes attributs.
 
 `scripts/lib/mediawiki.ts` marche avec n'importe quel wiki MediaWiki, dont tous les wikis Fandom (Harry Potter, MCU, Game of Thrones, Clair Obscur, Outer Wilds, Clash Royale…).
@@ -162,7 +173,8 @@ npm run wiki:mcu -- --offline  # sans réseau, à partir du cache
 - [x] Game of Thrones : Classique, Description, Quiz
 - [x] MCU : Classique, Description, Quiz
 - [x] Outer Wilds : Quiz
-- [ ] Autres univers : Clair Obscur
+- [x] Clair Obscur : Classique (Nevrons), Description (Pictos), Quiz
+- [ ] Plus de modes : Citation (Clair Obscur, Outer Wilds), Zoom (dès qu'on a des images)
 - [ ] Plus tard : comptes, classements, version anglaise
 
 ## Droits

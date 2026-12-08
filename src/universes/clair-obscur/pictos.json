@@ -1,0 +1,2700 @@
+[
+  {
+    "id": "affaiblissement-ameliore",
+    "wiki": "Affaiblissement amélioré",
+    "name": "Affaiblissement amélioré",
+    "english": "Greater Powerless",
+    "effect": "+15% à la réduction de dégâts infligée par Affaiblissement.",
+    "zone": "Tour éternelle",
+    "location": "Tour éternelle",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "affinite-brulante",
+    "wiki": "Affinité brûlante",
+    "name": "Affinité brûlante",
+    "english": "Burn Affinity",
+    "effect": "Dégats augmentés de 25% contre les cibles affectées par Brûlure.",
+    "zone": "Cœur gelé",
+    "location": "Coeur Gelé (Chute de glace)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "affinite-inversee",
+    "wiki": "Affinité Inversée",
+    "name": "Affinité Inversée",
+    "english": "Inverted affinity",
+    "effect": "Applique Inversion sur soi-même pendant 3 tours au début du combat. Dégâts augmentés de 50% en état d'Inversion.",
+    "zone": "Terres oubliées",
+    "location": "Terres oubliées (Pont ancien)",
+    "stats": [
+      "Santé",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "altere",
+    "wiki": "Altéré",
+    "name": "Altéré",
+    "english": "Tainted",
+    "effect": "Dégâts augmentés de 15% par altération sur le personnage.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Vieille ferme)",
+    "stats": [
+      "Défense",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "anti-brulure",
+    "wiki": "Anti-brûlure",
+    "name": "Anti-brûlure",
+    "english": "Anti-Burn",
+    "effect": "Immunité contre Brûlure.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (Grande place)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "anti-charme",
+    "wiki": "Anti-charme",
+    "name": "Anti-charme",
+    "english": "Anti-Charm",
+    "effect": "Immunité contre Charme.",
+    "zone": "Sirène",
+    "location": "Sirène (Atelier de couture)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "anti-corruption",
+    "wiki": "Anti-corruption",
+    "name": "Anti-corruption",
+    "english": "Anti-Blight",
+    "effect": "Immunité contre Corruption.",
+    "zone": "L'Aspirante",
+    "location": "L'Aspirante (Zone embrumée)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "anti-etourdissement",
+    "wiki": "Anti-étourdissement",
+    "name": "Anti-étourdissement",
+    "english": "Anti-Stun",
+    "effect": "Immunité contre Étourdissement.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "anti-gel",
+    "wiki": "Anti-gel",
+    "name": "Anti-gel",
+    "english": "Anti-Freeze",
+    "effect": "Immunité contre Gel.",
+    "zone": "Cœur gelé",
+    "location": "Coeur Gelé",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "assurance",
+    "wiki": "Assurance",
+    "name": "Assurance",
+    "english": "Confident",
+    "effect": "Subit 50% de dégâts en moins mais ne peut pas recevoir de soin.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Entrée)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 20
+  },
+  {
+    "id": "attaque-accrue",
+    "wiki": "Attaque accrue",
+    "name": "Attaque accrue",
+    "english": "Powered Attack",
+    "effect": "Chaque fois que le personnage inflige des dégâts, il tente de consommer 1 PA. S'il y parvient, les dégâts sont augmentés de 20%.",
+    "zone": "Visages",
+    "location": "Visages (Val de la colère)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "attaque-affaiblissante",
+    "wiki": "Attaque affaiblissante",
+    "name": "Attaque affaiblissante",
+    "english": "Enfeebling Attack",
+    "effect": "Les attaques de base infligent Affaiblissement pendant 1 tour.",
+    "zone": "Intérieur du Monolithe",
+    "location": "Intérieur du Monolithe (Coeurs corrompu)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "attaque-amelioree",
+    "wiki": "Attaque améliorée",
+    "name": "Attaque améliorée",
+    "english": "Augmented Attack",
+    "effect": "Dégâts d'attaque de base augmentés de 50%.",
+    "zone": "Vallons fleuris",
+    "location": "Vallons fleuris (Couloir des clairières)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 7
+  },
+  {
+    "id": "attaque-combo-i",
+    "wiki": "Attaque combo I",
+    "name": "Attaque combo I",
+    "english": "Combo Attack I",
+    "effect": "L'attaque de base permet de porter 1 coup supplémentaire.",
+    "zone": "Terres oubliées",
+    "location": "Terres oubliées (Pont ancien)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "attaque-combo-ii",
+    "wiki": "Attaque combo II",
+    "name": "Attaque combo II",
+    "english": "Combo Attack II",
+    "effect": "L'attaque de base permet de porter 1 coup supplémentaire.",
+    "zone": "Sommet du Monolithe",
+    "location": "Sommet du Monolithe",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 20
+  },
+  {
+    "id": "attaque-combo-iii",
+    "wiki": "Attaque combo III",
+    "name": "Attaque combo III",
+    "english": "Combo Attack III",
+    "effect": "L'attaque de base permet de porter 1 coup supplémentaire.",
+    "zone": "Arène clandestine des Gestrals",
+    "location": "Arène clandestine des Gestrals",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 30
+  },
+  {
+    "id": "attaque-fracturante",
+    "wiki": "Attaque Fracturante",
+    "name": "Attaque Fracturante",
+    "english": "Staggering Attack",
+    "effect": "Dégâts de Fracture augmentés de 50% lors des attaques de base.",
+    "zone": "Océan suspendu",
+    "location": "Océan suspendu (Grotte de corail)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 1
+  },
+  {
+    "id": "attaque-fragilisante",
+    "wiki": "Attaque fragilisante",
+    "name": "Attaque fragilisante",
+    "english": "Exposing Attack",
+    "effect": "Les attaques de base infligent Vulnérabilité pendant 1 tour.",
+    "zone": "Océan suspendu",
+    "location": "Océan suspendu (Hutte de Noco)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "attaque-protectrice",
+    "wiki": "Attaque protectrice",
+    "name": "Attaque protectrice",
+    "english": "Protecting Attack",
+    "effect": "Les attaques de base confèrent Carapace pendant 1 tour.",
+    "zone": "Sanctuaire de la nuit éternelle",
+    "location": "Sanctuaire de la nuit éternelle",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "attaque-ralentissante",
+    "wiki": "Attaque ralentissante",
+    "name": "Attaque ralentissante",
+    "english": "Slowing Attack",
+    "effect": "Les attaques de base infligent Lenteur pendant 1 tour.",
+    "zone": "Esquisses de Verso",
+    "location": "Esquisses de Verso (Bains des Gestrals)",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "attaque-renforcante",
+    "wiki": "Attaque renforçante",
+    "name": "Attaque renforçante",
+    "english": "Empowering Attack",
+    "effect": "Les attaques de base confèrent Surpuissance pendant 1 tour.",
+    "zone": "Vallons fleuris",
+    "location": "Vallons fleuris (Arbre indigo)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "au-c-ur-de-laction",
+    "wiki": "Au cœur de l'action",
+    "name": "Au cœur de l'action",
+    "english": "In Medias Res",
+    "effect": "+3 boucliers au début du combat, mais le maximum de santé est réduit de moitié.",
+    "zone": "Rives obscures",
+    "location": "Rives obscures",
+    "stats": [
+      "Défense",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "au-seuil-de-la-mort",
+    "wiki": "Au seuil de la mort",
+    "name": "Au seuil de la mort",
+    "english": "At Death's Door",
+    "effect": "Inflige 50% de dégâts en plus si la santé est en dessous de 10%.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Vagues de basalt)",
+    "stats": [
+      "Défense",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "bombe-funebre",
+    "wiki": "Bombe Funèbre",
+    "name": "Bombe Funèbre",
+    "english": "Death Bomb",
+    "effect": "Inflige des dégâts à tous les ennemis en mourant.",
+    "zone": "Moisson dorée",
+    "location": "Moisson dorée (Creux des Moissonneurs)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "bouclier-basique",
+    "wiki": "Bouclier basique",
+    "name": "Bouclier basique",
+    "english": "Base Shield",
+    "effect": "+1 bouclier si le personnage n'a aucun bouclier au début du tour.",
+    "zone": "À la croisée des chemins",
+    "location": "À la croisée des chemins",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 20
+  },
+  {
+    "id": "bouclier-surpuissant",
+    "wiki": "Bouclier surpuissant",
+    "name": "Bouclier surpuissant",
+    "english": "Powerful Shield",
+    "effect": "Dégâts augmentés de 10% par point de bouclier sur le personnage.",
+    "zone": "Sanctuaire de la nuit éternelle",
+    "location": "Sanctuaire de la nuit éternelle",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "boucliers-affines",
+    "wiki": "Boucliers Affinés",
+    "name": "Boucliers Affinés",
+    "english": "Shield Affinity",
+    "effect": "Dégâts augmentés de 30% tant que le personnage a des boucliers. Mais tous ses boucliers sont perdus au moindre coup subi.",
+    "zone": "Sirène",
+    "location": "Sirène (Arène de danse)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "brulure-energisante",
+    "wiki": "Brûlure énergisante",
+    "name": "Brûlure énergisante",
+    "english": "Energising Burn",
+    "effect": "+1 PA en appliquant Brûlure. Une fois par tour.",
+    "zone": "Chutes de glace",
+    "location": "Chutes de glace",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "brulure-fracturante",
+    "wiki": "Brûlure fracturante",
+    "name": "Brûlure fracturante",
+    "english": "Breaking Burn",
+    "effect": "Dégâts de Fracture augmentés de 25% contre les ennemis affectés par Brûlure.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "brulures-critiques",
+    "wiki": "Brûlures critiques",
+    "name": "Brûlures critiques",
+    "english": "Critical burn",
+    "effect": "Chances de critique augmentés de 25% contre les ennemis affectés par Brûlure.",
+    "zone": "Vallons fleuris",
+    "location": "Vallons fleuris (Couloir des clairières)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "brulures-prolongees",
+    "wiki": "Brûlures prolongées",
+    "name": "Brûlures prolongées",
+    "english": "Longer Burn",
+    "effect": "La durée de Brûlure augmente de 2.",
+    "zone": "Continent",
+    "location": "Continent (Île flottante près de Fontaine, battre l'Aberration chromatique)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "buff-curatif",
+    "wiki": "Buff curatif",
+    "name": "Buff curatif",
+    "english": "Healing Boon",
+    "effect": "Récupère 15% de santé en appliquant un buff.",
+    "zone": "L'Aspirante",
+    "location": "L'Aspirante (Zone embrumée)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "canon-de-verre",
+    "wiki": "Canon de verre",
+    "name": "Canon de verre",
+    "english": "Glass Canon",
+    "effect": "Inflige 25% de dégâts en plus, mais les dégâts subis augmentent eux aussi de 25%.",
+    "zone": "Visages",
+    "location": "Visages (Val de la tristesse)",
+    "stats": [
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "carapace-amelioree",
+    "wiki": "Carapace améliorée",
+    "name": "Carapace améliorée",
+    "english": "Greater Shell",
+    "effect": "+10% à la réduction de dégâts conférée par Carapace.",
+    "zone": "Sirène",
+    "location": "Sirène (Arène de danse)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "carapace-immediate",
+    "wiki": "Carapace immédiate",
+    "name": "Carapace immédiate",
+    "english": "Auto Shell",
+    "effect": "Applique Carapace pendant 3 tours au début du combat.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Cavernes des marées)",
+    "stats": [
+      "Santé"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "carapace-prolongee",
+    "wiki": "Carapace prolongée",
+    "name": "Carapace prolongée",
+    "english": "Longer Shell",
+    "effect": "En appliquant Carapace, sa durée augmente de 2.",
+    "zone": "Terres oubliées",
+    "location": "Terres oubliées (Grande porte)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "carapace-surpuissante",
+    "wiki": "Carapace surpuissante",
+    "name": "Carapace surpuissante",
+    "english": "Powerful On Shell",
+    "effect": "Applique également Surpuissance en appliquant Carapace.",
+    "zone": "Sirène",
+    "location": "Sirène (Arène de danse)",
+    "stats": [
+      "Défense",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "charges-sur-alteration",
+    "wiki": "Charges sur altération",
+    "name": "Charges sur altération",
+    "english": "Charging Alteration",
+    "effect": "+10% de charge Gradient en appliquant un buff. Une fois par tour.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (Grande place)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "charges-sur-attaque",
+    "wiki": "Charges sur attaque",
+    "name": "Charges sur attaque",
+    "english": "Charging Attack",
+    "effect": "+15% de charge Gradient à chaque attaque de base.",
+    "zone": "L'Aspirante",
+    "location": "L'Aspirante (Montagne)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 7
+  },
+  {
+    "id": "charges-sur-brulure",
+    "wiki": "Charges sur brûlure",
+    "name": "Charges sur brûlure",
+    "english": "Charging Burn",
+    "effect": "+20% de charge Gradient en infligeant Brûlure à une cible. Une fois par tour.",
+    "zone": "Esquisses de Renoir",
+    "location": "Esquisses de Renoir (Arbre doré)",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "charges-sur-contre",
+    "wiki": "Charges sur contre",
+    "name": "Charges sur contre",
+    "english": "Charging Counter",
+    "effect": "+10% de charge Gradient à chaque contre.",
+    "zone": "L'Aspirante",
+    "location": "L'Aspirante (Montagne)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "charges-sur-critiques",
+    "wiki": "Charges sur critiques",
+    "name": "Charges sur critiques",
+    "english": "Charging Critical",
+    "effect": "+20% de charge Gradient en cas de dégâts critiques. Une fois par tour.",
+    "zone": "Tour éternelle",
+    "location": "Tour éternelle",
+    "stats": [
+      "Défense",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "charges-sur-etourdissement",
+    "wiki": "Charges sur étourdissement",
+    "name": "Charges sur étourdissement",
+    "english": "Charging Stun",
+    "effect": "+5% de charge Gradient en touchant un ennemi étourdi.",
+    "zone": "Lumière",
+    "location": "Lumière (Ruelle détruite) - Acte III",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "charges-sur-faiblesse",
+    "wiki": "Charges sur faiblesse",
+    "name": "Charges sur faiblesse",
+    "english": "Charging Weakness",
+    "effect": "+15% de charge Gradient en touchant une faiblesse. Une fois par tour.",
+    "zone": "L'Aspirante",
+    "location": "L'Aspirante (Zone embrumée)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "charges-sur-fracture",
+    "wiki": "Charges sur fracture",
+    "name": "Charges sur fracture",
+    "english": "Gradient Breaker",
+    "effect": "Dégâts de Fracture des attaques Gradient augmentés de 50%.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (Grande place)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "charges-sur-marque",
+    "wiki": "Charges sur marque",
+    "name": "Charges sur marque",
+    "english": "Charging Mark",
+    "effect": "+20% de charge Gradient en touchant une cible marquée. Une fois par tour.",
+    "zone": "Sanctuaire de la nuit éternelle",
+    "location": "Sanctuaire de la nuit éternelle",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "contamination-benefique",
+    "wiki": "Contamination bénéfique",
+    "name": "Contamination bénéfique",
+    "english": "Beneficial Contamination",
+    "effect": "+2 PA en appliquant une altération. Une fois par tour.",
+    "zone": "Feuilles Ambrées",
+    "location": "Feuilles ambrées (Persik)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "contre-ameliore-i",
+    "wiki": "Contre amélioré I",
+    "name": "Contre amélioré I",
+    "english": "Augmented Counter I",
+    "effect": "Dégâts de contre augmentés de 25%.",
+    "zone": "Océan suspendu",
+    "location": "Océan suspendu (Grotte de corail)",
+    "stats": [
+      "Santé",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "contre-ameliore-ii",
+    "wiki": "Contre amélioré II",
+    "name": "Contre amélioré II",
+    "english": "Augmented Counter II",
+    "effect": "Dégâts de contre augmentés de 50%.",
+    "zone": "Visages",
+    "location": "Visages (Val de la tristesse)",
+    "stats": [
+      "Défense",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "contre-ameliore-iii",
+    "wiki": "Contre amélioré III",
+    "name": "Contre amélioré III",
+    "english": "Augmented Counter III",
+    "effect": "Dégâts de contre augmentés de 75%.",
+    "zone": "Lumière",
+    "location": "Lumière (Ruelle détruite) - Acte III",
+    "stats": [
+      "Défense",
+      "Chances de critique"
+    ],
+    "lumina": 7
+  },
+  {
+    "id": "contre-curatif",
+    "wiki": "Contre curatif",
+    "name": "Contre curatif",
+    "english": "Healing Counter",
+    "effect": "Récupère 25% de santé à chaque contre.",
+    "zone": "Vieille Lumière",
+    "location": "Vieille Lumière (Entrée)",
+    "stats": [
+      "Santé"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "contre-fracturant",
+    "wiki": "Contre Fracturant",
+    "name": "Contre Fracturant",
+    "english": "Breaking Counter",
+    "effect": "Dégâts de Fracture augmentés de 50% lors des contres.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Entrée)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "critiques-sur-faiblesse",
+    "wiki": "Critiques sur faiblesse",
+    "name": "Critiques sur faiblesse",
+    "english": "Critical Weakness",
+    "effect": "Chances de critique augmentés de 25% en attaquant une faiblesse de l'ennemi.",
+    "zone": "Tour éternelle",
+    "location": "Tour éternelle",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "critiques-sur-vulnerabilite",
+    "wiki": "Critiques sur vulnérabilité",
+    "name": "Critiques sur vulnérabilité",
+    "english": "Critical Vulnerability",
+    "effect": "Chances de critique augmentés de 25% contre les ennemis affectés par Vulnérabilité.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "danger-accelerant",
+    "wiki": "Danger accélérant",
+    "name": "Danger accélérant",
+    "english": "SOS Rush",
+    "effect": "Gagne Rapidité en tombant en dessous de 50% de santé.",
+    "zone": "Feuilles Ambrées",
+    "location": "Feuilles ambrées (Bosquet du voile résineux)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "danger-protecteur",
+    "wiki": "Danger protecteur",
+    "name": "Danger protecteur",
+    "english": "SOS Shell",
+    "effect": "Gagne Carapace en tombant en dessous de 50% de santé.",
+    "zone": "Océan suspendu",
+    "location": "Océan suspendu",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "danger-surpuissant",
+    "wiki": "Danger surpuissant",
+    "name": "Danger surpuissant",
+    "english": "SOS Power",
+    "effect": "Gagne Surpuissance en tombant en dessous de 50% de santé.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Temple de la Peintresse)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "defense-aleatoire",
+    "wiki": "Défense aléatoire",
+    "name": "Défense aléatoire",
+    "english": "Random Defense",
+    "effect": "Les dégâts subis sont aléatoirement multipliés par une valeur comprise entre 50% et 200%.",
+    "zone": "Intérieur du Monolithe",
+    "location": "Intérieur du Monolithe (Falaises corrompues)",
+    "stats": [
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "dernier-rempart-accelerant",
+    "wiki": "Dernier rempart accélérant",
+    "name": "Dernier rempart accélérant",
+    "english": "Accelerating Last Stand",
+    "effect": "Le personnage gagne Rapidité s'il se bat seul.",
+    "zone": "Arène secrète des Gestrals",
+    "location": "Arène secrète des Gestrals",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "dernier-rempart-critique",
+    "wiki": "Dernier rempart critique",
+    "name": "Dernier rempart critique",
+    "english": "Last Stand Critical",
+    "effect": "100% de chances de critique en combattant seul.",
+    "zone": "Arène secrète des Gestrals",
+    "location": "Arène secrète des Gestrals",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "dernier-rempart-protecteur",
+    "wiki": "Dernier rempart protecteur",
+    "name": "Dernier rempart protecteur",
+    "english": "Protecting Last Stand",
+    "effect": "Le personnage gagne Carapace s'il se bat seul.",
+    "zone": "Arène secrète des Gestrals",
+    "location": "Arène secrète des Gestrals",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "dernier-rempart-renforcant",
+    "wiki": "Dernier rempart renforçant",
+    "name": "Dernier rempart renforçant",
+    "english": "Empowering Last Stand",
+    "effect": "Le personnage gagne Surpuissance s'il se bat seul.",
+    "zone": "Arène secrète des Gestrals",
+    "location": "Arène secrète des Gestrals",
+    "stats": [
+      "Santé",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "double-brulure",
+    "wiki": "Double brûlure",
+    "name": "Double brûlure",
+    "english": "Double Burn",
+    "effect": "+1 Brûlure pour chaque Brûlure infligée.",
+    "zone": "Visages",
+    "location": "Visages (Val de la colère)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 30
+  },
+  {
+    "id": "double-marque",
+    "wiki": "Double marque",
+    "name": "Double marque",
+    "english": "Double Mark",
+    "effect": "Les Marques requièrent un coup de plus pour être retirées.",
+    "zone": "Sirène",
+    "location": "Sirène (Chemin partiellement éboulé)",
+    "stats": [
+      "Vitesse"
+    ],
+    "lumina": 20
+  },
+  {
+    "id": "echauffement",
+    "wiki": "Échauffement",
+    "name": "Échauffement",
+    "english": "Warming Up",
+    "effect": "Dégâts augmentés de 5% par tour. Peut se cumuler jusqu'à 5 fois.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé",
+      "Chances de critique"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "elimination-revigorante",
+    "wiki": "Élimination revigorante",
+    "name": "Élimination revigorante",
+    "english": "Sweet Kill",
+    "effect": "Récupère 50% de santé en tuant un ennemi.",
+    "zone": "Terres oubliées",
+    "location": "Terres oubliées (Grande porte)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "energie-attaque-i",
+    "wiki": "Énergie - Attaque I",
+    "name": "Énergie - Attaque I",
+    "english": "Energising Attack I",
+    "effect": "+1 PA à chaque attaque de base.",
+    "zone": "L'Atelier",
+    "location": "L'Atelier",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "energie-attaque-ii",
+    "wiki": "Énergie - Attaque II",
+    "name": "Énergie - Attaque II",
+    "english": "Energising Attack II",
+    "effect": "+1 PA à chaque attaque de base.",
+    "zone": "Sirène",
+    "location": "Sirène (Chemin partiellement éboulé)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "energie-carapace",
+    "wiki": "Énergie - Carapace",
+    "name": "Énergie - Carapace",
+    "english": "Energising Shell",
+    "effect": "Confére 2 PA en appliquant Carapace.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "energie-depart-i",
+    "wiki": "Énergie - Départ I",
+    "name": "Énergie - Départ I",
+    "english": "Energising Start I",
+    "effect": "+1 PA au début du combat.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "energie-depart-ii",
+    "wiki": "Énergie - Départ II",
+    "name": "Énergie - Départ II",
+    "english": "Energising Start II",
+    "effect": "+1 PA au début du combat.",
+    "zone": "Sanctuaire ancien",
+    "location": "Sanctuaire ancien (Labyrinthe du sanctuaire)",
+    "stats": [
+      "Santé"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "energie-depart-iii",
+    "wiki": "Énergie - Départ III",
+    "name": "Énergie - Départ III",
+    "english": "Energising Start III",
+    "effect": "+1 PA au début du combat.",
+    "zone": "Nid d'Esquie",
+    "location": "Nid d'Esquie",
+    "stats": [
+      "Santé"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "energie-depart-iv",
+    "wiki": "Énergie - Départ IV",
+    "name": "Énergie - Départ IV",
+    "english": "Energising Start IV",
+    "effect": "+1 PA au début du combat.",
+    "zone": "Terres oubliées",
+    "location": "Terres oubliées (Grande porte)",
+    "stats": [
+      "Santé"
+    ],
+    "lumina": 20
+  },
+  {
+    "id": "energie-faiblesse",
+    "wiki": "Énergie - Faiblesse",
+    "name": "Énergie - Faiblesse",
+    "english": "Weakness Gain",
+    "effect": "+1 PA en touchant une faiblesse. Une fois par tour.",
+    "zone": "Intérieur du Monolithe",
+    "location": "Intérieur du Monolithe (Falaises corrompues)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "energie-parade",
+    "wiki": "Énergie - Parade",
+    "name": "Énergie - Parade",
+    "english": "Energising Parry",
+    "effect": "+1 PA en cas de parade réussie.",
+    "zone": "Terres oubliées",
+    "location": "Terres oubliées (Champ de bataille)",
+    "stats": [
+      "Santé"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "energie-rapidite",
+    "wiki": "Énergie - Rapidité",
+    "name": "Énergie - Rapidité",
+    "english": "Energising Rush",
+    "effect": "Confère 2 PA en apliquant Rapidité.",
+    "zone": "Tour éternelle",
+    "location": "Tour éternelle",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "energie-surpuissance",
+    "wiki": "Énergie - Surpuissance",
+    "name": "Énergie - Surpuissance",
+    "english": "Energising Powerful",
+    "effect": "Confère 2 PA en appliquant Surpuissance.",
+    "zone": "Lumière",
+    "location": "Lumière (Port) - Acte III",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "energie-tour",
+    "wiki": "Énergie - Tour",
+    "name": "Énergie - Tour",
+    "english": "Energising Turn",
+    "effect": "+1 PA au début du tour.",
+    "zone": "Sirène",
+    "location": "Sirène",
+    "stats": [
+      "Vitesse"
+    ],
+    "lumina": 20
+  },
+  {
+    "id": "energie-de-saut",
+    "wiki": "Énergie de saut",
+    "name": "Énergie de saut",
+    "english": "Energising Jump",
+    "effect": "+1 PA à chaque contre sauté.",
+    "zone": "Sanctuaire ancien",
+    "location": "Sanctuaire ancien (Entrée)",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "energie-douloureuse",
+    "wiki": "Énergie douloureuse",
+    "name": "Énergie douloureuse",
+    "english": "Energising Pain",
+    "effect": "Plus aucun gain de PA en cas de parade réussie, mais +1 PA lorsque le personnage se fait toucher.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Entrée)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "energie-maitrisee",
+    "wiki": "Énergie maîtrisée",
+    "name": "Énergie maîtrisée",
+    "english": "Energy Master",
+    "effect": "+1 PA à chaque gain de PA.",
+    "zone": "Continent",
+    "location": "Continent (vaincre le Serpenphare)",
+    "stats": [
+      "Santé"
+    ],
+    "lumina": 40
+  },
+  {
+    "id": "energie-mortelle-i",
+    "wiki": "Énergie mortelle I",
+    "name": "Énergie mortelle I",
+    "english": "Dead Energy I",
+    "effect": "+3 PA en tuant un ennemi.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 2
+  },
+  {
+    "id": "energie-mortelle-ii",
+    "wiki": "Énergie mortelle II",
+    "name": "Énergie mortelle II",
+    "english": "Dead Energy II",
+    "effect": "+3 PA en tuant un ennemi.",
+    "zone": "Vallons fleuris",
+    "location": "Vallons fleuris (Camp d'expédition abandonné)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 2
+  },
+  {
+    "id": "esquive-renforcante",
+    "wiki": "Esquive renforçante",
+    "name": "Esquive renforçante",
+    "english": "Empowering Dodge",
+    "effect": "Les dégâts de 5% à chaque esquive successive réussie. Se cumule un maximum de 10 fois.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "etourdissement-critique",
+    "wiki": "Étourdissement critique",
+    "name": "Étourdissement critique",
+    "english": "Critical Stun",
+    "effect": "100% de chances de critique en frappant une cible étourdie.",
+    "zone": "Fleuve sacré",
+    "location": "Fleuve sacré",
+    "stats": [
+      "Défense",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "etourdissement-curatif",
+    "wiki": "Étourdissement curatif",
+    "name": "Étourdissement curatif",
+    "english": "Healing Stun",
+    "effect": "Récupère 5% de santé en frappant une cible étourdie.",
+    "zone": "Lumière",
+    "location": "Lumière (Opéra) - Acte III",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "etourdissement-energisant",
+    "wiki": "Étourdissement énergisant",
+    "name": "Étourdissement énergisant",
+    "english": "Energising Stun",
+    "effect": "+1 PA en frappant une cible étourdie à l'aide d'une compétence.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "etourdissement-opportun",
+    "wiki": "Étourdissement Opportun",
+    "name": "Étourdissement Opportun",
+    "english": "Stun Boost",
+    "effect": "Dégâts augmentés de 30% contre les cibles étourdies.",
+    "zone": "Sanctuaire ancien",
+    "location": "Sanctuaire ancien (Ruelle de la cloche géante)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "feu-curatif",
+    "wiki": "Feu curatif",
+    "name": "Feu curatif",
+    "english": "Healing fire",
+    "effect": "Récupère 25% de santé en attaquant une cible en train de brûler. Une fois par tour.",
+    "zone": "Sirène",
+    "location": "Sirène (Chemin partiellement éboulé)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "fracture-accelerante",
+    "wiki": "Fracture accélérante",
+    "name": "Fracture accélérante",
+    "english": "Quick Break",
+    "effect": "Rejoue en cas de Fracture réussie.",
+    "zone": "Esquisses de Renoir",
+    "location": "Esquisses de Renoir (Entrée)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "fracture-amelioree",
+    "wiki": "Fracture améliorée",
+    "name": "Fracture améliorée",
+    "english": "Breaker",
+    "effect": "Dégâts de Fracture augmentés de 25%.",
+    "zone": "Sanctuaire ancien",
+    "location": "Sanctuaire ancien (Ruelle de la cloche géante)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "fracture-brulante",
+    "wiki": "Fracture brûlante",
+    "name": "Fracture brûlante",
+    "english": "Burning Break",
+    "effect": "Applique 3 Brûlures en Fracture un ennemi.",
+    "zone": "Cœur gelé",
+    "location": "Coeur Gelé (Chute de glace)",
+    "stats": [
+      "Santé",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "fracture-critique",
+    "wiki": "Fracture critique",
+    "name": "Fracture critique",
+    "english": "Critical Break",
+    "effect": "Dégâts de Fracture augmentés de 25% en cas de dégâts critiques.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "fracture-embrasante",
+    "wiki": "Fracture embrasante",
+    "name": "Fracture embrasante",
+    "english": "Fueling Break",
+    "effect": "Fracture une cible double son nombre de Brûlures.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "fracture-energisante",
+    "wiki": "Fracture énergisante",
+    "name": "Fracture énergisante",
+    "english": "Energising Break",
+    "effect": "+3 PA en infligeant Fracture à un ennemi.",
+    "zone": "Océan suspendu",
+    "location": "Océan suspendu (Rue de Lumière)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "fracture-fragilisante",
+    "wiki": "Fracture fragilisante",
+    "name": "Fracture fragilisante",
+    "english": "Exposing Break",
+    "effect": "Applique Vulnérabilité en cas de Fracture.",
+    "zone": "L'Aspirante",
+    "location": "L'Aspirante (Zone embrumée)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "fracture-gradient",
+    "wiki": "Fracture Gradient",
+    "name": "Fracture Gradient",
+    "english": "Gradient Break",
+    "effect": "+50% de charge Gradient en infligeant une Fracture à une cible.",
+    "zone": "Sanctuaire de la nuit éternelle",
+    "location": "Sanctuaire de la nuit éternelle",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "fracture-marquante",
+    "wiki": "Fracture marquante",
+    "name": "Fracture marquante",
+    "english": "Marking Break",
+    "effect": "Applique Marque en cas de Fracture.",
+    "zone": "Sanctuaire de la nuit éternelle",
+    "location": "Sanctuaire de la nuit éternelle",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "fracture-ralentissante",
+    "wiki": "Fracture ralentissante",
+    "name": "Fracture ralentissante",
+    "english": "Slowing Break",
+    "effect": "Applique Lenteur en cas de Fracture.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (vendu par Fusoka)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "fracture-renforcante",
+    "wiki": "Fracture renforçante",
+    "name": "Fracture renforçante",
+    "english": "Empowering Break",
+    "effect": "Gagne Surpuissance en Fracture un ennemi.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (Grande place)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "fracture-sur-attaque",
+    "wiki": "Fracture sur Attaque",
+    "name": "Fracture sur Attaque",
+    "english": "Breaking Attack",
+    "effect": "Les attaques de base peuvent Fracture.",
+    "zone": "Intérieur du Monolithe",
+    "location": "Intérieur du Monolithe (Lumière corrompue)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "gradient-combattant",
+    "wiki": "Gradient combattant",
+    "name": "Gradient combattant",
+    "english": "Gradient Fighter",
+    "effect": "Dégâts des attaques Gradient augmentés de 25%.",
+    "zone": "Lumière",
+    "location": "Lumière (Jardins de Lumière) - Acte III",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "gradient-energisant",
+    "wiki": "Gradient énergisant",
+    "name": "Gradient énergisant",
+    "english": "Energising Gradient",
+    "effect": "+1 PA par charge Gradient consommée.",
+    "zone": "Continent",
+    "location": "Continent (vaincre l'Évêque glacial)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "guerison-accelerante",
+    "wiki": "Guérison accélérante",
+    "name": "Guérison accélérante",
+    "english": "Accelerating Heal",
+    "effect": "soin un allié lui confère également Rapidité pendant 1 tour.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "guerison-energisante",
+    "wiki": "Guérison énergisante",
+    "name": "Guérison énergisante",
+    "english": "Energetic Healer",
+    "effect": "+2 PA en soin un allié. Une fois par tour.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (Grande place)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "hardiesse",
+    "wiki": "Hardiesse",
+    "name": "Hardiesse",
+    "english": "Confident Fighter",
+    "effect": "Dégâts augmentés de 30% mais ne peut pas recevoir de soin.",
+    "zone": "Visages",
+    "location": "Visages (Val de la joie)",
+    "stats": [
+      "Santé",
+      "Chances de critique"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "immacule",
+    "wiki": "Immaculé",
+    "name": "Immaculé",
+    "english": "Immaculate",
+    "effect": "Le personnage inflige 30% de dégâts en plus tant qu'il ne se fait pas toucher par les attaques ennemies.",
+    "zone": "Visages",
+    "location": "Visages (Place)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "initiative",
+    "wiki": "Initiative",
+    "name": "Initiative",
+    "english": "First Strike",
+    "effect": "Joue en premier.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Temple de la Peintresse)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "initiative-amelioree",
+    "wiki": "Initiative améliorée",
+    "name": "Initiative améliorée",
+    "english": "Augmented First Strike",
+    "effect": "Dégâts du premier coup augmentés de 50%. Une fois par combat.",
+    "zone": "Nid d'Esquie",
+    "location": "Nid d'Esquie",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "insaisissable",
+    "wiki": "Insaisissable",
+    "name": "Insaisissable",
+    "english": "Dodger",
+    "effect": "+1 PA en réussissant une esquive parfaite. Une fois par tour.",
+    "zone": "Vallons fleuris",
+    "location": "Vallons fleuris (Couloir des clairières)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 1
+  },
+  {
+    "id": "instant-critique",
+    "wiki": "Instant critique",
+    "name": "Instant critique",
+    "english": "Critical Moment",
+    "effect": "Chances de critique augmentées de 50% si la santé est en dessous de 30%.",
+    "zone": "Village des Gestrals",
+    "location": "Village Gestral",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "lenteur-amelioree",
+    "wiki": "Lenteur améliorée",
+    "name": "Lenteur améliorée",
+    "english": "Greater Slow",
+    "effect": "+15% à la réduction de vitesse imposée par Lenteur.",
+    "zone": "Île célestel",
+    "location": "Île célestel",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "lenteur-fracturante",
+    "wiki": "Lenteur Fracturante",
+    "name": "Lenteur Fracturante",
+    "english": "Breaking Slow",
+    "effect": "Dégâts de Fracture augmentés de 25% contre les ennemis ralentis.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "loup-solitaire",
+    "wiki": "Loup solitaire",
+    "name": "Loup solitaire",
+    "english": "Solo Fighter",
+    "effect": "Inflige 50% de dégâts en plus en combattant seul.",
+    "zone": "Arène secrète des Gestrals",
+    "location": "Arène secrète des Gestrals",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 1
+  },
+  {
+    "id": "marque-affaiblissante",
+    "wiki": "Marque affaiblissante",
+    "name": "Marque affaiblissante",
+    "english": "Enfeebling Mark",
+    "effect": "Les cibles marquées infligent 30% de dégâts en moins.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Bâtiments inondés)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "marque-apres-marque",
+    "wiki": "Marque après marque",
+    "name": "Marque après marque",
+    "english": "Stay Marked",
+    "effect": "50% de chances d'appliquer Marque en attaquant une cible déjà marquée.",
+    "zone": "Intérieur du Monolithe",
+    "location": "Intérieur du Monolithe (Eaux corrompues)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "marque-brulante",
+    "wiki": "Marque brûlante",
+    "name": "Marque brûlante",
+    "english": "Burning Mark",
+    "effect": "Applique Brûlure en touchant un ennemi marqué.",
+    "zone": "Sanctuaire ancien",
+    "location": "Sanctuaire ancien (Entrée)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "marque-curative",
+    "wiki": "Marque curative",
+    "name": "Marque curative",
+    "english": "Healing Mark",
+    "effect": "Récupère 25% de santé en touchant un ennemi marqué. Une fois par tour.",
+    "zone": "Village des Gestrals",
+    "location": "Village Gestral",
+    "stats": [
+      "Défense"
+    ],
+    "lumina": 20
+  },
+  {
+    "id": "marque-gratifiante",
+    "wiki": "Marque gratifiante",
+    "name": "Marque gratifiante",
+    "english": "Rewarding Mark",
+    "effect": "+2 PA en attaquant une cible marquée. Une fois par tour.",
+    "zone": "Océan suspendu",
+    "location": "Océan suspendu (Grotte de corail)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "marque-surpuissante",
+    "wiki": "Marque surpuissante",
+    "name": "Marque surpuissante",
+    "english": "Powerful Mark",
+    "effect": "Gagne Surpuissance en touchant un ennemi marqué.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "mode-defensif",
+    "wiki": "Mode défensif",
+    "name": "Mode défensif",
+    "english": "Defensive Mode",
+    "effect": "Quand des dégâts sont subis, consomme 1 PA pour subir 30% de dégâts en moins (si possible).",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Vagues de basalt)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 1
+  },
+  {
+    "id": "mort-brulante",
+    "wiki": "Mort brûlante",
+    "name": "Mort brûlante",
+    "english": "Burning Death",
+    "effect": "Applique 3 Brûlures à tous les ennemis en mourant.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "mort-curative",
+    "wiki": "Mort curative",
+    "name": "Mort curative",
+    "english": "Healing Death",
+    "effect": "Lorsque le personnage meurt, les autres membres de l'expédition récupèrent toute leur santé.",
+    "zone": "Vieille Lumière",
+    "location": "Vieille Lumière (Jardins du manoir)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "mort-energisante",
+    "wiki": "Mort énergisante",
+    "name": "Mort énergisante",
+    "english": "Energising death",
+    "effect": "Lorsque le personnage meurt, +4 PA aux alliés.",
+    "zone": "Terres oubliées",
+    "location": "Terres oubliées (Fort en ruine)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "mort-fracturante",
+    "wiki": "Mort Fracturante",
+    "name": "Mort Fracturante",
+    "english": "Breaking Death",
+    "effect": "Charge totalement la jauge de Fracture de l'ennemi quand le personnage meurt.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "mort-preservante",
+    "wiki": "Mort préservante",
+    "name": "Mort préservante",
+    "english": "Shielding Death",
+    "effect": "Lorsque le personnage meurt, ses alliés gagnent 3 boucliers.",
+    "zone": "Les corbeaux",
+    "location": "Les corbeaux",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "mort-protectrice",
+    "wiki": "Mort protectrice",
+    "name": "Mort protectrice",
+    "english": "Protecting Death",
+    "effect": "Lorsque le personnage meurt, ses alliés gagnent Carapace.",
+    "zone": "Sirène",
+    "location": "Sirène (Arène de danse)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "mort-subite",
+    "wiki": "Mort subite",
+    "name": "Mort subite",
+    "english": "Auto Death",
+    "effect": "Se tue au début du combat.",
+    "zone": "Moisson dorée",
+    "location": "Moisson dorée - Creux des Moissonneurs",
+    "stats": [
+      "Chances de critique"
+    ],
+    "lumina": 1
+  },
+  {
+    "id": "parade-curative",
+    "wiki": "Parade curative",
+    "name": "Parade curative",
+    "english": "Healing Parry",
+    "effect": "Récupère 3% de santé à chaque parade réussie.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "parade-perilleuse",
+    "wiki": "Parade périlleuse",
+    "name": "Parade périlleuse",
+    "english": "Perilous Parry",
+    "effect": "+1 PA en cas de parade réussie, mais les dégâts subis sont doublés.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Cavernes des marées)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "parade-renforcante",
+    "wiki": "Parade renforçante",
+    "name": "Parade renforçante",
+    "english": "Empowering Parry",
+    "effect": "Chaque parade réussie augmente les dégâts infligés de 5% jusqu'à la fin du tour suivant. Le fait de subir le moindre dégât dissipe ce buff.",
+    "zone": "Intérieur du Monolithe",
+    "location": "Intérieur du Monolithe (Coeurs corrompu)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "partage-curatif",
+    "wiki": "Partage curatif",
+    "name": "Partage curatif",
+    "english": "Healing Share",
+    "effect": "Récupère 15% de tous les soin affectant les autres personnages.",
+    "zone": "Visages",
+    "location": "Visages (Place)",
+    "stats": [
+      "Santé",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "peintre-picto",
+    "wiki": "Peintre (picto)",
+    "name": "Peintre",
+    "english": "Painter",
+    "effect": "Convertit tous les dégâts physiques en dégâts de néant.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (Grande place)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "pleine-puissance",
+    "wiki": "Pleine puissance",
+    "name": "Pleine puissance",
+    "english": "Full Strength",
+    "effect": "Dégâts augmentés de 25% quand la santé est au maximum.",
+    "zone": "Lumière",
+    "location": "Lumière (Jardins de Lumière) - Acte III",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "plus-quun",
+    "wiki": "Plus qu'un",
+    "name": "Plus qu'un",
+    "english": "The One",
+    "effect": "La santé maximale est de 1.",
+    "zone": "Falaises obscures",
+    "location": "Falaises obscures",
+    "stats": [
+      "Chances de critique"
+    ],
+    "lumina": 1
+  },
+  {
+    "id": "plus-vif-que-fort",
+    "wiki": "Plus vif que fort",
+    "name": "Plus vif que fort",
+    "english": "Faster Than Strong",
+    "effect": "Joue toujours deux fois de suite, mais inflige 50% de dégâts en moins.",
+    "zone": "Lumière",
+    "location": "Lumière (Jardins de Lumière) - Acte III",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "polyvalence",
+    "wiki": "Polyvalence",
+    "name": "Polyvalence",
+    "english": "Versatile",
+    "effect": "Après un tir en visée libre, les dégâts d'attaque de base augmentent de 50% pendant 1 tour.",
+    "zone": "Océan suspendu",
+    "location": "Océan suspendu (Rue de Lumière)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "pouvoir-epuisant",
+    "wiki": "Pouvoir Épuisant",
+    "name": "Pouvoir Épuisant",
+    "english": "Exhausting Power",
+    "effect": "Dégâts augmentés de 50% en état d'Épuisement.",
+    "zone": "Grotte de Rochevague",
+    "location": "Grotte de Rochevague",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 2
+  },
+  {
+    "id": "premiere-offensive",
+    "wiki": "Première offensive",
+    "name": "Première offensive",
+    "english": "First Offensive",
+    "effect": "Le premier coup infligé et subi infligent 50% de dégâts en plus.",
+    "zone": "Grotte du Mithrien",
+    "location": "Grotte du Mithrien",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "pro-du-repli",
+    "wiki": "Pro du repli",
+    "name": "Pro du repli",
+    "english": "Pro Retreat",
+    "effect": "Permet une fuite instantanée.",
+    "zone": "Camp",
+    "location": "Camp",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 40
+  },
+  {
+    "id": "puissance-surpeinte",
+    "wiki": "Puissance Surpeinte",
+    "name": "Puissance Surpeinte",
+    "english": "Painted Power",
+    "effect": "Les dégâts peuvent excéder 9999 points.",
+    "zone": "Sommet du Monolithe",
+    "location": "Sommet du Monolithe",
+    "stats": [
+      "Santé"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "purification-drainante",
+    "wiki": "Purification drainante",
+    "name": "Purification drainante",
+    "english": "Draining Cleanse",
+    "effect": "Consomme 1 PA pour empêcher l'application d'altérations (si possible).",
+    "zone": "L'Aspirante",
+    "location": "L'Aspirante (Entrée)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "purification-energisante",
+    "wiki": "Purification énergisante",
+    "name": "Purification énergisante",
+    "english": "Energising Cleanse",
+    "effect": "Dissipe la première altération reçue et confère 2 PA.",
+    "zone": "Intérieur du Monolithe",
+    "location": "Intérieur du Monolithe (Clairières corrompues)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "raccourci",
+    "wiki": "Raccourci",
+    "name": "Raccourci",
+    "english": "Shortcut",
+    "effect": "Joue immédiatement si la santé tombe en dessous de 30%. Une fois par combat.",
+    "zone": "Lumière",
+    "location": "Lumière (Port)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "rapidite-amelioree",
+    "wiki": "Rapidité améliorée",
+    "name": "Rapidité améliorée",
+    "english": "Greater Rush",
+    "effect": "+25% à l'augmentation de vitesse conférée par Rapidité.",
+    "zone": "Gare de Monoco",
+    "location": "Gare de Monoco",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "rapidite-immediate",
+    "wiki": "Rapidité immédiate",
+    "name": "Rapidité immédiate",
+    "english": "Auto Rush",
+    "effect": "Applique Rapidité pendant 3 tours au début du combat.",
+    "zone": "Vieille Lumière",
+    "location": "Vieille Lumière (Rue de droite)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "rapidite-prolongee",
+    "wiki": "Rapidité prolongée",
+    "name": "Rapidité prolongée",
+    "english": "Longer Rush",
+    "effect": "En appliquant Rapidité, sa durée augmente de 2.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "rapidite-protectrice",
+    "wiki": "Rapidité protectrice",
+    "name": "Rapidité protectrice",
+    "english": "Shell On Rush",
+    "effect": "Applique également Carapace en appliquant Rapidité.",
+    "zone": "Sanctuaire de la nuit éternelle",
+    "location": "Sanctuaire de la nuit éternelle",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "recuperation",
+    "wiki": "Récupération",
+    "name": "Récupération",
+    "english": "Recovery",
+    "effect": "Récupère 10% de santé au début du tour.",
+    "zone": "Bois pourpres",
+    "location": "Bois pourpres",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "regeneration-immediate",
+    "wiki": "Régénération immédiate",
+    "name": "Régénération immédiate",
+    "english": "Auto Regen",
+    "effect": "Applique Régénération pendant 3 tours au début du combat.",
+    "zone": "Sirène",
+    "location": "Sirène (Arène de danse)",
+    "stats": [
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "renaissance-energisante",
+    "wiki": "Renaissance énergisante",
+    "name": "Renaissance énergisante",
+    "english": "Energising Revive",
+    "effect": "+3 PA pour tous les alliés lorsque ce personnage est ranimé.",
+    "zone": "Grotte de Rochevague",
+    "location": "Grotte de Rochevague",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "renaissance-paradoxale",
+    "wiki": "Renaissance paradoxale",
+    "name": "Renaissance paradoxale",
+    "english": "Revive Paradox",
+    "effect": "Joue immédiatement quand ramené à la vie.",
+    "zone": "Vieille Lumière",
+    "location": "Vieille Lumière (Gare en ruine)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "renaissance-protegee",
+    "wiki": "Renaissance protégée",
+    "name": "Renaissance protégée",
+    "english": "Aegis Revival",
+    "effect": "+1 bouclier quand le personnage est ranimé.",
+    "zone": "Esquisses de Renoir",
+    "location": "Esquisses de Renoir (Entrée)",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "renaissance-regenerante",
+    "wiki": "Renaissance régénérante",
+    "name": "Renaissance régénérante",
+    "english": "Rejuvenating Revive",
+    "effect": "Confère Régénération pendant 3 tours en revenant à la vie.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Vieille ferme)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "renaissance-surpuissante",
+    "wiki": "Renaissance surpuissante",
+    "name": "Renaissance surpuissante",
+    "english": "Powerful Revive",
+    "effect": "Confère Surpuissance pendant 3 tours en revenant à la vie.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (Grande place)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "roulette",
+    "wiki": "Roulette",
+    "name": "Roulette",
+    "english": "Roulette",
+    "effect": "Chaque coup a 50% de chances d'infliger soit 50% soit 200% des dégâts normaux.",
+    "zone": "Village des Gestrals",
+    "location": "Village Gestral",
+    "stats": [
+      "Défense",
+      "Chances de critique"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "seconde-chance",
+    "wiki": "Seconde chance",
+    "name": "Seconde chance",
+    "english": "Second Chance",
+    "effect": "Revient à la vie avec 100% de santé. Une fois par combat.",
+    "zone": "Intérieur du Monolithe",
+    "location": "Intérieur du Monolithe (Sommet de la tour)",
+    "stats": [
+      "Santé",
+      "Chances de critique"
+    ],
+    "lumina": 40
+  },
+  {
+    "id": "soins-efficaces",
+    "wiki": "Soins efficaces",
+    "name": "Soins efficaces",
+    "english": "Effective Heal",
+    "effect": "Double tous les soin reçus.",
+    "zone": "Sirène",
+    "location": "Sirène (Arène de danse)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 30
+  },
+  {
+    "id": "soins-energisants",
+    "wiki": "Soins énergisants",
+    "name": "Soins énergisants",
+    "english": "Energising Heal",
+    "effect": "Confère également 2 PA à l'allié soigné.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "soins-partages",
+    "wiki": "Soins partagés",
+    "name": "Soins partagés",
+    "english": "Shared Care",
+    "effect": "En soin un allié, se soin également, mais deux fois moins.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "soins-protecteurs",
+    "wiki": "Soins protecteurs",
+    "name": "Soins protecteurs",
+    "english": "Protecting Heal",
+    "effect": "soin un allié lui applique également Carapace pendant 1 tour.",
+    "zone": "Ruines ésotériques",
+    "location": "Ruines ésotériquesContinent (proche de l'entrée de Vieille Lumière)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "soins-surpuissants",
+    "wiki": "Soins surpuissants",
+    "name": "Soins surpuissants",
+    "english": "Powerful Heal",
+    "effect": "soin un allié lui applique également Surpuissance pendant 1 tour.",
+    "zone": "Sanctuaire de la nuit éternelle",
+    "location": "Sanctuaire de la nuit éternelle",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "solidification",
+    "wiki": "Solidification",
+    "name": "Solidification",
+    "english": "Solidifying",
+    "effect": "+2 boucliers quand la santé du personnage tombe en dessous de 50%. Une fois par combat.",
+    "zone": "Fleuve sacré",
+    "location": "Fleuve sacré",
+    "stats": [
+      "Défense",
+      "Vitesse"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "soutien-efficace",
+    "wiki": "Soutien efficace",
+    "name": "Soutien efficace",
+    "english": "Effective Support",
+    "effect": "+2 PA en utilisant un objet.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "specialiste-des-fractures",
+    "wiki": "Spécialiste des Fractures",
+    "name": "Spécialiste des Fractures",
+    "english": "Break Specialist",
+    "effect": "Dégâts de Fracture augmentés de 50%, mais dégâts de base réduits de 20%.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (Grande place)",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 1
+  },
+  {
+    "id": "surpuissance-amelioree",
+    "wiki": "Surpuissance améliorée",
+    "name": "Surpuissance améliorée",
+    "english": "Greater Powerful",
+    "effect": "+15% à l'augmentation de dégâts conférée par Surpuissance.",
+    "zone": "Sirène",
+    "location": "Sirène (Chemin partiellement éboulé)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "surpuissance-immediate",
+    "wiki": "Surpuissance immédiate",
+    "name": "Surpuissance immédiate",
+    "english": "Auto Powerful",
+    "effect": "Applique Surpuissance pendant 3 tours au début du combat.",
+    "zone": "Cimetière flottant",
+    "location": "Cimetière flottant",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "surpuissance-prolongee",
+    "wiki": "Surpuissance prolongée",
+    "name": "Surpuissance prolongée",
+    "english": "Longer Powerful",
+    "effect": "En appliquant Surpuissance, sa durée augmente de 2.",
+    "zone": "Vieille Lumière",
+    "location": "Vieille Lumière (Entrée)",
+    "stats": [
+      "Santé",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "surpuissance-rapide",
+    "wiki": "Surpuissance rapide",
+    "name": "Surpuissance rapide",
+    "english": "Rush on Powerful",
+    "effect": "Applique également Rapidité en appliquant Surpuissance.",
+    "zone": "Tour éternelle",
+    "location": "Tour éternelle",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "survivant",
+    "wiki": "Survivant",
+    "name": "Survivant",
+    "english": "Survivor",
+    "effect": "Permet de survivre à une attaque fatale en conservant 1 PV. Une fois par combat.",
+    "zone": "Gare de Monoco",
+    "location": "Gare de Monoco",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 20
+  },
+  {
+    "id": "teinte-accelerante",
+    "wiki": "Teinte accélérante",
+    "name": "Teinte accélérante",
+    "english": "Accelerating Tint",
+    "effect": "Les teintes curatives confèrent également Rapidité.",
+    "zone": "Sanctuaire de la nuit éternelle",
+    "location": "Sanctuaire de la nuit éternelle",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "teinte-chargeante",
+    "wiki": "Teinte chargeante",
+    "name": "Teinte chargeante",
+    "english": "Charging Tint",
+    "effect": "+5% de charge Gradient en utilisant un objet.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 2
+  },
+  {
+    "id": "teinte-curative-energisante",
+    "wiki": "Teinte curative énergisante",
+    "name": "Teinte curative énergisante",
+    "english": "Healing Tint Energy",
+    "effect": "Les teintes curatives confèrent également Rapidité.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Bâtiments inondés)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 1
+  },
+  {
+    "id": "teinte-de-vie-energisante",
+    "wiki": "Teinte de vie énergisante",
+    "name": "Teinte de vie énergisante",
+    "english": "Revive Tint Energy",
+    "effect": "Les Teinte de vie confèrent également 3 PA.",
+    "zone": "Terres oubliées",
+    "location": "Terres oubliées (Pont ancien)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "teinte-preservante",
+    "wiki": "Teinte préservante",
+    "name": "Teinte préservante",
+    "english": "Shielding Tint",
+    "effect": "Les teintes curatives confèrent également 2 boucliers.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "teinte-protectrice",
+    "wiki": "Teinte protectrice",
+    "name": "Teinte protectrice",
+    "english": "Protecting Tint",
+    "effect": "Les teintes curatives conférent également Carapace.",
+    "zone": "L'Aspirante",
+    "location": "L'Aspirante (Zone embrumée)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "teinte-purificatrice",
+    "wiki": "Teinte purificatrice",
+    "name": "Teinte purificatrice",
+    "english": "Cleansing Tint",
+    "effect": "Les teintes curatives dissipent également les altérations de la cible.",
+    "zone": "Vallons fleuris",
+    "location": "Vallons fleuris (Arbre indigo)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "teinte-renforcante",
+    "wiki": "Teinte renforçante",
+    "name": "Teinte renforçante",
+    "english": "Empowering Tint",
+    "effect": "Les teintes curatives confèrent également Surpuissance.",
+    "zone": "Terres oubliées",
+    "location": "Terres oubliées (Champ de bataille)",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "teinte-temporelle",
+    "wiki": "Teinte temporelle",
+    "name": "Teinte temporelle",
+    "english": "Time Tint",
+    "effect": "Les teintes énergisantes confèrent également Rapidité.",
+    "zone": "Vieille Lumière",
+    "location": "Vieille Lumière (Rue de droite)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "tir-perforant",
+    "wiki": "Tir perforant",
+    "name": "Tir perforant",
+    "english": "Piercing Shot",
+    "effect": "Dégâts de visée libre augmentés de 25%. Les tirs en visée libre ignorent les boucliers.",
+    "zone": "Sanctuaire ancien",
+    "location": "Sanctuaire ancien (Labyrinthe du sanctuaire)",
+    "stats": [
+      "Santé",
+      "Chances de critique"
+    ],
+    "lumina": 2
+  },
+  {
+    "id": "tireur-delite",
+    "wiki": "Tireur d'élite",
+    "name": "Tireur d'élite",
+    "english": "Sniper",
+    "effect": "Chaque tour, le premier tir en visée libre inflige 200% de dégâts en plus et offre une possibilité de Fracture.",
+    "zone": "L'Aspirante",
+    "location": "L'Aspirante (Montagne)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "tirs-accelerants",
+    "wiki": "Tirs accélérants",
+    "name": "Tirs accélérants",
+    "english": "Accelerating Shots",
+    "effect": "20% de chances de gagner Rapidité sur les tirs en visée libre.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (Grande place)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "tirs-brulants",
+    "wiki": "Tirs brûlants",
+    "name": "Tirs brûlants",
+    "english": "Burning Shots",
+    "effect": "20% de chances d'appliquer Brûlure sur les tirs en visée libre.",
+    "zone": "Vallons fleuris",
+    "location": "Vallons fleuris (Camp d'expédition abandonné)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "tirs-energisants",
+    "wiki": "Tirs énergisants",
+    "name": "Tirs énergisants",
+    "english": "Energising shots",
+    "effect": "20% de chances de gagner 1 PA sur les tirs en visée libre.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (Grande place)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 10
+  },
+  {
+    "id": "tirs-fracturants",
+    "wiki": "Tirs Fracturants",
+    "name": "Tirs Fracturants",
+    "english": "Breaking Shots",
+    "effect": "Dégâts de Fracture augmentés de 50% sur les tirs en visée libre.",
+    "zone": "Falaises de Rochevague",
+    "location": "Falaises de Rochevague (Cavernes des marées)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 1
+  },
+  {
+    "id": "tirs-marquants",
+    "wiki": "Tirs marquants",
+    "name": "Tirs marquants",
+    "english": "Marking Shots",
+    "effect": "20% de chances d'appliquer Marque sur les tirs en visée libre.",
+    "zone": "Océan suspendu",
+    "location": "Océan suspendu",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "tirs-protecteurs",
+    "wiki": "Tirs protecteurs",
+    "name": "Tirs protecteurs",
+    "english": "Protecting Shots",
+    "effect": "20% de chances de gagner Carapace sur les tirs en visée libre.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "tirs-surpuissants",
+    "wiki": "Tirs surpuissants",
+    "name": "Tirs surpuissants",
+    "english": "Powerful Shots",
+    "effect": "20% de chances de gagner Surpuissance sur les tirs en visée libre.",
+    "zone": "Village des Gestrals",
+    "location": "Village Gestral",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "travail-dequipe",
+    "wiki": "Travail d'équipe",
+    "name": "Travail d'équipe",
+    "english": "Teamwork",
+    "effect": "Dégâts augmentés de 10% si tous les alliés sont encore en vie.",
+    "zone": "Moisson dorée",
+    "location": "Moisson dorée (Creux des Moissonneurs)",
+    "stats": [
+      "Santé",
+      "Défense"
+    ],
+    "lumina": 5
+  },
+  {
+    "id": "tricheur",
+    "wiki": "Tricheur",
+    "name": "Tricheur",
+    "english": "Cheater",
+    "effect": "Joue toujours deux fois de suite.",
+    "zone": "Continent",
+    "location": "Continent",
+    "stats": [
+      "Santé",
+      "Vitesse"
+    ],
+    "lumina": 40
+  },
+  {
+    "id": "visee-amelioree",
+    "wiki": "Visée améliorée",
+    "name": "Visée améliorée",
+    "english": "Augmented Aim",
+    "effect": "Dégâts de visée libre augmentés de 50%.",
+    "zone": "Village des Gestrals",
+    "location": "Village Gestral",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 3
+  },
+  {
+    "id": "vitalite-de-clea",
+    "wiki": "Vitalité de Cléa",
+    "name": "Vitalité de Cléa",
+    "english": "Clea's Life",
+    "effect": "Récupère 100% de santé au début du tour si aucun dégât n'a été subi depuis le précédent tour.",
+    "zone": "Manoir suspendu",
+    "location": "Manoir suspendu (Grande place)",
+    "stats": [
+      "Santé"
+    ],
+    "lumina": 30
+  },
+  {
+    "id": "vol-de-vie",
+    "wiki": "Vol de vie",
+    "name": "Vol de vie",
+    "english": "Attack Lifesteal",
+    "effect": "Les attaques de base rendent 15% de santé.",
+    "zone": "Sanctuaire ancien",
+    "location": "Sanctuaire ancien (Labyrinthe du sanctuaire)",
+    "stats": [
+      "Santé",
+      "Chances de critique"
+    ],
+    "lumina": 15
+  },
+  {
+    "id": "vulnerabilite-amelioree",
+    "wiki": "Vulnérabilité améliorée",
+    "name": "Vulnérabilité améliorée",
+    "english": "Greater Defenceless",
+    "effect": "+15% à l'augmentation de dégâts imposée par Vulnérabilité.",
+    "zone": "Intérieur du Monolithe",
+    "location": "Intérieur du Monolithe (Coeurs corrompu)",
+    "stats": [
+      "Vitesse",
+      "Chances de critique"
+    ],
+    "lumina": 15
+  }
+]

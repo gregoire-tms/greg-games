@@ -1,0 +1,1461 @@
+[
+  {
+    "id": "abbest",
+    "wiki": "Abbest",
+    "name": "Abbest",
+    "type": "Nevron",
+    "weaknesses": [
+      "Glace"
+    ],
+    "resistances": [
+      "Physique"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Vallons fleuris"
+    ],
+    "hp": null
+  },
+  {
+    "id": "aberration",
+    "wiki": "Aberration",
+    "name": "Aberration",
+    "type": "Nevron",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Lumière"
+    ],
+    "hp": null
+  },
+  {
+    "id": "ballet",
+    "wiki": "Ballet",
+    "name": "Ballet",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Sirène"
+    ],
+    "hp": null
+  },
+  {
+    "id": "benisseur",
+    "wiki": "Bénisseur",
+    "name": "Bénisseur",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [],
+    "hp": null
+  },
+  {
+    "id": "boucheclier",
+    "wiki": "Boucheclier",
+    "name": "Boucheclier",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu",
+      "Obscur"
+    ],
+    "resistances": [
+      "Glace"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Visages"
+    ],
+    "hp": null
+  },
+  {
+    "id": "bourgeon",
+    "wiki": "Bourgeon",
+    "name": "Bourgeon",
+    "type": "Boss",
+    "weaknesses": [
+      "Foudre"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu",
+      "Océan suspendu"
+    ],
+    "hp": null
+  },
+  {
+    "id": "braseleur",
+    "wiki": "Braseleur",
+    "name": "Braseleur",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu",
+      "Glace"
+    ],
+    "resistances": [
+      "Feu",
+      "Glace"
+    ],
+    "absorbs": [
+      "Feu",
+      "Glace"
+    ],
+    "zones": [
+      "Manoir suspendu",
+      "Cœur gelé"
+    ],
+    "hp": null
+  },
+  {
+    "id": "bruler",
+    "wiki": "Bruler",
+    "name": "Bruler",
+    "type": "Nevron",
+    "weaknesses": [
+      "Foudre"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Océan suspendu"
+    ],
+    "hp": null
+  },
+  {
+    "id": "catapult-sakapatate",
+    "wiki": "Catapult Sakapatate",
+    "name": "Catapult Sakapatate",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [
+      "Foudre"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Sanctuaire ancien",
+      "Sanctuaire de la nuit éternelle"
+    ],
+    "hp": null
+  },
+  {
+    "id": "ceramic-chevaliere",
+    "wiki": "Ceramic Chevalière",
+    "name": "Ceramic Chevalière",
+    "type": "Nevron",
+    "weaknesses": [
+      "Glace",
+      "Feu",
+      "Terre",
+      "Foudre",
+      "Obscur"
+    ],
+    "resistances": [
+      "Clair"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu",
+      "Vieille Lumière"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chalier",
+    "wiki": "Chalier",
+    "name": "Chalier",
+    "type": "Nevron",
+    "weaknesses": [
+      "Clair"
+    ],
+    "resistances": [
+      "Obscur"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Terres oubliées"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chapelier",
+    "wiki": "Chapelier",
+    "name": "Chapelier",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu",
+      "Obscur"
+    ],
+    "resistances": [
+      "Glace"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Visages"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chorale",
+    "wiki": "Chorale",
+    "name": "Chorale",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Sirène"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chromatic-abbest",
+    "wiki": "Chromatic Abbest",
+    "name": "Chromatic Abbest",
+    "type": "Boss optionnel",
+    "weaknesses": [
+      "Clair",
+      "Obscur"
+    ],
+    "resistances": [
+      "Physique"
+    ],
+    "absorbs": [],
+    "zones": [],
+    "hp": null
+  },
+  {
+    "id": "chromatic-ballet",
+    "wiki": "Chromatic Ballet",
+    "name": "Chromatic Ballet",
+    "type": "Boss optionnel",
+    "weaknesses": [],
+    "resistances": [
+      "Clair"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Feuilles Ambrées"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chromatic-clair-obscur",
+    "wiki": "Chromatic Clair Obscur",
+    "name": "Chromatic Clair Obscur",
+    "type": "Boss",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Monolithe"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chromatic-demineur",
+    "wiki": "Chromatic Démineur",
+    "name": "Chromatic Démineur",
+    "type": "Boss optionnel",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [],
+    "hp": null
+  },
+  {
+    "id": "chromatic-echassier",
+    "wiki": "Chromatic Échassier",
+    "name": "Chromatic Échassier",
+    "type": "Boss optionnel",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Lumière"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chromatic-gault",
+    "wiki": "Chromatic Gault",
+    "name": "Chromatic Gault",
+    "type": "Boss optionnel",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [
+      "Clair",
+      "Terre"
+    ],
+    "absorbs": [
+      "Terre"
+    ],
+    "zones": [
+      "Falaises de Rochevague"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chromatic-glissando",
+    "wiki": "Chromatic Glissando",
+    "name": "Chromatic Glissando",
+    "type": "Boss optionnel",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [],
+    "hp": null
+  },
+  {
+    "id": "chromatic-hexga",
+    "wiki": "Chromatic Hexga",
+    "name": "Chromatic Hexga",
+    "type": "Boss optionnel",
+    "weaknesses": [
+      "Glace"
+    ],
+    "resistances": [
+      "Feu"
+    ],
+    "absorbs": [],
+    "zones": [],
+    "hp": null
+  },
+  {
+    "id": "chromatic-jar",
+    "wiki": "Chromatic Jar",
+    "name": "Chromatic Jar",
+    "type": "Boss",
+    "weaknesses": [],
+    "resistances": [
+      "Physique"
+    ],
+    "absorbs": [],
+    "zones": [],
+    "hp": null
+  },
+  {
+    "id": "chromatic-lancelier",
+    "wiki": "Chromatic Lancelier",
+    "name": "Chromatic Lancelier",
+    "type": "Boss optionnel",
+    "weaknesses": [
+      "Glace"
+    ],
+    "resistances": [
+      "Terre"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Vallons fleuris"
+    ],
+    "hp": 2285
+  },
+  {
+    "id": "chromatic-luster",
+    "wiki": "Chromatic Luster",
+    "name": "Chromatic Luster",
+    "type": "Boss optionnel",
+    "weaknesses": [],
+    "resistances": [
+      "Feu"
+    ],
+    "absorbs": [
+      "Feu"
+    ],
+    "zones": [
+      "Terres oubliées"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chromatic-orphelin",
+    "wiki": "Chromatic Orphelin",
+    "name": "Chromatic Orphelin",
+    "type": "Boss optionnel",
+    "weaknesses": [
+      "Terre"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Moisson dorée"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chromatic-petank",
+    "wiki": "Chromatic Pétank",
+    "name": "Chromatic Pétank",
+    "type": "Boss",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [],
+    "hp": null
+  },
+  {
+    "id": "chromatic-ramasseur",
+    "wiki": "Chromatic Ramasseur",
+    "name": "Chromatic Ramasseur",
+    "type": "Boss",
+    "weaknesses": [
+      "Clair"
+    ],
+    "resistances": [
+      "Obscur"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Visages"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chromatic-reaper-cultist",
+    "wiki": "Chromatic Reaper Cultist",
+    "name": "Chromatic Reaper Cultist",
+    "type": "Boss optionnel",
+    "weaknesses": [
+      "Obscur"
+    ],
+    "resistances": [
+      "Clair"
+    ],
+    "absorbs": [],
+    "zones": [],
+    "hp": null
+  },
+  {
+    "id": "chromatic-troubadour",
+    "wiki": "Chromatic Troubadour",
+    "name": "Chromatic Troubadour",
+    "type": "Boss optionnel",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Océan suspendu"
+    ],
+    "hp": null
+  },
+  {
+    "id": "chromatic-veilleur",
+    "wiki": "Chromatic Veilleur",
+    "name": "Chromatic Veilleur",
+    "type": "Boss optionnel",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Cœur gelé"
+    ],
+    "hp": null
+  },
+  {
+    "id": "clair",
+    "wiki": "Clair",
+    "name": "Clair",
+    "type": "Nevron",
+    "weaknesses": [
+      "Obscur"
+    ],
+    "resistances": [
+      "Clair"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Bois pourpres"
+    ],
+    "hp": null
+  },
+  {
+    "id": "clair-obscur",
+    "wiki": "Clair Obscur",
+    "name": "Clair Obscur",
+    "type": "Boss",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Monolithe"
+    ],
+    "hp": null
+  },
+  {
+    "id": "contorsionniste",
+    "wiki": "Contorsionniste",
+    "name": "Contorsionniste",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu",
+      "Obscur"
+    ],
+    "resistances": [
+      "Glace"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Lumière",
+      "Visages"
+    ],
+    "hp": null
+  },
+  {
+    "id": "creation",
+    "wiki": "Création",
+    "name": "Création",
+    "type": "Boss optionnel",
+    "weaknesses": [],
+    "resistances": [
+      "Clair"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Lumière"
+    ],
+    "hp": null
+  },
+  {
+    "id": "cruler",
+    "wiki": "Cruler",
+    "name": "Cruler",
+    "type": "Nevron",
+    "weaknesses": [
+      "Foudre"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu",
+      "Océan suspendu"
+    ],
+    "hp": null
+  },
+  {
+    "id": "danseuse",
+    "wiki": "Danseuse",
+    "name": "Danseuse",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu",
+      "Glace"
+    ],
+    "resistances": [
+      "Feu",
+      "Glace"
+    ],
+    "absorbs": [
+      "Feu",
+      "Glace"
+    ],
+    "zones": [
+      "Manoir suspendu",
+      "Cœur gelé"
+    ],
+    "hp": null
+  },
+  {
+    "id": "danseuse-teacher",
+    "wiki": "Danseuse Teacher",
+    "name": "Danseuse Teacher",
+    "type": "Nevron",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Cœur gelé"
+    ],
+    "hp": null
+  },
+  {
+    "id": "demineur",
+    "wiki": "Démineur",
+    "name": "Démineur",
+    "type": "Nevron",
+    "weaknesses": [
+      "Foudre"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Océan suspendu"
+    ],
+    "hp": null
+  },
+  {
+    "id": "dualliste",
+    "wiki": "Dualliste",
+    "name": "Dualliste",
+    "type": "Boss",
+    "weaknesses": [
+      "Clair"
+    ],
+    "resistances": [
+      "Obscur",
+      "Feu"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu",
+      "Terres oubliées"
+    ],
+    "hp": null
+  },
+  {
+    "id": "echassier",
+    "wiki": "Échassier",
+    "name": "Échassier",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Lumière",
+      "L'Aspirante",
+      "Tour éternelle"
+    ],
+    "hp": null
+  },
+  {
+    "id": "eveque",
+    "wiki": "Évêque",
+    "name": "Évêque",
+    "type": "Boss",
+    "weaknesses": [
+      "Glace"
+    ],
+    "resistances": [
+      "Terre"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Vallons fleuris"
+    ],
+    "hp": null
+  },
+  {
+    "id": "gargant",
+    "wiki": "Gargant",
+    "name": "Gargant",
+    "type": "Boss",
+    "weaknesses": [
+      "Feu",
+      "Glace"
+    ],
+    "resistances": [
+      "Feu",
+      "Glace"
+    ],
+    "absorbs": [
+      "Feu",
+      "Glace"
+    ],
+    "zones": [
+      "Manoir suspendu",
+      "Cœur gelé"
+    ],
+    "hp": null
+  },
+  {
+    "id": "gault",
+    "wiki": "Gault",
+    "name": "Gault",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu",
+      "Glace"
+    ],
+    "resistances": [
+      "Foudre",
+      "Terre"
+    ],
+    "absorbs": [
+      "Terre"
+    ],
+    "zones": [
+      "Feuilles Ambrées",
+      "Moisson dorée"
+    ],
+    "hp": null
+  },
+  {
+    "id": "giant-sapling",
+    "wiki": "Giant Sapling",
+    "name": "Giant Sapling",
+    "type": "Boss",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [],
+    "hp": null
+  },
+  {
+    "id": "glaise",
+    "wiki": "Glaise",
+    "name": "Glaise",
+    "type": "Boss optionnel",
+    "weaknesses": [
+      "Feu",
+      "Glace"
+    ],
+    "resistances": [
+      "Foudre",
+      "Terre"
+    ],
+    "absorbs": [
+      "Terre"
+    ],
+    "zones": [
+      "Feuilles Ambrées",
+      "Moisson dorée"
+    ],
+    "hp": null
+  },
+  {
+    "id": "glissando",
+    "wiki": "Glissando",
+    "name": "Glissando",
+    "type": "Boss",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Sirène"
+    ],
+    "hp": null
+  },
+  {
+    "id": "goblu",
+    "wiki": "Goblu",
+    "name": "Goblu",
+    "type": "Boss",
+    "weaknesses": [
+      "Foudre"
+    ],
+    "resistances": [
+      "Glace"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu",
+      "Océan suspendu"
+    ],
+    "hp": null
+  },
+  {
+    "id": "gold-chevaliere",
+    "wiki": "Gold Chevalière",
+    "name": "Gold Chevalière",
+    "type": "Boss",
+    "weaknesses": [
+      "Clair"
+    ],
+    "resistances": [
+      "Glace",
+      "Feu"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Bois pourpres",
+      "Vieille Lumière",
+      "Falaises de Rochevague"
+    ],
+    "hp": null
+  },
+  {
+    "id": "greatsword-cultist",
+    "wiki": "Greatsword Cultist",
+    "name": "Greatsword Cultist",
+    "type": "Nevron",
+    "weaknesses": [
+      "Obscur"
+    ],
+    "resistances": [
+      "Clair"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu",
+      "Falaises de Rochevague"
+    ],
+    "hp": null
+  },
+  {
+    "id": "grosse-tete",
+    "wiki": "Grosse Tête",
+    "name": "Grosse Tête",
+    "type": "Boss",
+    "weaknesses": [
+      "Obscur"
+    ],
+    "resistances": [
+      "Feu",
+      "Clair"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu"
+    ],
+    "hp": null
+  },
+  {
+    "id": "hexga",
+    "wiki": "Hexga",
+    "name": "Hexga",
+    "type": "Nevron",
+    "weaknesses": [
+      "Glace"
+    ],
+    "resistances": [
+      "Feu"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu",
+      "Falaises de Rochevague"
+    ],
+    "hp": null
+  },
+  {
+    "id": "jar",
+    "wiki": "Jar",
+    "name": "Jar",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [
+      "Physique",
+      "Terre"
+    ],
+    "absorbs": [
+      "Terre"
+    ],
+    "zones": [
+      "Manoir suspendu",
+      "Moisson dorée"
+    ],
+    "hp": null
+  },
+  {
+    "id": "lampmaster",
+    "wiki": "Lampmaster",
+    "name": "Lampmaster",
+    "type": "Boss",
+    "weaknesses": [],
+    "resistances": [
+      "Clair"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu",
+      "Falaises de Rochevague"
+    ],
+    "hp": null
+  },
+  {
+    "id": "lancelier",
+    "wiki": "Lancelier",
+    "name": "Lancelier",
+    "type": "Nevron",
+    "weaknesses": [
+      "Glace"
+    ],
+    "resistances": [
+      "Terre"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Vallons fleuris"
+    ],
+    "hp": 186
+  },
+  {
+    "id": "lumiere-citizen",
+    "wiki": "Lumière Citizen",
+    "name": "Lumière Citizen",
+    "type": "Nevron",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Lumière"
+    ],
+    "hp": null
+  },
+  {
+    "id": "luster",
+    "wiki": "Luster",
+    "name": "Luster",
+    "type": "Nevron",
+    "weaknesses": [
+      "Foudre"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Océan suspendu"
+    ],
+    "hp": null
+  },
+  {
+    "id": "mask-keeper",
+    "wiki": "Mask Keeper",
+    "name": "Mask Keeper",
+    "type": "Boss",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Visages"
+    ],
+    "hp": null
+  },
+  {
+    "id": "mime",
+    "wiki": "Mime",
+    "name": "Mime",
+    "type": "Boss optionnel",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Sanctuaire ancien",
+      "Nid d'Esquie",
+      "Manoir suspendu",
+      "Océan suspendu",
+      "Cœur gelé",
+      "Lumière",
+      "Vallons fleuris",
+      "Moisson dorée"
+    ],
+    "hp": null
+  },
+  {
+    "id": "moissonneuse",
+    "wiki": "Moissonneuse",
+    "name": "Moissonneuse",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu",
+      "Obscur"
+    ],
+    "resistances": [
+      "Glace"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Lumière",
+      "Visages"
+    ],
+    "hp": null
+  },
+  {
+    "id": "noir",
+    "wiki": "Noir",
+    "name": "Noir",
+    "type": "Nevron",
+    "weaknesses": [
+      "Clair"
+    ],
+    "resistances": [
+      "Obscur"
+    ],
+    "absorbs": [
+      "Obscur"
+    ],
+    "zones": [
+      "Rives obscures"
+    ],
+    "hp": null
+  },
+  {
+    "id": "obscur",
+    "wiki": "Obscur",
+    "name": "Obscur",
+    "type": "Nevron",
+    "weaknesses": [
+      "Clair"
+    ],
+    "resistances": [
+      "Obscur"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Bois pourpres"
+    ],
+    "hp": null
+  },
+  {
+    "id": "orphelin",
+    "wiki": "Orphelin",
+    "name": "Orphelin",
+    "type": "Nevron",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Lumière"
+    ],
+    "hp": null
+  },
+  {
+    "id": "pelerin",
+    "wiki": "Pèlerin",
+    "name": "Pèlerin",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu",
+      "Glace"
+    ],
+    "resistances": [
+      "Feu",
+      "Glace"
+    ],
+    "absorbs": [
+      "Feu",
+      "Glace"
+    ],
+    "zones": [
+      "Manoir suspendu",
+      "Cœur gelé",
+      "Gare de Monoco"
+    ],
+    "hp": null
+  },
+  {
+    "id": "petank",
+    "wiki": "Pétank",
+    "name": "Pétank",
+    "type": "Nevron",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Sanctuaire ancien",
+      "Sanctuaire de la nuit éternelle",
+      "Nid d'Esquie",
+      "Manoir suspendu",
+      "Terres oubliées",
+      "Sirène",
+      "Falaises de Rochevague"
+    ],
+    "hp": null
+  },
+  {
+    "id": "portier",
+    "wiki": "Portier",
+    "name": "Portier",
+    "type": "Nevron",
+    "weaknesses": [
+      "Glace"
+    ],
+    "resistances": [
+      "Terre"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Vallons fleuris"
+    ],
+    "hp": 558
+  },
+  {
+    "id": "potier",
+    "wiki": "Potier",
+    "name": "Potier",
+    "type": "Nevron",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Moisson dorée"
+    ],
+    "hp": null
+  },
+  {
+    "id": "ramasseur",
+    "wiki": "Ramasseur",
+    "name": "Ramasseur",
+    "type": "Nevron",
+    "weaknesses": [
+      "Clair"
+    ],
+    "resistances": [
+      "Obscur"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu",
+      "Terres oubliées"
+    ],
+    "hp": null
+  },
+  {
+    "id": "ranger-sakapatate",
+    "wiki": "Ranger Sakapatate",
+    "name": "Ranger Sakapatate",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [
+      "Foudre"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Sanctuaire ancien",
+      "Sanctuaire de la nuit éternelle"
+    ],
+    "hp": null
+  },
+  {
+    "id": "reacher",
+    "wiki": "Reacher",
+    "name": "Reacher",
+    "type": "Boss",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "L'Aspirante"
+    ],
+    "hp": null
+  },
+  {
+    "id": "reaper-cultist",
+    "wiki": "Reaper Cultist",
+    "name": "Reaper Cultist",
+    "type": "Nevron",
+    "weaknesses": [
+      "Obscur"
+    ],
+    "resistances": [
+      "Clair"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu",
+      "Falaises de Rochevague"
+    ],
+    "hp": null
+  },
+  {
+    "id": "robust-sakapatate",
+    "wiki": "Robust Sakapatate",
+    "name": "Robust Sakapatate",
+    "type": "Nevron",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [
+      "Foudre"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Sanctuaire ancien",
+      "Sanctuaire de la nuit éternelle"
+    ],
+    "hp": null
+  },
+  {
+    "id": "rocher",
+    "wiki": "Rocher",
+    "name": "Rocher",
+    "type": "Nevron",
+    "weaknesses": [
+      "Glace"
+    ],
+    "resistances": [
+      "Feu"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Falaises de Rochevague"
+    ],
+    "hp": null
+  },
+  {
+    "id": "sapling",
+    "wiki": "Sapling",
+    "name": "Sapling",
+    "type": "Nevron",
+    "weaknesses": [
+      "Clair"
+    ],
+    "resistances": [
+      "Foudre",
+      "Feu",
+      "Glace",
+      "Obscur"
+    ],
+    "absorbs": [
+      "Obscur"
+    ],
+    "zones": [
+      "Feuilles Ambrées"
+    ],
+    "hp": null
+  },
+  {
+    "id": "scavenger",
+    "wiki": "Scavenger",
+    "name": "Scavenger",
+    "type": "Boss",
+    "weaknesses": [
+      "Clair"
+    ],
+    "resistances": [
+      "Feu",
+      "Glace",
+      "Foudre",
+      "Obscur"
+    ],
+    "absorbs": [
+      "Obscur"
+    ],
+    "zones": [
+      "Feuilles Ambrées"
+    ],
+    "hp": null
+  },
+  {
+    "id": "serpenphare",
+    "wiki": "Serpenphare",
+    "name": "Serpenphare",
+    "type": "Boss optionnel",
+    "weaknesses": [
+      "Foudre"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Continent"
+    ],
+    "hp": null
+  },
+  {
+    "id": "sirene",
+    "wiki": "Sirène",
+    "name": "Sirène",
+    "type": "Boss",
+    "weaknesses": [
+      "Obscur",
+      "Glace"
+    ],
+    "resistances": [
+      "Terre",
+      "Clair"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Sirène"
+    ],
+    "hp": null
+  },
+  {
+    "id": "sprong",
+    "wiki": "Sprong",
+    "name": "Sprong",
+    "type": "Boss optionnel",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Continent",
+      "Cimetière Tranchant"
+    ],
+    "hp": null
+  },
+  {
+    "id": "stalact",
+    "wiki": "Stalact",
+    "name": "Stalact",
+    "type": "Nevron",
+    "weaknesses": [],
+    "resistances": [
+      "Feu",
+      "Glace"
+    ],
+    "absorbs": [
+      "Feu",
+      "Glace"
+    ],
+    "zones": [
+      "Cœur gelé",
+      "Gare de Monoco"
+    ],
+    "hp": null
+  },
+  {
+    "id": "steel-chevaliere",
+    "wiki": "Steel Chevalière",
+    "name": "Steel Chevalière",
+    "type": "Nevron",
+    "weaknesses": [
+      "Physique"
+    ],
+    "resistances": [
+      "Clair"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Manoir suspendu",
+      "Vieille Lumière"
+    ],
+    "hp": null
+  },
+  {
+    "id": "the-paintress",
+    "wiki": "The Paintress",
+    "name": "The Paintress",
+    "type": "Boss",
+    "weaknesses": [],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Monolithe"
+    ],
+    "hp": null
+  },
+  {
+    "id": "thunder-eveque",
+    "wiki": "Thunder Évêque",
+    "name": "Thunder Évêque",
+    "type": "Boss",
+    "weaknesses": [
+      "Terre"
+    ],
+    "resistances": [
+      "Glace",
+      "Foudre"
+    ],
+    "absorbs": [
+      "Foudre"
+    ],
+    "zones": [],
+    "hp": null
+  },
+  {
+    "id": "tisseur",
+    "wiki": "Tisseur",
+    "name": "Tisseur",
+    "type": "Boss optionnel",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Sirène"
+    ],
+    "hp": null
+  },
+  {
+    "id": "troubadour",
+    "wiki": "Troubadour",
+    "name": "Troubadour",
+    "type": "Nevron",
+    "weaknesses": [
+      "Clair"
+    ],
+    "resistances": [
+      "Obscur"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Terres oubliées"
+    ],
+    "hp": null
+  },
+  {
+    "id": "ultimate-sakapatate",
+    "wiki": "Ultimate Sakapatate",
+    "name": "Ultimate Sakapatate",
+    "type": "Boss",
+    "weaknesses": [
+      "Feu"
+    ],
+    "resistances": [
+      "Foudre"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Sanctuaire ancien",
+      "Sanctuaire de la nuit éternelle"
+    ],
+    "hp": null
+  },
+  {
+    "id": "veilleur",
+    "wiki": "Veilleur",
+    "name": "Veilleur",
+    "type": "Nevron",
+    "weaknesses": [
+      "Clair"
+    ],
+    "resistances": [
+      "Obscur"
+    ],
+    "absorbs": [],
+    "zones": [
+      "L'Aspirante"
+    ],
+    "hp": null
+  },
+  {
+    "id": "visages",
+    "wiki": "Visages",
+    "name": "Visages",
+    "type": "Boss",
+    "weaknesses": [
+      "Feu",
+      "Obscur"
+    ],
+    "resistances": [
+      "Glace"
+    ],
+    "absorbs": [],
+    "zones": [
+      "Visages"
+    ],
+    "hp": null
+  },
+  {
+    "id": "volester",
+    "wiki": "Volester",
+    "name": "Volester",
+    "type": "Nevron",
+    "weaknesses": [
+      "Glace"
+    ],
+    "resistances": [],
+    "absorbs": [],
+    "zones": [
+      "Vallons fleuris"
+    ],
+    "hp": 52
+  }
+]
