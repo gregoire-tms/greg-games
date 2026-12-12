@@ -39,6 +39,7 @@ export function useSeries<I extends { id: string }, A>({
   count,
   score,
   group,
+  initialTab = "daily",
 }: {
   /** « univers:mode » : tirage du défi du jour et clés de sauvegarde. */
   salt: string;
@@ -49,12 +50,14 @@ export function useSeries<I extends { id: string }, A>({
   score: (item: I, answer: A) => number;
   /** Si donné : des parties variées, avec peu d'éléments du même groupe (type de question…). */
   group?: (item: I) => string;
+  /** Onglet affiché au départ (pour le garder quand on change de variante). */
+  initialTab?: Tab;
 }) {
   const dailyKey = `gg:${salt}:daily`;
   const statsKey = `gg:${salt}:stats`;
   const byId = useMemo(() => new Map(items.map((i) => [i.id, i])), [items]);
 
-  const [tab, setTab] = useState<Tab>("daily");
+  const [tab, setTab] = useState<Tab>(initialTab);
   const [dayKey] = useState(() => getDayKey());
   const [daily, setDaily] = useState<DailySeries<A>>(() => {
     const saved = loadJSON<DailySeries<A> | null>(dailyKey, null);

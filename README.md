@@ -67,13 +67,14 @@ npm run wiki:hollow-knight -- --force  # retélécharge toutes les images
 
 **Mode hardcore** : le script range chaque personnage en « connu » ou « hardcore » (champ `hardcore` de `wiki.json`, avec la raison). Tous les boss et les PNJ marchands, voyageurs, de quête et maîtres du clou sont en mode normal ; les PNJ « divers », les pèlerins, les personnages génériques ou anonymes et ceux du mode Âme d'acier sont réservés au mode hardcore. Pour corriger un classement : `hardcore: false` (ou `true`) dans `overrides.ts`. Chaque mode a son propre défi du jour et ses propres stats.
 
-**Mode Carte** (Hallownest) : sur le wiki, beaucoup de pages montrent une capture d'écran d'un endroit et un extrait de la carte du jeu où il est entouré en rouge. Un second script reconstitue la carte complète sans les cercles, retrouve chaque extrait sur la carte (corrélation d'images avec `sharp`, voir `scripts/lib/maplocate.ts`) et en déduit la position de chaque capture.
+**Mode Carte** (Hallownest et Pharloom) : sur le wiki, beaucoup de pages montrent une capture d'écran d'un endroit et un extrait de la carte du jeu où il est entouré en rouge. Un second script prend la carte complète sans les cercles (Hallownest : reconstituée à partir des cartes entières ; Pharloom : la carte propre du wiki), retrouve chaque extrait sur la carte (corrélation d'images avec `sharp`, voir `scripts/lib/maplocate.ts`) et en déduit la position de chaque capture. On joue sur la carte de Hollow Knight, celle de Silksong, ou les deux mélangées (il faut alors aussi choisir la bonne carte). Chaque lieu a un temps limité (60 secondes, voir `ROUND_SECONDS` dans `src/modes/carte/score.ts`) : à la fin, le repère posé est validé tout seul.
 
 ```bash
-npm run carte:hollow-knight   # met à jour carte.json + les images de public/universes/hollow-knight/carte/
+npm run carte:hollow-knight               # les deux cartes : carte.json, carte-silksong.json + les images de public/universes/hollow-knight/
+npm run carte:hollow-knight -- --game ss  # seulement Pharloom (hk : seulement Hallownest)
 ```
 
-- `src/universes/hollow-knight/carte.json` : généré par le script, ne pas modifier à la main.
+- `src/universes/hollow-knight/carte.json` et `carte-silksong.json` : générés par le script, ne pas modifier à la main.
 - `src/universes/hollow-knight/carte.ts` : les captures à écarter (mal placées, trop difficiles…).
 - Les téléchargements et les positions calculées sont en cache dans `node_modules/.cache/` : relancer le script est rapide.
 
@@ -168,10 +169,10 @@ npm run wiki:clair-obscur -- --offline  # sans réseau, à partir du cache
 - [x] Mode Zoom (Hollow Knight & Silksong)
 - [x] Clash Royale : Classique, Description, Quiz, Zoom (valide que les modes sont vraiment génériques)
 - [x] Mode Carte (Hallownest)
+- [x] Pharloom dans le mode Carte, au choix avec Hallownest ou mélangés, et un temps limité par lieu
 - [x] Mode Citation (répliques du wiki français)
 - [x] Mode Quiz (questions fabriquées à partir des données + culture générale)
 - [x] Répliques de Silksong dans le mode Citation (celles du wiki français)
-- [ ] Pharloom dans le mode Carte : hollowknight.wiki a maintenant une carte propre (« Silksong Full Map Clean.png ») et plus de 600 paires capture / extrait « Mapshot SS » ; il reste à généraliser `scripts/hollow-knight-carte.ts` et le mode Carte à plusieurs cartes
 - [x] Harry Potter : Classique, Description, Quiz
 - [x] Game of Thrones : Classique, Description, Quiz, Citation
 - [x] MCU : Classique, Description, Quiz

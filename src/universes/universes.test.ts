@@ -97,20 +97,28 @@ describe("univers", () => {
 
     const carte = universe.carte;
     if (carte) {
-      it(`${universe.name} : le mode Carte a assez de lieux, des ids uniques, tous sur la carte`, () => {
-        const ids = carte.places.map((p) => p.id);
+      it(`${universe.name} : le mode Carte a des cartes et des lieux aux ids uniques (même d'une carte à l'autre)`, () => {
+        expect(carte.maps.length).toBeGreaterThan(0);
+        const mapIds = carte.maps.map((m) => m.id);
+        expect(new Set(mapIds).size).toBe(mapIds.length);
+        expect(mapIds).not.toContain("mix");
+        const ids = carte.maps.flatMap((m) => m.places.map((p) => p.id));
         expect(new Set(ids).size).toBe(ids.length);
-        expect(carte.places.length).toBeGreaterThanOrEqual(50);
-        const { width, height } = carte.map;
-        const outside = carte.places.filter((p) => !(p.x >= 0 && p.x <= width && p.y >= 0 && p.y <= height));
-        expect(outside.map((p) => p.id)).toEqual([]);
       });
 
-      it(`${universe.name} : la carte et chaque capture existent dans public/ sans dévoiler la réponse`, () => {
-        const files = [carte.map.src, ...carte.places.map((p) => p.picture)];
-        expect(files.filter((f) => !existsSync(join(process.cwd(), "public", f)))).toEqual([]);
-        expect(carte.places.filter((p) => p.picture.includes(p.id)).map((p) => p.id)).toEqual([]);
-      });
+      for (const map of carte.maps) {
+        it(`${universe.name} : la carte ${map.name} a assez de lieux, tous sur la carte`, () => {
+          expect(map.places.length).toBeGreaterThanOrEqual(50);
+          const outside = map.places.filter((p) => !(p.x >= 0 && p.x <= map.width && p.y >= 0 && p.y <= map.height));
+          expect(outside.map((p) => p.id)).toEqual([]);
+        });
+
+        it(`${universe.name} : la carte ${map.name} et chaque capture existent dans public/ sans dévoiler la réponse`, () => {
+          const files = [map.src, ...map.places.map((p) => p.picture)];
+          expect(files.filter((f) => !existsSync(join(process.cwd(), "public", f)))).toEqual([]);
+          expect(map.places.filter((p) => p.picture.includes(p.id)).map((p) => p.id)).toEqual([]);
+        });
+      }
     }
   }
 });

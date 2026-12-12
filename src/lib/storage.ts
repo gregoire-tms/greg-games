@@ -13,6 +13,15 @@ export function loadJSON<T>(key: string, fallback: T): T {
   }
 }
 
+/** Les clés sauvegardées qui commencent par `prefix`. */
+export function storageKeys(prefix: string): string[] {
+  try {
+    return Object.keys(window.localStorage).filter((key) => key.startsWith(prefix));
+  } catch {
+    return [];
+  }
+}
+
 export function saveJSON(key: string, value: unknown): void {
   try {
     window.localStorage.setItem(key, JSON.stringify(value));

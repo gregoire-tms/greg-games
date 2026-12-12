@@ -1,18 +1,22 @@
 /**
- * Importe les lieux du mode Carte de Hollow Knight depuis hollowknight.wiki.
+ * Importe les lieux du mode Carte de Hollow Knight (Hallownest) et de Silksong
+ * (Pharloom) depuis hollowknight.wiki.
  *
- *   npm run carte:hollow-knight
+ *   npm run carte:hollow-knight                  # les deux cartes
+ *   npm run carte:hollow-knight -- --game ss     # seulement Pharloom (hk : Hallownest)
  *
  * Sur le wiki, beaucoup de pages (objets, ennemis, PNJ…) montrent une capture
  * d'écran d'un endroit et un extrait de la carte du jeu où cet endroit est
- * entouré en rouge (les fichiers « Mapshot HK … »). Le script :
- *   1. reconstitue la carte complète sans cercles (médiane des cartes entières) ;
+ * entouré en rouge (les fichiers « Mapshot HK … » et « Mapshot SS … »). Le
+ * script :
+ *   1. prend la carte complète sans cercles (Hallownest : médiane des cartes
+ *      entières ; Pharloom : la carte propre du wiki) ;
  *   2. associe chaque capture à son extrait de carte (même nom de fichier, ou
  *      même ligne d'un tableau) ;
  *   3. retrouve l'extrait sur la carte complète, puis le cercle dedans : c'est
  *      la position de la capture ;
- *   4. écrit src/universes/hollow-knight/carte.json et, dans
- *      public/universes/hollow-knight/carte/, la carte et les captures (noms
+ *   4. écrit le JSON du jeu dans src/universes/hollow-knight/ et, dans
+ *      public/universes/hollow-knight/, la carte et les captures (noms
  *      illisibles : ils ne dévoilent pas la réponse).
  *
  * Les téléchargements et les positions calculées sont gardés en cache dans
@@ -23,21 +27,53 @@ import { existsSync } from "node:fs";
 import { mkdir, readdir, readFile, unlink, writeFile } from "node:fs/promises";
 import { extname, join } from "node:path";
 import sharp from "sharp";
-import { call, fetchBytes, type Wiki } from "./lib/mediawiki";
+import { call, fetchBytes, imageUrls, type Wiki } from "./lib/mediawiki";
 import { cleanMap, indexMap, locate, redMarks, type Mark, type Placement } from "./lib/maplocate";
 
 const WIKI: Wiki = { api: "https://hollowknight.wiki/mw/api.php" };
-const OUT_JSON = "src/universes/hollow-knight/carte.json";
-const IMG_DIR = "public/universes/hollow-knight/carte";
-const IMG_URL = "/universes/hollow-knight/carte";
 const CACHE = "node_modules/.cache/greg-games/hollow-knight-carte";
 
 /** En dessous, l'extrait n'a sans doute pas été retrouvé sur la carte. */
 const MIN_SCORE = 0.45;
 /** Taille des captures exportées. */
 const SHOT_WIDTH = 1280;
-/** Largeur de la carte exportée (l'originale fait 4498 pixels). */
-const MAP_WIDTH = 4498;
+
+interface Game {
+  key: "hk" | "ss";
+  /** Préfixe des fichiers du wiki : « Screenshot HK … », « Mapshot SS … ». */
+  prefix: string;
+  /** Préfixe des identifiants des lieux (pour que les deux jeux ne se mélangent pas). */
+  idPrefix: string;
+  json: string;
+  imgDir: string;
+  imgUrl: string;
+  mapName: string;
+  /** Carte complète : médiane des cartes entières de cette largeur, ou un fichier propre du wiki. */
+  clean: { medianWidth: number } | { file: string };
+}
+
+const GAMES: Game[] = [
+  {
+    key: "hk",
+    prefix: "HK",
+    idPrefix: "",
+    json: "src/universes/hollow-knight/carte.json",
+    imgDir: "public/universes/hollow-knight/carte",
+    imgUrl: "/universes/hollow-knight/carte",
+    mapName: "hallownest.webp",
+    clean: { medianWidth: 4498 },
+  },
+  {
+    key: "ss",
+    prefix: "SS",
+    idPrefix: "ss-",
+    json: "src/universes/hollow-knight/carte-silksong.json",
+    imgDir: "public/universes/hollow-knight/carte-silksong",
+    imgUrl: "/universes/hollow-knight/carte-silksong",
+    mapName: "pharloom.webp",
+    clean: { file: "Silksong Full Map Clean.png" },
+  },
+];
 
 interface WikiFile {
   name: string;
@@ -68,6 +104,12 @@ export interface CartePlace {
   file: string;
 }
 
+interface RawMap {
+  data: Buffer;
+  width: number;
+  height: number;
+}
+
 async function allImages(prefix: string): Promise<WikiFile[]> {
   const out: WikiFile[] = [];
   let cont: Record<string, string> = {};
@@ -80,26 +122,13 @@ async function allImages(prefix: string): Promise<WikiFile[]> {
 }
 
 const norm = (file: string) => file.replace(/_/g, " ").trim();
-const suffix = (file: string) =>
-  norm(file)
-    .replace(/^(Screenshot|Mapshot) HK /i, "")
-    .replace(/\.\w+$/, "")
-    .toLowerCase();
-
-/** Identifiant stable d'un lieu, tiré du nom de la capture : « whispering-root-02 ». */
-const idOf = (shot: string) =>
-  suffix(shot)
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
 
 /**
- * Le point tombe-t-il dans une salle ? Les salles sont remplies de gris, le
+ * Le point tombe-t-il dans une salle ? Les salles sont remplies de couleur, le
  * fond de la carte est noir : un cercle dans le noir veut dire que l'extrait a
  * été mal retrouvé.
  */
-function inRoom(map: { data: Buffer; width: number; height: number }, x: number, y: number, r = 8): boolean {
+function inRoom(map: RawMap, x: number, y: number, r = 8): boolean {
   let lit = 0;
   let total = 0;
   for (let j = Math.max(0, y - r); j <= Math.min(map.height - 1, y + r); j++) {
@@ -121,8 +150,21 @@ async function cached(file: WikiFile): Promise<Buffer> {
   return bytes;
 }
 
+/** Une capture en largeur `SHOT_WIDTH` (miniature du wiki : bien plus légère que l'original). */
+async function shotBytes(file: WikiFile, thumbs: Map<string, string>): Promise<Buffer> {
+  if (file.width <= SHOT_WIDTH) return cached(file);
+  const path = join(CACHE, "shots", `${file.sha1}-${SHOT_WIDTH}${extname(file.name)}`);
+  if (existsSync(path)) return readFile(path);
+  const url = thumbs.get(norm(file.name));
+  if (!url) return cached(file);
+  const bytes = await fetchBytes(url);
+  await mkdir(join(CACHE, "shots"), { recursive: true });
+  await writeFile(path, bytes);
+  return bytes;
+}
+
 /** Les lignes de tableau qui ont exactement une capture et un extrait de carte. */
-async function tablePairs(mapshots: readonly WikiFile[]): Promise<Pair[]> {
+async function tablePairs(game: Game, mapshots: readonly WikiFile[]): Promise<Pair[]> {
   const titles = new Set<string>();
   for (let i = 0; i < mapshots.length; i += 50) {
     let cont: Record<string, string> = {};
@@ -142,6 +184,8 @@ async function tablePairs(mapshots: readonly WikiFile[]): Promise<Pair[]> {
       cont = json.continue ?? {};
     } while (Object.keys(cont).length > 0);
   }
+  const shotRe = new RegExp(`(Screenshot[ _]${game.prefix}[^|\\]=\\n]+?\\.(?:png|jpg|webp))`, "gi");
+  const mapRe = new RegExp(`(Mapshot[ _]${game.prefix}[^|\\]=\\n]+?\\.(?:png|jpg|webp))`, "gi");
   const pairs: Pair[] = [];
   const list = [...titles];
   for (let i = 0; i < list.length; i += 50) {
@@ -149,8 +193,8 @@ async function tablePairs(mapshots: readonly WikiFile[]): Promise<Pair[]> {
     for (const p of json.query.pages) {
       const text: string = p.revisions?.[0]?.slots.main.content ?? "";
       for (const row of text.split(/\n\|-/)) {
-        const shots = [...row.matchAll(/(Screenshot[ _]HK[^|\]=\n]+?\.(?:png|jpg))/gi)].map((m) => norm(m[1]));
-        const maps = [...row.matchAll(/(Mapshot[ _]HK[^|\]=\n]+?\.(?:png|jpg))/gi)].map((m) => norm(m[1]));
+        const shots = [...row.matchAll(shotRe)].map((m) => norm(m[1]));
+        const maps = [...row.matchAll(mapRe)].map((m) => norm(m[1]));
         if (new Set(shots).size === 1 && new Set(maps).size === 1) pairs.push({ shot: shots[0], map: maps[0], page: p.title });
       }
     }
@@ -158,17 +202,55 @@ async function tablePairs(mapshots: readonly WikiFile[]): Promise<Pair[]> {
   return pairs;
 }
 
-async function main() {
-  console.log("Liste des fichiers du wiki…");
-  const shots = new Map((await allImages("Screenshot_HK")).map((f) => [norm(f.name), f]));
-  const maps = new Map((await allImages("Mapshot_HK")).map((f) => [norm(f.name), f]));
+/** La carte complète sans cercles, en RGB, et en PNG pour la recherche des extraits. */
+async function fullMap(game: Game, maps: Map<string, WikiFile>): Promise<{ clean: RawMap; png: Buffer }> {
+  let clean: RawMap;
+  if ("medianWidth" in game.clean) {
+    const width = game.clean.medianWidth;
+    const full = [...maps.values()].filter((f) => f.width === width && f.height > 2800);
+    console.log(`Carte complète (médiane de ${full.length} cartes entières)…`);
+    clean = await cleanMap(await Promise.all(full.map(cached)));
+  } else {
+    const name = game.clean.file;
+    const [file] = (await allImages(name.replace(/ /g, "_").replace(/\.\w+$/, ""))).filter((f) => norm(f.name) === name);
+    if (!file) throw new Error(`Carte introuvable sur le wiki : ${name}`);
+    console.log(`Carte complète (${name})…`);
+    // Fond transparent : on recadre sur les salles (avec une marge), puis fond noir comme dans le jeu.
+    const trimmed = await sharp(await cached(file))
+      .trim()
+      .extend({ top: 64, bottom: 64, left: 64, right: 64, background: { r: 0, g: 0, b: 0, alpha: 0 } })
+      .png()
+      .toBuffer();
+    const { data, info } = await sharp(trimmed).flatten({ background: "#000" }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+    clean = { data, width: info.width, height: info.height };
+  }
+  const png = await sharp(clean.data, { raw: { width: clean.width, height: clean.height, channels: 3 } }).png().toBuffer();
+  return { clean, png };
+}
+
+async function importGame(game: Game) {
+  console.log(`\n— ${game.mapName} —\nListe des fichiers du wiki…`);
+  const shots = new Map((await allImages(`Screenshot_${game.prefix}`)).map((f) => [norm(f.name), f]));
+  const maps = new Map((await allImages(`Mapshot_${game.prefix}`)).map((f) => [norm(f.name), f]));
   console.log(`  ${shots.size} captures, ${maps.size} extraits de carte`);
 
+  const fileRe = new RegExp(`^(Screenshot|Mapshot) ${game.prefix} `, "i");
+  const suffix = (file: string) =>
+    norm(file)
+      .replace(fileRe, "")
+      .replace(/\.\w+$/, "")
+      .toLowerCase();
+  /** Identifiant stable d'un lieu, tiré du nom de la capture : « whispering-root-02 ». */
+  const idOf = (shot: string) =>
+    game.idPrefix +
+    suffix(shot)
+      .normalize("NFD")
+      .replace(/[̀-ͯ]/g, "")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "");
+
   // 1. La carte complète, sans cercles.
-  const full = [...maps.values()].filter((f) => f.width === MAP_WIDTH && f.height > 2800);
-  console.log(`Carte complète (médiane de ${full.length} cartes entières)…`);
-  const clean = await cleanMap(await Promise.all(full.map(cached)));
-  const mapPng = await sharp(clean.data, { raw: { width: clean.width, height: clean.height, channels: 3 } }).png().toBuffer();
+  const { clean, png: mapPng } = await fullMap(game, maps);
   const index = await indexMap(mapPng);
 
   // 2. Les paires capture ↔ extrait.
@@ -179,7 +261,7 @@ async function main() {
     if (m) pairs.push({ shot: s, map: m });
   }
   console.log("Lecture des pages qui utilisent les extraits de carte…");
-  pairs.push(...(await tablePairs([...maps.values()])));
+  pairs.push(...(await tablePairs(game, [...maps.values()])));
 
   // 3. Positions.
   const cachePath = join(CACHE, "positions.json");
@@ -251,37 +333,51 @@ async function main() {
     }
     const id = idOf(shot);
     const digest = createHash("sha256").update(`gg-carte:${id}`).digest("hex");
-    places.push({ id, picture: `${IMG_URL}/${digest.slice(0, 12)}.webp`, x: list[0].x, y: list[0].y, file: shot });
+    places.push({ id, picture: `${game.imgUrl}/${digest.slice(0, 12)}.webp`, x: list[0].x, y: list[0].y, file: shot });
   }
   places.sort((a, b) => a.id.localeCompare(b.id));
   if (new Set(places.map((p) => p.id)).size !== places.length) throw new Error("Deux lieux ont le même identifiant");
 
   // 4. Images.
-  await mkdir(IMG_DIR, { recursive: true });
-  const mapOut = join(IMG_DIR, "hallownest.webp");
-  await sharp(mapPng).webp({ quality: 82 }).toFile(mapOut);
-  console.log(`Captures (${places.length})…`);
-  const keep = new Set(["hallownest.webp"]);
+  await mkdir(game.imgDir, { recursive: true });
+  await sharp(mapPng).webp({ quality: 82 }).toFile(join(game.imgDir, game.mapName));
+  const keep = new Set([game.mapName]);
+  const missing = places.filter((p) => !existsSync(join(game.imgDir, p.picture.split("/").pop()!)));
+  console.log(`Captures (${places.length}, ${missing.length} à télécharger)…`);
+  const thumbs = await imageUrls(
+    WIKI,
+    missing.map((p) => p.file),
+    SHOT_WIDTH,
+  );
+  let saved = 0;
   for (const place of places) {
     const name = place.picture.split("/").pop()!;
     keep.add(name);
-    const dest = join(IMG_DIR, name);
+    const dest = join(game.imgDir, name);
     if (existsSync(dest)) continue;
-    await sharp(await cached(shots.get(place.file)!))
-      .resize(SHOT_WIDTH)
-      .webp({ quality: 72 })
-      .toFile(dest);
+    const bytes = await shotBytes(shots.get(place.file)!, thumbs);
+    await sharp(bytes).resize(SHOT_WIDTH).webp({ quality: 72 }).toFile(dest);
+    if (++saved % 25 === 0) console.log(`  ${saved}…`);
   }
-  for (const f of await readdir(IMG_DIR)) if (!keep.has(f)) await unlink(join(IMG_DIR, f));
+  for (const f of await readdir(game.imgDir)) if (!keep.has(f)) await unlink(join(game.imgDir, f));
 
-  await writeFile(OUT_JSON, JSON.stringify({ map: { src: `${IMG_URL}/hallownest.webp`, width: clean.width, height: clean.height }, places }, null, 2) + "\n");
+  const map = { src: `${game.imgUrl}/${game.mapName}`, width: clean.width, height: clean.height };
+  await writeFile(game.json, JSON.stringify({ map, places }, null, 2) + "\n");
 
-  console.log(`\n${places.length} lieux → ${OUT_JSON}`);
+  console.log(`\n${places.length} lieux → ${game.json}`);
   console.log(`Placements les moins sûrs, à vérifier (${weak.length}) : ${weak.join(", ")}`);
   for (const [why, list] of Object.entries(rejected)) {
     console.log(`\nRefusés : ${why} (${list.length})`);
     console.log("  " + [...new Set(list)].slice(0, 40).join(", ") + (list.length > 40 ? ", …" : ""));
   }
+}
+
+async function main() {
+  const at = process.argv.indexOf("--game");
+  const only = at >= 0 ? process.argv[at + 1] : null;
+  const games = GAMES.filter((g) => !only || g.key === only);
+  if (games.length === 0) throw new Error(`Jeu inconnu : ${only} (hk ou ss)`);
+  for (const game of games) await importGame(game);
 }
 
 main().catch((e) => {

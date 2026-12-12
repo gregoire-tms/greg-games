@@ -1,0 +1,2823 @@
+{
+  "map": {
+    "src": "/universes/hollow-knight/carte-silksong/pharloom.webp",
+    "width": 5052,
+    "height": 3335
+  },
+  "places": [
+    {
+      "id": "ss-aknid-02",
+      "picture": "/universes/hollow-knight/carte-silksong/ea5a2abf0e79.webp",
+      "x": 1580,
+      "y": 2492,
+      "file": "Screenshot SS Aknid 02.png"
+    },
+    {
+      "id": "ss-alchemist-zylotol-01",
+      "picture": "/universes/hollow-knight/carte-silksong/9a00e6836161.webp",
+      "x": 613,
+      "y": 2448,
+      "file": "Screenshot SS Alchemist Zylotol 01.png"
+    },
+    {
+      "id": "ss-ballow-02",
+      "picture": "/universes/hollow-knight/carte-silksong/6dca297e6de2.webp",
+      "x": 2805,
+      "y": 3090,
+      "file": "Screenshot SS Ballow 02.png"
+    },
+    {
+      "id": "ss-barbed-bracelet-room",
+      "picture": "/universes/hollow-knight/carte-silksong/85b5f3a22521.webp",
+      "x": 3733,
+      "y": 2081,
+      "file": "Screenshot SS Barbed Bracelet Room.png"
+    },
+    {
+      "id": "ss-beast-shard-01",
+      "picture": "/universes/hollow-knight/carte-silksong/4b3e83d04975.webp",
+      "x": 3039,
+      "y": 3261,
+      "file": "Screenshot SS Beast Shard 01.png"
+    },
+    {
+      "id": "ss-beastfly-02",
+      "picture": "/universes/hollow-knight/carte-silksong/34589dcdc4e7.webp",
+      "x": 3006,
+      "y": 777,
+      "file": "Screenshot SS Beastfly 02.png"
+    },
+    {
+      "id": "ss-beastfly-04",
+      "picture": "/universes/hollow-knight/carte-silksong/34262ef6bb06.webp",
+      "x": 2524,
+      "y": 2791,
+      "file": "Screenshot SS Beastfly 04.png"
+    },
+    {
+      "id": "ss-bell-beast-01",
+      "picture": "/universes/hollow-knight/carte-silksong/5678a2c18a6a.webp",
+      "x": 1500,
+      "y": 2610,
+      "file": "Screenshot SS Bell Beast 01.png"
+    },
+    {
+      "id": "ss-bell-hermit-01",
+      "picture": "/universes/hollow-knight/carte-silksong/a56c266baf13.webp",
+      "x": 2302,
+      "y": 2452,
+      "file": "Screenshot SS Bell Hermit 01.png"
+    },
+    {
+      "id": "ss-bellhart-10",
+      "picture": "/universes/hollow-knight/carte-silksong/c48fd47b9f2b.webp",
+      "x": 2321,
+      "y": 2302,
+      "file": "Screenshot SS Bellhart 10.png"
+    },
+    {
+      "id": "ss-bellhart-11",
+      "picture": "/universes/hollow-knight/carte-silksong/0b3b831a8586.webp",
+      "x": 2291,
+      "y": 2302,
+      "file": "Screenshot SS Bellhart 11.png"
+    },
+    {
+      "id": "ss-bilewater-17",
+      "picture": "/universes/hollow-knight/carte-silksong/e8bc41696a41.webp",
+      "x": 4893,
+      "y": 1046,
+      "file": "Screenshot SS Bilewater 17.png"
+    },
+    {
+      "id": "ss-bilewater-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/7672aa0df630.webp",
+      "x": 4086,
+      "y": 1063,
+      "file": "Screenshot SS Bilewater Arena 1.png"
+    },
+    {
+      "id": "ss-blastedsteps-06",
+      "picture": "/universes/hollow-knight/carte-silksong/effe67fb1006.webp",
+      "x": 811,
+      "y": 1656,
+      "file": "Screenshot SS BlastedSteps 06.png"
+    },
+    {
+      "id": "ss-bone-bottom-02",
+      "picture": "/universes/hollow-knight/carte-silksong/126198cc3b06.webp",
+      "x": 1294,
+      "y": 2815,
+      "file": "Screenshot SS Bone Bottom 02.png"
+    },
+    {
+      "id": "ss-bone-scroll-02",
+      "picture": "/universes/hollow-knight/carte-silksong/0c5cb752a27f.webp",
+      "x": 3478,
+      "y": 2241,
+      "file": "Screenshot SS Bone Scroll 02.png"
+    },
+    {
+      "id": "ss-bone-scroll-03",
+      "picture": "/universes/hollow-knight/carte-silksong/7c39e0e3f888.webp",
+      "x": 1952,
+      "y": 1697,
+      "file": "Screenshot SS Bone Scroll 03.png"
+    },
+    {
+      "id": "ss-broodmother-01",
+      "picture": "/universes/hollow-knight/carte-silksong/3a11988bf2db.webp",
+      "x": 1322,
+      "y": 866,
+      "file": "Screenshot SS Broodmother 01.png"
+    },
+    {
+      "id": "ss-caranid-02",
+      "picture": "/universes/hollow-knight/carte-silksong/177f495380fe.webp",
+      "x": 3103,
+      "y": 775,
+      "file": "Screenshot SS Caranid 02.png"
+    },
+    {
+      "id": "ss-chapel-maid-01",
+      "picture": "/universes/hollow-knight/carte-silksong/d875f16850dd.webp",
+      "x": 907,
+      "y": 2815,
+      "file": "Screenshot SS Chapel Maid 01.png"
+    },
+    {
+      "id": "ss-choir-bellbearer-02",
+      "picture": "/universes/hollow-knight/carte-silksong/00f11d2d127f.webp",
+      "x": 2314,
+      "y": 833,
+      "file": "Screenshot SS Choir Bellbearer 02.png"
+    },
+    {
+      "id": "ss-choir-clapper-01",
+      "picture": "/universes/hollow-knight/carte-silksong/6d2649775a03.webp",
+      "x": 2314,
+      "y": 833,
+      "file": "Screenshot SS Choir Clapper 01.png"
+    },
+    {
+      "id": "ss-choir-clapper-02",
+      "picture": "/universes/hollow-knight/carte-silksong/743fbcbb3baa.webp",
+      "x": 2314,
+      "y": 833,
+      "file": "Screenshot SS Choir Clapper 02.png"
+    },
+    {
+      "id": "ss-choir-clapper-09",
+      "picture": "/universes/hollow-knight/carte-silksong/2e63e94c57ba.webp",
+      "x": 2314,
+      "y": 833,
+      "file": "Screenshot SS Choir Clapper 09.png"
+    },
+    {
+      "id": "ss-choir-flyer-03",
+      "picture": "/universes/hollow-knight/carte-silksong/4399d484a2a0.webp",
+      "x": 3109,
+      "y": 951,
+      "file": "Screenshot SS Choir Flyer 03.png"
+    },
+    {
+      "id": "ss-choir-hornhead-03",
+      "picture": "/universes/hollow-knight/carte-silksong/bf99e1a9803a.webp",
+      "x": 3109,
+      "y": 951,
+      "file": "Screenshot SS Choir Hornhead 03.png"
+    },
+    {
+      "id": "ss-choir-pouncer-03",
+      "picture": "/universes/hollow-knight/carte-silksong/59677c77f2d1.webp",
+      "x": 3109,
+      "y": 951,
+      "file": "Screenshot SS Choir Pouncer 03.png"
+    },
+    {
+      "id": "ss-choral-chambers-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/9a809f5048ec.webp",
+      "x": 1964,
+      "y": 1171,
+      "file": "Screenshot SS Choral Chambers Arena 1.png"
+    },
+    {
+      "id": "ss-choral-commandment-01",
+      "picture": "/universes/hollow-knight/carte-silksong/7ccd61bf8624.webp",
+      "x": 1130,
+      "y": 2557,
+      "file": "Screenshot SS Choral Commandment 01.png"
+    },
+    {
+      "id": "ss-choral-commandment-02",
+      "picture": "/universes/hollow-knight/carte-silksong/8ed6d0d3121d.webp",
+      "x": 2301,
+      "y": 1343,
+      "file": "Screenshot SS Choral Commandment 02.png"
+    },
+    {
+      "id": "ss-choristor-02",
+      "picture": "/universes/hollow-knight/carte-silksong/31c247c6569f.webp",
+      "x": 2314,
+      "y": 833,
+      "file": "Screenshot SS Choristor 02.png"
+    },
+    {
+      "id": "ss-choristor-03",
+      "picture": "/universes/hollow-knight/carte-silksong/799518bbbf0a.webp",
+      "x": 1790,
+      "y": 1081,
+      "file": "Screenshot SS Choristor 03.png"
+    },
+    {
+      "id": "ss-cloakless-crest-03",
+      "picture": "/universes/hollow-knight/carte-silksong/029f5c7a4733.webp",
+      "x": 1314,
+      "y": 871,
+      "file": "Screenshot SS Cloakless Crest 03.png"
+    },
+    {
+      "id": "ss-cogwork-core-05",
+      "picture": "/universes/hollow-knight/carte-silksong/c561b377086e.webp",
+      "x": 3597,
+      "y": 2657,
+      "file": "Screenshot SS Cogwork Core 05.png"
+    },
+    {
+      "id": "ss-cogworker-04",
+      "picture": "/universes/hollow-knight/carte-silksong/00ba4864514e.webp",
+      "x": 2688,
+      "y": 1179,
+      "file": "Screenshot SS Cogworker 04.png"
+    },
+    {
+      "id": "ss-conchcutter-room",
+      "picture": "/universes/hollow-knight/carte-silksong/64b8aecbc91c.webp",
+      "x": 430,
+      "y": 1311,
+      "file": "Screenshot SS Conchcutter Room.png"
+    },
+    {
+      "id": "ss-coral-tower-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/408a5f999627.webp",
+      "x": 430,
+      "y": 1311,
+      "file": "Screenshot SS Coral Tower Arena 1.png"
+    },
+    {
+      "id": "ss-coral-tower-arena-2",
+      "picture": "/universes/hollow-knight/carte-silksong/bde524ac902d.webp",
+      "x": 430,
+      "y": 1311,
+      "file": "Screenshot SS Coral Tower Arena 2.png"
+    },
+    {
+      "id": "ss-coral-tower-arena-3",
+      "picture": "/universes/hollow-knight/carte-silksong/a09b995af611.webp",
+      "x": 430,
+      "y": 1311,
+      "file": "Screenshot SS Coral Tower Arena 3.png"
+    },
+    {
+      "id": "ss-coral-tower-arena-4",
+      "picture": "/universes/hollow-knight/carte-silksong/ad7dfb90ff27.webp",
+      "x": 430,
+      "y": 1311,
+      "file": "Screenshot SS Coral Tower Arena 4.png"
+    },
+    {
+      "id": "ss-covetous-pilgrim-01",
+      "picture": "/universes/hollow-knight/carte-silksong/781a44f29a15.webp",
+      "x": 1413,
+      "y": 2263,
+      "file": "Screenshot SS Covetous Pilgrim 01.png"
+    },
+    {
+      "id": "ss-covetous-pilgrim-02",
+      "picture": "/universes/hollow-knight/carte-silksong/31be8191b211.webp",
+      "x": 4046,
+      "y": 1535,
+      "file": "Screenshot SS Covetous Pilgrim 02.png"
+    },
+    {
+      "id": "ss-covetous-pilgrim-03",
+      "picture": "/universes/hollow-knight/carte-silksong/0816eeb14eaf.webp",
+      "x": 605,
+      "y": 2834,
+      "file": "Screenshot SS Covetous Pilgrim 03.png"
+    },
+    {
+      "id": "ss-craftmetal-02",
+      "picture": "/universes/hollow-knight/carte-silksong/87b6f1eebd85.webp",
+      "x": 2059,
+      "y": 2653,
+      "file": "Screenshot SS Craftmetal 02.png"
+    },
+    {
+      "id": "ss-craftmetal-03",
+      "picture": "/universes/hollow-knight/carte-silksong/b16c4caeddeb.webp",
+      "x": 3403,
+      "y": 2940,
+      "file": "Screenshot SS Craftmetal 03.png"
+    },
+    {
+      "id": "ss-craggler-01",
+      "picture": "/universes/hollow-knight/carte-silksong/1103f212218c.webp",
+      "x": 887,
+      "y": 2618,
+      "file": "Screenshot SS Craggler 01.png"
+    },
+    {
+      "id": "ss-craw-summons-01",
+      "picture": "/universes/hollow-knight/carte-silksong/c9e035d49c82.webp",
+      "x": 4183,
+      "y": 2204,
+      "file": "Screenshot SS Craw Summons 01.png"
+    },
+    {
+      "id": "ss-crawfather-01",
+      "picture": "/universes/hollow-knight/carte-silksong/88742e2efa7b.webp",
+      "x": 4164,
+      "y": 2219,
+      "file": "Screenshot SS Crawfather 01.png"
+    },
+    {
+      "id": "ss-crull-and-benjin-01",
+      "picture": "/universes/hollow-knight/carte-silksong/9d1b6bcf5593.webp",
+      "x": 3660,
+      "y": 1868,
+      "file": "Screenshot SS Crull and Benjin 01.png"
+    },
+    {
+      "id": "ss-crustcrag-01",
+      "picture": "/universes/hollow-knight/carte-silksong/79787c3d1dd7.webp",
+      "x": 2977,
+      "y": 686,
+      "file": "Screenshot SS Crustcrag 01.png"
+    },
+    {
+      "id": "ss-deep-docks-01",
+      "picture": "/universes/hollow-knight/carte-silksong/ea3d38d6b4c1.webp",
+      "x": 2888,
+      "y": 2711,
+      "file": "Screenshot SS Deep Docks 01.png"
+    },
+    {
+      "id": "ss-deep-docks-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/3f9d957954dd.webp",
+      "x": 2891,
+      "y": 2938,
+      "file": "Screenshot SS Deep Docks Arena 1.png"
+    },
+    {
+      "id": "ss-deep-docks-arena-2",
+      "picture": "/universes/hollow-knight/carte-silksong/2c3c376c1273.webp",
+      "x": 2525,
+      "y": 2791,
+      "file": "Screenshot SS Deep Docks Arena 2.png"
+    },
+    {
+      "id": "ss-deep-docks-arena-3",
+      "picture": "/universes/hollow-knight/carte-silksong/e731119c132d.webp",
+      "x": 3428,
+      "y": 3016,
+      "file": "Screenshot SS Deep Docks Arena 3.png"
+    },
+    {
+      "id": "ss-delver-s-drill-room",
+      "picture": "/universes/hollow-knight/carte-silksong/2af873df8ee3.webp",
+      "x": 2123,
+      "y": 1886,
+      "file": "Screenshot SS Delver's Drill Room.png"
+    },
+    {
+      "id": "ss-disgraced-chef-lugoli-01",
+      "picture": "/universes/hollow-knight/carte-silksong/a89376cc538b.webp",
+      "x": 3785,
+      "y": 1905,
+      "file": "Screenshot SS Disgraced Chef Lugoli 01.png"
+    },
+    {
+      "id": "ss-diving-bell-01",
+      "picture": "/universes/hollow-knight/carte-silksong/1f07f1487748.webp",
+      "x": 3169,
+      "y": 3168,
+      "file": "Screenshot SS Diving Bell 01.png"
+    },
+    {
+      "id": "ss-drapefly-06",
+      "picture": "/universes/hollow-knight/carte-silksong/590e0d5cb2aa.webp",
+      "x": 2315,
+      "y": 1311,
+      "file": "Screenshot SS Drapefly 06.png"
+    },
+    {
+      "id": "ss-drapefly-07",
+      "picture": "/universes/hollow-knight/carte-silksong/773b5492b021.webp",
+      "x": 3229,
+      "y": 1001,
+      "file": "Screenshot SS Drapefly 07.png"
+    },
+    {
+      "id": "ss-drapefly-09",
+      "picture": "/universes/hollow-knight/carte-silksong/3f6237c32015.webp",
+      "x": 3420,
+      "y": 1695,
+      "file": "Screenshot SS Drapefly 09.png"
+    },
+    {
+      "id": "ss-drapefly-12",
+      "picture": "/universes/hollow-knight/carte-silksong/cc13b77cafff.webp",
+      "x": 3402,
+      "y": 817,
+      "file": "Screenshot SS Drapefly 12.png"
+    },
+    {
+      "id": "ss-drapelord-01",
+      "picture": "/universes/hollow-knight/carte-silksong/26d078ed58fa.webp",
+      "x": 3402,
+      "y": 817,
+      "file": "Screenshot SS Drapelord 01.png"
+    },
+    {
+      "id": "ss-drapelord-02",
+      "picture": "/universes/hollow-knight/carte-silksong/ac48cc0dd7d4.webp",
+      "x": 3540,
+      "y": 971,
+      "file": "Screenshot SS Drapelord 02.png"
+    },
+    {
+      "id": "ss-drapemite-02",
+      "picture": "/universes/hollow-knight/carte-silksong/937caf0253a0.webp",
+      "x": 3743,
+      "y": 2731,
+      "file": "Screenshot SS Drapemite 02.png"
+    },
+    {
+      "id": "ss-drapemite-04",
+      "picture": "/universes/hollow-knight/carte-silksong/fbe36ef6556c.webp",
+      "x": 2402,
+      "y": 824,
+      "file": "Screenshot SS Drapemite 04.png"
+    },
+    {
+      "id": "ss-dregwheel-01",
+      "picture": "/universes/hollow-knight/carte-silksong/203daad4caaf.webp",
+      "x": 2300,
+      "y": 1468,
+      "file": "Screenshot SS Dregwheel 01.png"
+    },
+    {
+      "id": "ss-dregwheel-02",
+      "picture": "/universes/hollow-knight/carte-silksong/6ea8e7b5a5e0.webp",
+      "x": 2300,
+      "y": 1466,
+      "file": "Screenshot SS Dregwheel 02.png"
+    },
+    {
+      "id": "ss-driznarga-01",
+      "picture": "/universes/hollow-knight/carte-silksong/23bb9cf06b36.webp",
+      "x": 832,
+      "y": 1885,
+      "file": "Screenshot SS Driznarga 01.png"
+    },
+    {
+      "id": "ss-driznarga-03",
+      "picture": "/universes/hollow-knight/carte-silksong/1ad53c860d10.webp",
+      "x": 2979,
+      "y": 680,
+      "file": "Screenshot SS Driznarga 03.png"
+    },
+    {
+      "id": "ss-driznit-02",
+      "picture": "/universes/hollow-knight/carte-silksong/04fd4f134edf.webp",
+      "x": 847,
+      "y": 1397,
+      "file": "Screenshot SS Driznit 02.png"
+    },
+    {
+      "id": "ss-driznit-03",
+      "picture": "/universes/hollow-knight/carte-silksong/d19acf8e1331.webp",
+      "x": 3068,
+      "y": 675,
+      "file": "Screenshot SS Driznit 03.png"
+    },
+    {
+      "id": "ss-elder-pilgrim-02",
+      "picture": "/universes/hollow-knight/carte-silksong/6d2512f2f2b5.webp",
+      "x": 631,
+      "y": 1766,
+      "file": "Screenshot SS Elder Pilgrim 02.png"
+    },
+    {
+      "id": "ss-elder-pilgrim-03",
+      "picture": "/universes/hollow-knight/carte-silksong/85eb006c438b.webp",
+      "x": 1854,
+      "y": 2495,
+      "file": "Screenshot SS Elder Pilgrim 03.png"
+    },
+    {
+      "id": "ss-elder-pilgrim-04",
+      "picture": "/universes/hollow-knight/carte-silksong/0061244d87dd.webp",
+      "x": 2084,
+      "y": 2331,
+      "file": "Screenshot SS Elder Pilgrim 04.png"
+    },
+    {
+      "id": "ss-eva-01",
+      "picture": "/universes/hollow-knight/carte-silksong/c996cc85b83a.webp",
+      "x": 1569,
+      "y": 3074,
+      "file": "Screenshot SS Eva 01.png"
+    },
+    {
+      "id": "ss-far-fields-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/9893d34686b3.webp",
+      "x": 4435,
+      "y": 2928,
+      "file": "Screenshot SS Far Fields Arena 1.png"
+    },
+    {
+      "id": "ss-father-of-the-flame-01",
+      "picture": "/universes/hollow-knight/carte-silksong/a372bcbb1275.webp",
+      "x": 2243,
+      "y": 1887,
+      "file": "Screenshot SS Father of the Flame 01.png"
+    },
+    {
+      "id": "ss-fearful-pilgrim-02",
+      "picture": "/universes/hollow-knight/carte-silksong/020ea02da706.webp",
+      "x": 1972,
+      "y": 2780,
+      "file": "Screenshot SS Fearful Pilgrim 02.png"
+    },
+    {
+      "id": "ss-fertid-02",
+      "picture": "/universes/hollow-knight/carte-silksong/6980641f9e6f.webp",
+      "x": 3496,
+      "y": 2966,
+      "file": "Screenshot SS Fertid 02.png"
+    },
+    {
+      "id": "ss-first-sinner-06",
+      "picture": "/universes/hollow-knight/carte-silksong/acef5ed95dd7.webp",
+      "x": 1585,
+      "y": 1240,
+      "file": "Screenshot SS First Sinner 06.png"
+    },
+    {
+      "id": "ss-flea-caravan-01",
+      "picture": "/universes/hollow-knight/carte-silksong/9aca6834acae.webp",
+      "x": 1862,
+      "y": 2727,
+      "file": "Screenshot SS Flea Caravan 01.png"
+    },
+    {
+      "id": "ss-flea-caravan-02",
+      "picture": "/universes/hollow-knight/carte-silksong/bd24c670cdea.webp",
+      "x": 2560,
+      "y": 2338,
+      "file": "Screenshot SS Flea Caravan 02.png"
+    },
+    {
+      "id": "ss-flea-caravan-03",
+      "picture": "/universes/hollow-knight/carte-silksong/5894ac9d88ae.webp",
+      "x": 1451,
+      "y": 1615,
+      "file": "Screenshot SS Flea Caravan 03.png"
+    },
+    {
+      "id": "ss-flea-caravan-04",
+      "picture": "/universes/hollow-knight/carte-silksong/b56fbab80041.webp",
+      "x": 4640,
+      "y": 955,
+      "file": "Screenshot SS Flea Caravan 04.png"
+    },
+    {
+      "id": "ss-flick-the-fixer-01",
+      "picture": "/universes/hollow-knight/carte-silksong/211ab7eab3c5.webp",
+      "x": 1240,
+      "y": 2814,
+      "file": "Screenshot SS Flick the Fixer 01.png"
+    },
+    {
+      "id": "ss-flick-the-fixer-02",
+      "picture": "/universes/hollow-knight/carte-silksong/cb8bb0280a02.webp",
+      "x": 1294,
+      "y": 2815,
+      "file": "Screenshot SS Flick the Fixer 02.png"
+    },
+    {
+      "id": "ss-flintslate-room",
+      "picture": "/universes/hollow-knight/carte-silksong/81bc9428a63d.webp",
+      "x": 3277,
+      "y": 2905,
+      "file": "Screenshot SS Flintslate Room.png"
+    },
+    {
+      "id": "ss-flintstone-01",
+      "picture": "/universes/hollow-knight/carte-silksong/10fde7d6f44c.webp",
+      "x": 3045,
+      "y": 3057,
+      "file": "Screenshot SS Flintstone 01.png"
+    },
+    {
+      "id": "ss-flintstone-flyer-01",
+      "picture": "/universes/hollow-knight/carte-silksong/b1f561a135ff.webp",
+      "x": 2360,
+      "y": 2795,
+      "file": "Screenshot SS Flintstone Flyer 01.png"
+    },
+    {
+      "id": "ss-forge-daughter-01",
+      "picture": "/universes/hollow-knight/carte-silksong/7240bf336a88.webp",
+      "x": 2973,
+      "y": 2906,
+      "file": "Screenshot SS Forge Daughter 01.png"
+    },
+    {
+      "id": "ss-fourth-chorus-01",
+      "picture": "/universes/hollow-knight/carte-silksong/1859743e8577.webp",
+      "x": 3844,
+      "y": 2937,
+      "file": "Screenshot SS Fourth Chorus 01.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-01",
+      "picture": "/universes/hollow-knight/carte-silksong/896ed9775550.webp",
+      "x": 1093,
+      "y": 2995,
+      "file": "Screenshot SS Frayed Rosary String 01.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-02",
+      "picture": "/universes/hollow-knight/carte-silksong/dc7e612425be.webp",
+      "x": 1205,
+      "y": 2545,
+      "file": "Screenshot SS Frayed Rosary String 02.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-04",
+      "picture": "/universes/hollow-knight/carte-silksong/a019e1c0c518.webp",
+      "x": 3051,
+      "y": 2649,
+      "file": "Screenshot SS Frayed Rosary String 04.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-05",
+      "picture": "/universes/hollow-knight/carte-silksong/76b163969320.webp",
+      "x": 3939,
+      "y": 1419,
+      "file": "Screenshot SS Frayed Rosary String 05.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-06",
+      "picture": "/universes/hollow-knight/carte-silksong/57896aa2634a.webp",
+      "x": 1101,
+      "y": 2073,
+      "file": "Screenshot SS Frayed Rosary String 06.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-07",
+      "picture": "/universes/hollow-knight/carte-silksong/8fe90fa2302a.webp",
+      "x": 2515,
+      "y": 2082,
+      "file": "Screenshot SS Frayed Rosary String 07.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-08",
+      "picture": "/universes/hollow-knight/carte-silksong/f77417f23ebb.webp",
+      "x": 4012,
+      "y": 2194,
+      "file": "Screenshot SS Frayed Rosary String 08.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-09",
+      "picture": "/universes/hollow-knight/carte-silksong/07f2b4a7648a.webp",
+      "x": 4095,
+      "y": 2176,
+      "file": "Screenshot SS Frayed Rosary String 09.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-10",
+      "picture": "/universes/hollow-knight/carte-silksong/ebc9bc510ab5.webp",
+      "x": 1963,
+      "y": 2309,
+      "file": "Screenshot SS Frayed Rosary String 10.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-11",
+      "picture": "/universes/hollow-knight/carte-silksong/4e5183ab36b2.webp",
+      "x": 745,
+      "y": 2427,
+      "file": "Screenshot SS Frayed Rosary String 11.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-12",
+      "picture": "/universes/hollow-knight/carte-silksong/99691db7c5b8.webp",
+      "x": 3339,
+      "y": 2024,
+      "file": "Screenshot SS Frayed Rosary String 12.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-13",
+      "picture": "/universes/hollow-knight/carte-silksong/daa9977ff581.webp",
+      "x": 1583,
+      "y": 1085,
+      "file": "Screenshot SS Frayed Rosary String 13.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-14",
+      "picture": "/universes/hollow-knight/carte-silksong/1dcde1c71184.webp",
+      "x": 1528,
+      "y": 920,
+      "file": "Screenshot SS Frayed Rosary String 14.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-16",
+      "picture": "/universes/hollow-knight/carte-silksong/6e8ba287d51f.webp",
+      "x": 2163,
+      "y": 1469,
+      "file": "Screenshot SS Frayed Rosary String 16.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-17",
+      "picture": "/universes/hollow-knight/carte-silksong/e9a5c83732fc.webp",
+      "x": 2534,
+      "y": 1633,
+      "file": "Screenshot SS Frayed Rosary String 17.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-18",
+      "picture": "/universes/hollow-knight/carte-silksong/0c7fc14bf0dd.webp",
+      "x": 3951,
+      "y": 822,
+      "file": "Screenshot SS Frayed Rosary String 18.png"
+    },
+    {
+      "id": "ss-frayed-rosary-string-19",
+      "picture": "/universes/hollow-knight/carte-silksong/da2b57efc136.webp",
+      "x": 2414,
+      "y": 794,
+      "file": "Screenshot SS Frayed Rosary String 19.png"
+    },
+    {
+      "id": "ss-frey-01",
+      "picture": "/universes/hollow-knight/carte-silksong/e3148521239e.webp",
+      "x": 2263,
+      "y": 2337,
+      "file": "Screenshot SS Frey 01.png"
+    },
+    {
+      "id": "ss-furm-01",
+      "picture": "/universes/hollow-knight/carte-silksong/bbbad4eb695a.webp",
+      "x": 2543,
+      "y": 2130,
+      "file": "Screenshot SS Furm 01.png"
+    },
+    {
+      "id": "ss-garmond-and-zaza-02",
+      "picture": "/universes/hollow-knight/carte-silksong/47590e02fec9.webp",
+      "x": 3741,
+      "y": 1811,
+      "file": "Screenshot SS Garmond and Zaza 02.png"
+    },
+    {
+      "id": "ss-garmond-and-zaza-04",
+      "picture": "/universes/hollow-knight/carte-silksong/4155c5155f78.webp",
+      "x": 3335,
+      "y": 906,
+      "file": "Screenshot SS Garmond and Zaza 04.png"
+    },
+    {
+      "id": "ss-garmond-and-zaza-05",
+      "picture": "/universes/hollow-knight/carte-silksong/7f3dd3dddf95.webp",
+      "x": 2395,
+      "y": 838,
+      "file": "Screenshot SS Garmond and Zaza 05.png"
+    },
+    {
+      "id": "ss-garmond-and-zaza-06",
+      "picture": "/universes/hollow-knight/carte-silksong/ee29e5e912cc.webp",
+      "x": 3539,
+      "y": 977,
+      "file": "Screenshot SS Garmond and Zaza 06.png"
+    },
+    {
+      "id": "ss-giant-drapemite-02",
+      "picture": "/universes/hollow-knight/carte-silksong/f72cb852aaee.webp",
+      "x": 3519,
+      "y": 1128,
+      "file": "Screenshot SS Giant Drapemite 02.png"
+    },
+    {
+      "id": "ss-gilly-01",
+      "picture": "/universes/hollow-knight/carte-silksong/ba5fa768a261.webp",
+      "x": 3242,
+      "y": 2663,
+      "file": "Screenshot SS Gilly 01.png"
+    },
+    {
+      "id": "ss-gilly-02",
+      "picture": "/universes/hollow-knight/carte-silksong/1042438ba409.webp",
+      "x": 3330,
+      "y": 2521,
+      "file": "Screenshot SS Gilly 02.png"
+    },
+    {
+      "id": "ss-gilly-03",
+      "picture": "/universes/hollow-knight/carte-silksong/402e72b2ec32.webp",
+      "x": 3123,
+      "y": 2521,
+      "file": "Screenshot SS Gilly 03.png"
+    },
+    {
+      "id": "ss-grand-mother-silk-01",
+      "picture": "/universes/hollow-knight/carte-silksong/688b76358f6e.webp",
+      "x": 2678,
+      "y": 116,
+      "file": "Screenshot SS Grand Mother Silk 01.png"
+    },
+    {
+      "id": "ss-green-prince-01",
+      "picture": "/universes/hollow-knight/carte-silksong/c48db06afca0.webp",
+      "x": 3487,
+      "y": 1993,
+      "file": "Screenshot SS Green Prince 01.png"
+    },
+    {
+      "id": "ss-green-prince-02",
+      "picture": "/universes/hollow-knight/carte-silksong/0d107db7ff6c.webp",
+      "x": 1964,
+      "y": 1171,
+      "file": "Screenshot SS Green Prince 02.png"
+    },
+    {
+      "id": "ss-green-prince-03",
+      "picture": "/universes/hollow-knight/carte-silksong/0e8e98627541.webp",
+      "x": 3653,
+      "y": 2601,
+      "file": "Screenshot SS Green Prince 03.png"
+    },
+    {
+      "id": "ss-greymoor-16",
+      "picture": "/universes/hollow-knight/carte-silksong/0fd05d83885f.webp",
+      "x": 4164,
+      "y": 2219,
+      "file": "Screenshot SS Greymoor 16.png"
+    },
+    {
+      "id": "ss-greymoor-20",
+      "picture": "/universes/hollow-knight/carte-silksong/67da08f76dd7.webp",
+      "x": 4142,
+      "y": 1956,
+      "file": "Screenshot SS Greymoor 20.png"
+    },
+    {
+      "id": "ss-greymoor-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/7ac52b5bab12.webp",
+      "x": 3026,
+      "y": 2188,
+      "file": "Screenshot SS Greymoor Arena 1.png"
+    },
+    {
+      "id": "ss-greymoor-arena-1-act-3",
+      "picture": "/universes/hollow-knight/carte-silksong/c3d6d4836301.webp",
+      "x": 3026,
+      "y": 2188,
+      "file": "Screenshot SS Greymoor Arena 1 Act 3.png"
+    },
+    {
+      "id": "ss-greymoor-arena-2",
+      "picture": "/universes/hollow-knight/carte-silksong/efe1db1b2171.webp",
+      "x": 4164,
+      "y": 2219,
+      "file": "Screenshot SS Greymoor Arena 2.png"
+    },
+    {
+      "id": "ss-greymoor-arena-5",
+      "picture": "/universes/hollow-knight/carte-silksong/d9df43688740.webp",
+      "x": 2564,
+      "y": 2221,
+      "file": "Screenshot SS Greymoor Arena 5.png"
+    },
+    {
+      "id": "ss-greyroot-02",
+      "picture": "/universes/hollow-knight/carte-silksong/c12517cb95ef.webp",
+      "x": 1716,
+      "y": 2248,
+      "file": "Screenshot SS Greyroot 02.png"
+    },
+    {
+      "id": "ss-grindle-01",
+      "picture": "/universes/hollow-knight/carte-silksong/1c6fcf028cb9.webp",
+      "x": 811,
+      "y": 1656,
+      "file": "Screenshot SS Grindle 01.png"
+    },
+    {
+      "id": "ss-grindle-03",
+      "picture": "/universes/hollow-knight/carte-silksong/42048ce0d6bb.webp",
+      "x": 2044,
+      "y": 946,
+      "file": "Screenshot SS Grindle 03.png"
+    },
+    {
+      "id": "ss-grindle-05",
+      "picture": "/universes/hollow-knight/carte-silksong/315364dd2353.webp",
+      "x": 2499,
+      "y": 489,
+      "file": "Screenshot SS Grindle 05.png"
+    },
+    {
+      "id": "ss-groal-the-great-01",
+      "picture": "/universes/hollow-knight/carte-silksong/f3864b469c59.webp",
+      "x": 4086,
+      "y": 1063,
+      "file": "Screenshot SS Groal the Great 01.png"
+    },
+    {
+      "id": "ss-gromling-02",
+      "picture": "/universes/hollow-knight/carte-silksong/e00ebb2ea18e.webp",
+      "x": 863,
+      "y": 2481,
+      "file": "Screenshot SS Gromling 02.png"
+    },
+    {
+      "id": "ss-gurr-the-outcast-02",
+      "picture": "/universes/hollow-knight/carte-silksong/54db9baa07b8.webp",
+      "x": 3220,
+      "y": 2830,
+      "file": "Screenshot SS Gurr the Outcast 02.png"
+    },
+    {
+      "id": "ss-heavy-rosary-necklace-01",
+      "picture": "/universes/hollow-knight/carte-silksong/6b9fd9ac6327.webp",
+      "x": 3420,
+      "y": 940,
+      "file": "Screenshot SS Heavy Rosary Necklace 01.png"
+    },
+    {
+      "id": "ss-herrah-01",
+      "picture": "/universes/hollow-knight/carte-silksong/6043b97d2f4f.webp",
+      "x": 847,
+      "y": 2853,
+      "file": "Screenshot SS Herrah 01.png"
+    },
+    {
+      "id": "ss-high-halls-06",
+      "picture": "/universes/hollow-knight/carte-silksong/d7085c0c3f59.webp",
+      "x": 2314,
+      "y": 833,
+      "file": "Screenshot SS High Halls 06.png"
+    },
+    {
+      "id": "ss-high-halls-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/9273842d6633.webp",
+      "x": 2314,
+      "y": 833,
+      "file": "Screenshot SS High Halls Arena 1.png"
+    },
+    {
+      "id": "ss-hunter-s-march-03",
+      "picture": "/universes/hollow-knight/carte-silksong/dd6764bcbc4c.webp",
+      "x": 2872,
+      "y": 2588,
+      "file": "Screenshot SS Hunter's March 03.png"
+    },
+    {
+      "id": "ss-hunter-s-march-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/ab26caa5cddf.webp",
+      "x": 2349,
+      "y": 2665,
+      "file": "Screenshot SS Hunter's March Arena 1.png"
+    },
+    {
+      "id": "ss-hunter-s-march-arena-2",
+      "picture": "/universes/hollow-knight/carte-silksong/579801978d53.webp",
+      "x": 3096,
+      "y": 2624,
+      "file": "Screenshot SS Hunter's March Arena 2.png"
+    },
+    {
+      "id": "ss-hunter-s-march-arena-3-act-3",
+      "picture": "/universes/hollow-knight/carte-silksong/05137c2e9966.webp",
+      "x": 2872,
+      "y": 2588,
+      "file": "Screenshot SS Hunter's March Arena 3 Act 3.png"
+    },
+    {
+      "id": "ss-hunter-s-march-arena-4",
+      "picture": "/universes/hollow-knight/carte-silksong/f6c415490b94.webp",
+      "x": 3136,
+      "y": 2438,
+      "file": "Screenshot SS Hunter's March Arena 4.png"
+    },
+    {
+      "id": "ss-hunter-s-march-arena-5",
+      "picture": "/universes/hollow-knight/carte-silksong/ec2f8e37c076.webp",
+      "x": 3136,
+      "y": 2438,
+      "file": "Screenshot SS Hunter's March Arena 5.png"
+    },
+    {
+      "id": "ss-huntress-01",
+      "picture": "/universes/hollow-knight/carte-silksong/31dbbb8ed9d8.webp",
+      "x": 3818,
+      "y": 974,
+      "file": "Screenshot SS Huntress 01.png"
+    },
+    {
+      "id": "ss-injector-band-room",
+      "picture": "/universes/hollow-knight/carte-silksong/ef7676218b6e.webp",
+      "x": 2763,
+      "y": 1366,
+      "file": "Screenshot SS Injector Band Room.png"
+    },
+    {
+      "id": "ss-jubilana-01",
+      "picture": "/universes/hollow-knight/carte-silksong/19d499a8b494.webp",
+      "x": 3300,
+      "y": 919,
+      "file": "Screenshot SS Jubilana 01.png"
+    },
+    {
+      "id": "ss-jubilana-02",
+      "picture": "/universes/hollow-knight/carte-silksong/b6405f693f31.webp",
+      "x": 3396,
+      "y": 822,
+      "file": "Screenshot SS Jubilana 02.png"
+    },
+    {
+      "id": "ss-jubilana-03",
+      "picture": "/universes/hollow-knight/carte-silksong/1673f048ce87.webp",
+      "x": 3008,
+      "y": 1064,
+      "file": "Screenshot SS Jubilana 03.png"
+    },
+    {
+      "id": "ss-jubilana-04",
+      "picture": "/universes/hollow-knight/carte-silksong/2b420c5d6d56.webp",
+      "x": 2315,
+      "y": 839,
+      "file": "Screenshot SS Jubilana 04.png"
+    },
+    {
+      "id": "ss-kilik-02",
+      "picture": "/universes/hollow-knight/carte-silksong/49b106af8660.webp",
+      "x": 3036,
+      "y": 767,
+      "file": "Screenshot SS Kilik 02.png"
+    },
+    {
+      "id": "ss-kratt-01",
+      "picture": "/universes/hollow-knight/carte-silksong/cf2416accdcb.webp",
+      "x": 3384,
+      "y": 2075,
+      "file": "Screenshot SS Kratt 01.png"
+    },
+    {
+      "id": "ss-lace-01",
+      "picture": "/universes/hollow-knight/carte-silksong/1a1c0a7346b1.webp",
+      "x": 2938,
+      "y": 2840,
+      "file": "Screenshot SS Lace 01.png"
+    },
+    {
+      "id": "ss-lace-02",
+      "picture": "/universes/hollow-knight/carte-silksong/1f799e56d7cb.webp",
+      "x": 2684,
+      "y": 392,
+      "file": "Screenshot SS Lace 02.png"
+    },
+    {
+      "id": "ss-lace-03",
+      "picture": "/universes/hollow-knight/carte-silksong/3b786519485c.webp",
+      "x": 1081,
+      "y": 2153,
+      "file": "Screenshot SS Lace 03.png"
+    },
+    {
+      "id": "ss-lace-04",
+      "picture": "/universes/hollow-knight/carte-silksong/fb2ff30d7695.webp",
+      "x": 3256,
+      "y": 2023,
+      "file": "Screenshot SS Lace 04.png"
+    },
+    {
+      "id": "ss-lavalarga-01",
+      "picture": "/universes/hollow-knight/carte-silksong/b2bebc42334c.webp",
+      "x": 2977,
+      "y": 3206,
+      "file": "Screenshot SS Lavalarga 01.png"
+    },
+    {
+      "id": "ss-learned-pilgrim",
+      "picture": "/universes/hollow-knight/carte-silksong/db86674baae8.webp",
+      "x": 1854,
+      "y": 2494,
+      "file": "Screenshot SS Learned Pilgrim.png"
+    },
+    {
+      "id": "ss-loam-01",
+      "picture": "/universes/hollow-knight/carte-silksong/b72b7326f11f.webp",
+      "x": 2310,
+      "y": 1640,
+      "file": "Screenshot SS Loam 01.png"
+    },
+    {
+      "id": "ss-longpin-room",
+      "picture": "/universes/hollow-knight/carte-silksong/38552dccf53f.webp",
+      "x": 2135,
+      "y": 2293,
+      "file": "Screenshot SS Longpin Room.png"
+    },
+    {
+      "id": "ss-lost-garmond-01",
+      "picture": "/universes/hollow-knight/carte-silksong/b7ef469edd38.webp",
+      "x": 629,
+      "y": 1767,
+      "file": "Screenshot SS Lost Garmond 01.png"
+    },
+    {
+      "id": "ss-loyal-mergwin-01",
+      "picture": "/universes/hollow-knight/carte-silksong/36032d93830e.webp",
+      "x": 2554,
+      "y": 1069,
+      "file": "Screenshot SS Loyal Mergwin 01.png"
+    },
+    {
+      "id": "ss-loyal-mergwin-02",
+      "picture": "/universes/hollow-knight/carte-silksong/40861a8959fd.webp",
+      "x": 2554,
+      "y": 1069,
+      "file": "Screenshot SS Loyal Mergwin 02.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-01",
+      "picture": "/universes/hollow-knight/carte-silksong/2a0a82cc51b9.webp",
+      "x": 1296,
+      "y": 2786,
+      "file": "Screenshot SS Map and Quill (Silksong) 01.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-02",
+      "picture": "/universes/hollow-knight/carte-silksong/c5b203ee9d00.webp",
+      "x": 1460,
+      "y": 2651,
+      "file": "Screenshot SS Map and Quill (Silksong) 02.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-03",
+      "picture": "/universes/hollow-knight/carte-silksong/d5783f881619.webp",
+      "x": 2753,
+      "y": 2851,
+      "file": "Screenshot SS Map and Quill (Silksong) 03.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-04",
+      "picture": "/universes/hollow-knight/carte-silksong/53fb1d303cc0.webp",
+      "x": 3731,
+      "y": 2862,
+      "file": "Screenshot SS Map and Quill (Silksong) 04.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-05",
+      "picture": "/universes/hollow-knight/carte-silksong/300cab560557.webp",
+      "x": 827,
+      "y": 2502,
+      "file": "Screenshot SS Map and Quill (Silksong) 05.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-06",
+      "picture": "/universes/hollow-knight/carte-silksong/601f3424c269.webp",
+      "x": 2874,
+      "y": 2584,
+      "file": "Screenshot SS Map and Quill (Silksong) 06.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-07",
+      "picture": "/universes/hollow-knight/carte-silksong/ac20bdc2ba59.webp",
+      "x": 3336,
+      "y": 2615,
+      "file": "Screenshot SS Map and Quill (Silksong) 07.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-08",
+      "picture": "/universes/hollow-knight/carte-silksong/dee57eceacc6.webp",
+      "x": 3857,
+      "y": 2203,
+      "file": "Screenshot SS Map and Quill (Silksong) 08.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-09",
+      "picture": "/universes/hollow-knight/carte-silksong/5936851840a2.webp",
+      "x": 2342,
+      "y": 2302,
+      "file": "Screenshot SS Map and Quill (Silksong) 09.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-10",
+      "picture": "/universes/hollow-knight/carte-silksong/78f35d60a451.webp",
+      "x": 1727,
+      "y": 2325,
+      "file": "Screenshot SS Map and Quill (Silksong) 10.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-11",
+      "picture": "/universes/hollow-knight/carte-silksong/788fc6daea24.webp",
+      "x": 1235,
+      "y": 1973,
+      "file": "Screenshot SS Map and Quill (Silksong) 11.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-12",
+      "picture": "/universes/hollow-knight/carte-silksong/5084e2e7085f.webp",
+      "x": 3406,
+      "y": 1906,
+      "file": "Screenshot SS Map and Quill (Silksong) 12.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-13",
+      "picture": "/universes/hollow-knight/carte-silksong/1b121ee009e8.webp",
+      "x": 1046,
+      "y": 1205,
+      "file": "Screenshot SS Map and Quill (Silksong) 13.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-14",
+      "picture": "/universes/hollow-knight/carte-silksong/292b73d74c95.webp",
+      "x": 803,
+      "y": 1498,
+      "file": "Screenshot SS Map and Quill (Silksong) 14.png"
+    },
+    {
+      "id": "ss-map-and-quill-silksong-15",
+      "picture": "/universes/hollow-knight/carte-silksong/418e4bce3bf1.webp",
+      "x": 4040,
+      "y": 1535,
+      "file": "Screenshot SS Map and Quill (Silksong) 15.png"
+    },
+    {
+      "id": "ss-marrowmaw-03",
+      "picture": "/universes/hollow-knight/carte-silksong/70c595f4d47f.webp",
+      "x": 3119,
+      "y": 823,
+      "file": "Screenshot SS Marrowmaw 03.png"
+    },
+    {
+      "id": "ss-marrowmaw-04",
+      "picture": "/universes/hollow-knight/carte-silksong/c036c16d813d.webp",
+      "x": 1213,
+      "y": 2972,
+      "file": "Screenshot SS Marrowmaw 04.png"
+    },
+    {
+      "id": "ss-mask-maker-01",
+      "picture": "/universes/hollow-knight/carte-silksong/d950de4959e2.webp",
+      "x": 460,
+      "y": 501,
+      "file": "Screenshot SS Mask Maker 01.png"
+    },
+    {
+      "id": "ss-mask-shard-02",
+      "picture": "/universes/hollow-knight/carte-silksong/43c9e0a483aa.webp",
+      "x": 763,
+      "y": 2649,
+      "file": "Screenshot SS Mask Shard 02.png"
+    },
+    {
+      "id": "ss-mask-shard-03",
+      "picture": "/universes/hollow-knight/carte-silksong/7cf876eedef5.webp",
+      "x": 2525,
+      "y": 2791,
+      "file": "Screenshot SS Mask Shard 03.png"
+    },
+    {
+      "id": "ss-mask-shard-04",
+      "picture": "/universes/hollow-knight/carte-silksong/3002ef5d48fd.webp",
+      "x": 3837,
+      "y": 2848,
+      "file": "Screenshot SS Mask Shard 04.png"
+    },
+    {
+      "id": "ss-mask-shard-05",
+      "picture": "/universes/hollow-knight/carte-silksong/4464f02061fe.webp",
+      "x": 1823,
+      "y": 2170,
+      "file": "Screenshot SS Mask Shard 05.png"
+    },
+    {
+      "id": "ss-mask-shard-06",
+      "picture": "/universes/hollow-knight/carte-silksong/f05e43109955.webp",
+      "x": 1754,
+      "y": 2960,
+      "file": "Screenshot SS Mask Shard 06.png"
+    },
+    {
+      "id": "ss-mask-shard-08",
+      "picture": "/universes/hollow-knight/carte-silksong/2c6ff9b204c5.webp",
+      "x": 3563,
+      "y": 2641,
+      "file": "Screenshot SS Mask Shard 08.png"
+    },
+    {
+      "id": "ss-mask-shard-09",
+      "picture": "/universes/hollow-knight/carte-silksong/d3f69607619e.webp",
+      "x": 3415,
+      "y": 1104,
+      "file": "Screenshot SS Mask Shard 09.png"
+    },
+    {
+      "id": "ss-mask-shard-11",
+      "picture": "/universes/hollow-knight/carte-silksong/e92d4a14b793.webp",
+      "x": 4435,
+      "y": 2928,
+      "file": "Screenshot SS Mask Shard 11.png"
+    },
+    {
+      "id": "ss-mask-shard-12",
+      "picture": "/universes/hollow-knight/carte-silksong/d8ed6e92511a.webp",
+      "x": 253,
+      "y": 1046,
+      "file": "Screenshot SS Mask Shard 12.png"
+    },
+    {
+      "id": "ss-mask-shard-13",
+      "picture": "/universes/hollow-knight/carte-silksong/b85c90b40830.webp",
+      "x": 1525,
+      "y": 789,
+      "file": "Screenshot SS Mask Shard 13.png"
+    },
+    {
+      "id": "ss-mask-shard-14",
+      "picture": "/universes/hollow-knight/carte-silksong/a9831dac5271.webp",
+      "x": 4537,
+      "y": 1330,
+      "file": "Screenshot SS Mask Shard 14.png"
+    },
+    {
+      "id": "ss-memoria-01",
+      "picture": "/universes/hollow-knight/carte-silksong/f83712385025.webp",
+      "x": 2906,
+      "y": 671,
+      "file": "Screenshot SS Memoria 01.png"
+    },
+    {
+      "id": "ss-memoria-02",
+      "picture": "/universes/hollow-knight/carte-silksong/4aedd6b8e360.webp",
+      "x": 3174,
+      "y": 637,
+      "file": "Screenshot SS Memoria 02.png"
+    },
+    {
+      "id": "ss-memory-locket-01",
+      "picture": "/universes/hollow-knight/carte-silksong/7e2a4839e159.webp",
+      "x": 3444,
+      "y": 2618,
+      "file": "Screenshot SS Memory Locket 01.png"
+    },
+    {
+      "id": "ss-memory-locket-03",
+      "picture": "/universes/hollow-knight/carte-silksong/84a0db06e8b3.webp",
+      "x": 1853,
+      "y": 2494,
+      "file": "Screenshot SS Memory Locket 03.png"
+    },
+    {
+      "id": "ss-memory-locket-04",
+      "picture": "/universes/hollow-knight/carte-silksong/915c2f2bc9df.webp",
+      "x": 558,
+      "y": 2705,
+      "file": "Screenshot SS Memory Locket 04.png"
+    },
+    {
+      "id": "ss-memory-locket-05",
+      "picture": "/universes/hollow-knight/carte-silksong/cd8b15eb59d3.webp",
+      "x": 965,
+      "y": 2001,
+      "file": "Screenshot SS Memory Locket 05.png"
+    },
+    {
+      "id": "ss-memory-locket-06",
+      "picture": "/universes/hollow-knight/carte-silksong/c8218d9729f3.webp",
+      "x": 3465,
+      "y": 1523,
+      "file": "Screenshot SS Memory Locket 06.png"
+    },
+    {
+      "id": "ss-memory-locket-08",
+      "picture": "/universes/hollow-knight/carte-silksong/d6645c86da7e.webp",
+      "x": 2299,
+      "y": 1545,
+      "file": "Screenshot SS Memory Locket 08.png"
+    },
+    {
+      "id": "ss-memory-locket-09",
+      "picture": "/universes/hollow-knight/carte-silksong/2d44ddc379ad.webp",
+      "x": 2800,
+      "y": 3227,
+      "file": "Screenshot SS Memory Locket 09.png"
+    },
+    {
+      "id": "ss-memory-locket-10",
+      "picture": "/universes/hollow-knight/carte-silksong/8c5be32865b4.webp",
+      "x": 3561,
+      "y": 1038,
+      "file": "Screenshot SS Memory Locket 10.png"
+    },
+    {
+      "id": "ss-memory-locket-12",
+      "picture": "/universes/hollow-knight/carte-silksong/9febc10557d7.webp",
+      "x": 3130,
+      "y": 2176,
+      "file": "Screenshot SS Memory Locket 12.png"
+    },
+    {
+      "id": "ss-memory-locket-13",
+      "picture": "/universes/hollow-knight/carte-silksong/32e17570735b.webp",
+      "x": 2952,
+      "y": 730,
+      "file": "Screenshot SS Memory Locket 13.png"
+    },
+    {
+      "id": "ss-memory-locket-14",
+      "picture": "/universes/hollow-knight/carte-silksong/4825a933d9a5.webp",
+      "x": 1509,
+      "y": 1122,
+      "file": "Screenshot SS Memory Locket 14.png"
+    },
+    {
+      "id": "ss-memory-locket-15",
+      "picture": "/universes/hollow-knight/carte-silksong/bd776f18859e.webp",
+      "x": 4368,
+      "y": 1272,
+      "file": "Screenshot SS Memory Locket 15.png"
+    },
+    {
+      "id": "ss-mister-mushroom-01",
+      "picture": "/universes/hollow-knight/carte-silksong/2e9b4f68efad.webp",
+      "x": 4518,
+      "y": 2947,
+      "file": "Screenshot SS Mister Mushroom 01.png"
+    },
+    {
+      "id": "ss-mister-mushroom-02",
+      "picture": "/universes/hollow-knight/carte-silksong/24bb9c4dde5c.webp",
+      "x": 2764,
+      "y": 1990,
+      "file": "Screenshot SS Mister Mushroom 02.png"
+    },
+    {
+      "id": "ss-mitemother-01",
+      "picture": "/universes/hollow-knight/carte-silksong/0e41bd464203.webp",
+      "x": 2923,
+      "y": 2332,
+      "file": "Screenshot SS Mitemother 01.png"
+    },
+    {
+      "id": "ss-moorwing-01",
+      "picture": "/universes/hollow-knight/carte-silksong/ba6aaf2daa95.webp",
+      "x": 2590,
+      "y": 2338,
+      "file": "Screenshot SS Moorwing 01.png"
+    },
+    {
+      "id": "ss-moorwing-02",
+      "picture": "/universes/hollow-knight/carte-silksong/a18e2f2084bf.webp",
+      "x": 2903,
+      "y": 2254,
+      "file": "Screenshot SS Moorwing 02.png"
+    },
+    {
+      "id": "ss-moss-grotto-14",
+      "picture": "/universes/hollow-knight/carte-silksong/ccca7935d836.webp",
+      "x": 1498,
+      "y": 2558,
+      "file": "Screenshot SS Moss Grotto 14.png"
+    },
+    {
+      "id": "ss-moss-grotto-16",
+      "picture": "/universes/hollow-knight/carte-silksong/f4d0123c5d33.webp",
+      "x": 562,
+      "y": 2843,
+      "file": "Screenshot SS Moss Grotto 16.png"
+    },
+    {
+      "id": "ss-moss-grotto-23",
+      "picture": "/universes/hollow-knight/carte-silksong/6cfaf9c99e5f.webp",
+      "x": 1300,
+      "y": 2546,
+      "file": "Screenshot SS Moss Grotto 23.png"
+    },
+    {
+      "id": "ss-moss-mother-01",
+      "picture": "/universes/hollow-knight/carte-silksong/5b4da1a2513b.webp",
+      "x": 919,
+      "y": 2853,
+      "file": "Screenshot SS Moss Mother 01.png"
+    },
+    {
+      "id": "ss-moss-mother-02",
+      "picture": "/universes/hollow-knight/carte-silksong/0c845a5b8061.webp",
+      "x": 880,
+      "y": 3056,
+      "file": "Screenshot SS Moss Mother 02.png"
+    },
+    {
+      "id": "ss-moss-mother-03",
+      "picture": "/universes/hollow-knight/carte-silksong/f8b983cb5f1d.webp",
+      "x": 986,
+      "y": 2969,
+      "file": "Screenshot SS Moss Mother 03.png"
+    },
+    {
+      "id": "ss-mossberry-01",
+      "picture": "/universes/hollow-knight/carte-silksong/216f55cacfc3.webp",
+      "x": 1006,
+      "y": 2960,
+      "file": "Screenshot SS Mossberry 01.png"
+    },
+    {
+      "id": "ss-mossberry-02",
+      "picture": "/universes/hollow-knight/carte-silksong/fa7e9b3561a3.webp",
+      "x": 1169,
+      "y": 2883,
+      "file": "Screenshot SS Mossberry 02.png"
+    },
+    {
+      "id": "ss-mossberry-03",
+      "picture": "/universes/hollow-knight/carte-silksong/725d269986cc.webp",
+      "x": 1443,
+      "y": 2583,
+      "file": "Screenshot SS Mossberry 03.png"
+    },
+    {
+      "id": "ss-mossberry-04",
+      "picture": "/universes/hollow-knight/carte-silksong/5a7140211c43.webp",
+      "x": 1248,
+      "y": 2748,
+      "file": "Screenshot SS Mossberry 04.png"
+    },
+    {
+      "id": "ss-mossberry-05",
+      "picture": "/universes/hollow-knight/carte-silksong/a6df4ca34bbd.webp",
+      "x": 1389,
+      "y": 2721,
+      "file": "Screenshot SS Mossberry 05.png"
+    },
+    {
+      "id": "ss-mossberry-06",
+      "picture": "/universes/hollow-knight/carte-silksong/27a83d8f2fe5.webp",
+      "x": 666,
+      "y": 2785,
+      "file": "Screenshot SS Mossberry 06.png"
+    },
+    {
+      "id": "ss-mossberry-07",
+      "picture": "/universes/hollow-knight/carte-silksong/c0bc52e4a139.webp",
+      "x": 1125,
+      "y": 3046,
+      "file": "Screenshot SS Mossberry 07.png"
+    },
+    {
+      "id": "ss-mossberry-08",
+      "picture": "/universes/hollow-knight/carte-silksong/6781e29c4312.webp",
+      "x": 3067,
+      "y": 818,
+      "file": "Screenshot SS Mossberry 08.png"
+    },
+    {
+      "id": "ss-mottled-skarr-02",
+      "picture": "/universes/hollow-knight/carte-silksong/0a37124649b2.webp",
+      "x": 2972,
+      "y": 2478,
+      "file": "Screenshot SS Mottled Skarr 02.png"
+    },
+    {
+      "id": "ss-old-penitent",
+      "picture": "/universes/hollow-knight/carte-silksong/11d8a81d203c.webp",
+      "x": 1543,
+      "y": 1026,
+      "file": "Screenshot SS Old Penitent.png"
+    },
+    {
+      "id": "ss-overgrown-pilgrim-03",
+      "picture": "/universes/hollow-knight/carte-silksong/894c93df2cf1.webp",
+      "x": 907,
+      "y": 2577,
+      "file": "Screenshot SS Overgrown Pilgrim 03.png"
+    },
+    {
+      "id": "ss-pale-oil-01",
+      "picture": "/universes/hollow-knight/carte-silksong/9565c51362f7.webp",
+      "x": 2999,
+      "y": 1037,
+      "file": "Screenshot SS Pale Oil 01.png"
+    },
+    {
+      "id": "ss-pavo-01",
+      "picture": "/universes/hollow-knight/carte-silksong/e085af9a9763.webp",
+      "x": 2310,
+      "y": 2339,
+      "file": "Screenshot SS Pavo 01.png"
+    },
+    {
+      "id": "ss-pebb-01",
+      "picture": "/universes/hollow-knight/carte-silksong/a55ff629589a.webp",
+      "x": 1276,
+      "y": 2821,
+      "file": "Screenshot SS Pebb 01.png"
+    },
+    {
+      "id": "ss-pebb-02",
+      "picture": "/universes/hollow-knight/carte-silksong/efff886146e3.webp",
+      "x": 2305,
+      "y": 2775,
+      "file": "Screenshot SS Pebb 02.png"
+    },
+    {
+      "id": "ss-phacia-02",
+      "picture": "/universes/hollow-knight/carte-silksong/e5f996dacac2.webp",
+      "x": 3170,
+      "y": 717,
+      "file": "Screenshot SS Phacia 02.png"
+    },
+    {
+      "id": "ss-pharlid-04",
+      "picture": "/universes/hollow-knight/carte-silksong/c146843c102f.webp",
+      "x": 378,
+      "y": 1702,
+      "file": "Screenshot SS Pharlid 04.png"
+    },
+    {
+      "id": "ss-pharlid-05",
+      "picture": "/universes/hollow-knight/carte-silksong/93e5bdb9237e.webp",
+      "x": 3317,
+      "y": 1472,
+      "file": "Screenshot SS Pharlid 05.png"
+    },
+    {
+      "id": "ss-pharlid-06",
+      "picture": "/universes/hollow-knight/carte-silksong/baf309adcdd0.webp",
+      "x": 3607,
+      "y": 869,
+      "file": "Screenshot SS Pharlid 06.png"
+    },
+    {
+      "id": "ss-pilgrim-bellbearer-02",
+      "picture": "/universes/hollow-knight/carte-silksong/f82243ee2c3d.webp",
+      "x": 714,
+      "y": 1978,
+      "file": "Screenshot SS Pilgrim Bellbearer 02.png"
+    },
+    {
+      "id": "ss-pilgrim-groveller-03",
+      "picture": "/universes/hollow-knight/carte-silksong/b4cb76a5a136.webp",
+      "x": 3527,
+      "y": 2191,
+      "file": "Screenshot SS Pilgrim Groveller 03.png"
+    },
+    {
+      "id": "ss-pilgrim-groveller-04",
+      "picture": "/universes/hollow-knight/carte-silksong/04d339459113.webp",
+      "x": 792,
+      "y": 2001,
+      "file": "Screenshot SS Pilgrim Groveller 04.png"
+    },
+    {
+      "id": "ss-pilgrim-guide-01",
+      "picture": "/universes/hollow-knight/carte-silksong/1b2bf818f7a7.webp",
+      "x": 2250,
+      "y": 2709,
+      "file": "Screenshot SS Pilgrim Guide 01.png"
+    },
+    {
+      "id": "ss-pilgrim-guide-04",
+      "picture": "/universes/hollow-knight/carte-silksong/53ea82437de2.webp",
+      "x": 1412,
+      "y": 2264,
+      "file": "Screenshot SS Pilgrim Guide 04.png"
+    },
+    {
+      "id": "ss-pilgrim-hornfly-02",
+      "picture": "/universes/hollow-knight/carte-silksong/afe8abc84c08.webp",
+      "x": 4544,
+      "y": 2954,
+      "file": "Screenshot SS Pilgrim Hornfly 02.png"
+    },
+    {
+      "id": "ss-pilgrim-hornfly-03",
+      "picture": "/universes/hollow-knight/carte-silksong/1d26818386c5.webp",
+      "x": 891,
+      "y": 2577,
+      "file": "Screenshot SS Pilgrim Hornfly 03.png"
+    },
+    {
+      "id": "ss-pilgrim-hornfly-05",
+      "picture": "/universes/hollow-knight/carte-silksong/5c930b9f91dd.webp",
+      "x": 2582,
+      "y": 2332,
+      "file": "Screenshot SS Pilgrim Hornfly 05.png"
+    },
+    {
+      "id": "ss-pilgrim-hulk-01",
+      "picture": "/universes/hollow-knight/carte-silksong/15e22e3c8b2c.webp",
+      "x": 562,
+      "y": 2833,
+      "file": "Screenshot SS Pilgrim Hulk 01.png"
+    },
+    {
+      "id": "ss-pilgrim-hulk-03",
+      "picture": "/universes/hollow-knight/carte-silksong/624a6762cd91.webp",
+      "x": 2526,
+      "y": 2794,
+      "file": "Screenshot SS Pilgrim Hulk 03.png"
+    },
+    {
+      "id": "ss-pilgrim-hulk-04",
+      "picture": "/universes/hollow-knight/carte-silksong/7c5fc6e9262f.webp",
+      "x": 1414,
+      "y": 2263,
+      "file": "Screenshot SS Pilgrim Hulk 04.png"
+    },
+    {
+      "id": "ss-pilgrim-pouncer-06",
+      "picture": "/universes/hollow-knight/carte-silksong/885fc5e6a05c.webp",
+      "x": 1415,
+      "y": 2263,
+      "file": "Screenshot SS Pilgrim Pouncer 06.png"
+    },
+    {
+      "id": "ss-pilgrim-pouncer-08",
+      "picture": "/universes/hollow-knight/carte-silksong/8bfca39c4add.webp",
+      "x": 886,
+      "y": 2000,
+      "file": "Screenshot SS Pilgrim Pouncer 08.png"
+    },
+    {
+      "id": "ss-pinstress-01",
+      "picture": "/universes/hollow-knight/carte-silksong/c31a7f27b979.webp",
+      "x": 476,
+      "y": 1860,
+      "file": "Screenshot SS Pinstress 01.png"
+    },
+    {
+      "id": "ss-pinstress-02",
+      "picture": "/universes/hollow-knight/carte-silksong/aba758d717ca.webp",
+      "x": 1164,
+      "y": 662,
+      "file": "Screenshot SS Pinstress 02.png"
+    },
+    {
+      "id": "ss-pinstress-27",
+      "picture": "/universes/hollow-knight/carte-silksong/ceb6887384b0.webp",
+      "x": 1164,
+      "y": 662,
+      "file": "Screenshot SS Pinstress 27.png"
+    },
+    {
+      "id": "ss-plasmified-zango-01",
+      "picture": "/universes/hollow-knight/carte-silksong/6adeea2938f6.webp",
+      "x": 368,
+      "y": 2676,
+      "file": "Screenshot SS Plasmified Zango 01.png"
+    },
+    {
+      "id": "ss-psalm-cylinder-01",
+      "picture": "/universes/hollow-knight/carte-silksong/9704a4a51a3e.webp",
+      "x": 3530,
+      "y": 1045,
+      "file": "Screenshot SS Psalm Cylinder 01.png"
+    },
+    {
+      "id": "ss-psalm-cylinder-03",
+      "picture": "/universes/hollow-knight/carte-silksong/73a062452d12.webp",
+      "x": 2430,
+      "y": 742,
+      "file": "Screenshot SS Psalm Cylinder 03.png"
+    },
+    {
+      "id": "ss-psalm-cylinder-05",
+      "picture": "/universes/hollow-knight/carte-silksong/304f4802b6ec.webp",
+      "x": 3429,
+      "y": 978,
+      "file": "Screenshot SS Psalm Cylinder 05.png"
+    },
+    {
+      "id": "ss-puny-penitent-01",
+      "picture": "/universes/hollow-knight/carte-silksong/c662c7fc6fed.webp",
+      "x": 1326,
+      "y": 935,
+      "file": "Screenshot SS Puny Penitent 01.png"
+    },
+    {
+      "id": "ss-quick-sling-room",
+      "picture": "/universes/hollow-knight/carte-silksong/312e823f511b.webp",
+      "x": 4056,
+      "y": 1325,
+      "file": "Screenshot SS Quick Sling Room.png"
+    },
+    {
+      "id": "ss-relic-seeker-scrounge-01",
+      "picture": "/universes/hollow-knight/carte-silksong/e7a4c1dd03a1.webp",
+      "x": 2291,
+      "y": 2302,
+      "file": "Screenshot SS Relic Seeker Scrounge 01.png"
+    },
+    {
+      "id": "ss-resting-spot-far-fields",
+      "picture": "/universes/hollow-knight/carte-silksong/c53e3291cb0a.webp",
+      "x": 4301,
+      "y": 2873,
+      "file": "Screenshot SS Resting Spot Far Fields.png"
+    },
+    {
+      "id": "ss-resting-spot-high-halls",
+      "picture": "/universes/hollow-knight/carte-silksong/960625f98408.webp",
+      "x": 2498,
+      "y": 487,
+      "file": "Screenshot SS Resting Spot High Halls.png"
+    },
+    {
+      "id": "ss-resting-spot-moss-grotto",
+      "picture": "/universes/hollow-knight/carte-silksong/b6e4076d8e69.webp",
+      "x": 1118,
+      "y": 2279,
+      "file": "Screenshot SS Resting Spot Moss Grotto.png"
+    },
+    {
+      "id": "ss-resting-spot-putrified-ducts",
+      "picture": "/universes/hollow-knight/carte-silksong/d5568665ba43.webp",
+      "x": 4895,
+      "y": 926,
+      "file": "Screenshot SS Resting Spot Putrified Ducts.png"
+    },
+    {
+      "id": "ss-resting-spot-sands-of-karak",
+      "picture": "/universes/hollow-knight/carte-silksong/4fd6d47cd998.webp",
+      "x": 373,
+      "y": 1313,
+      "file": "Screenshot SS Resting Spot Sands of Karak.png"
+    },
+    {
+      "id": "ss-resting-spot-shellwood",
+      "picture": "/universes/hollow-knight/carte-silksong/6a6303424d90.webp",
+      "x": 1963,
+      "y": 2014,
+      "file": "Screenshot SS Resting Spot Shellwood.png"
+    },
+    {
+      "id": "ss-rhinogrund-02",
+      "picture": "/universes/hollow-knight/carte-silksong/c8291d3d6476.webp",
+      "x": 3501,
+      "y": 2845,
+      "file": "Screenshot SS Rhinogrund 02.png"
+    },
+    {
+      "id": "ss-rhinogrund-03",
+      "picture": "/universes/hollow-knight/carte-silksong/444b912a788e.webp",
+      "x": 3104,
+      "y": 780,
+      "file": "Screenshot SS Rhinogrund 03.png"
+    },
+    {
+      "id": "ss-roachserver-01",
+      "picture": "/universes/hollow-knight/carte-silksong/98bb62541041.webp",
+      "x": 3790,
+      "y": 1905,
+      "file": "Screenshot SS Roachserver 01.png"
+    },
+    {
+      "id": "ss-rosary-necklace-01",
+      "picture": "/universes/hollow-knight/carte-silksong/768358be591b.webp",
+      "x": 2696,
+      "y": 2571,
+      "file": "Screenshot SS Rosary Necklace 01.png"
+    },
+    {
+      "id": "ss-rosary-necklace-02",
+      "picture": "/universes/hollow-knight/carte-silksong/86b79a385209.webp",
+      "x": 2289,
+      "y": 1198,
+      "file": "Screenshot SS Rosary Necklace 02.png"
+    },
+    {
+      "id": "ss-rosary-necklace-03",
+      "picture": "/universes/hollow-knight/carte-silksong/90afc45580eb.webp",
+      "x": 2445,
+      "y": 1024,
+      "file": "Screenshot SS Rosary Necklace 03.png"
+    },
+    {
+      "id": "ss-rosary-necklace-04",
+      "picture": "/universes/hollow-knight/carte-silksong/a740c0302266.webp",
+      "x": 2549,
+      "y": 1904,
+      "file": "Screenshot SS Rosary Necklace 04.png"
+    },
+    {
+      "id": "ss-rosary-string-01",
+      "picture": "/universes/hollow-knight/carte-silksong/5301572d2645.webp",
+      "x": 4139,
+      "y": 2963,
+      "file": "Screenshot SS Rosary String 01.png"
+    },
+    {
+      "id": "ss-rosary-string-02",
+      "picture": "/universes/hollow-knight/carte-silksong/d35ace5a5ab1.webp",
+      "x": 1950,
+      "y": 2118,
+      "file": "Screenshot SS Rosary String 02.png"
+    },
+    {
+      "id": "ss-rosary-string-03",
+      "picture": "/universes/hollow-knight/carte-silksong/6499735ab6a3.webp",
+      "x": 1750,
+      "y": 2371,
+      "file": "Screenshot SS Rosary String 03.png"
+    },
+    {
+      "id": "ss-rune-harp-01",
+      "picture": "/universes/hollow-knight/carte-silksong/a88e3beb411c.webp",
+      "x": 1614,
+      "y": 2934,
+      "file": "Screenshot SS Rune Harp 01.png"
+    },
+    {
+      "id": "ss-rune-harp-02",
+      "picture": "/universes/hollow-knight/carte-silksong/6c8790090dbe.webp",
+      "x": 4698,
+      "y": 3010,
+      "file": "Screenshot SS Rune Harp 02.png"
+    },
+    {
+      "id": "ss-rune-harp-03",
+      "picture": "/universes/hollow-knight/carte-silksong/2a2f0a163932.webp",
+      "x": 2161,
+      "y": 828,
+      "file": "Screenshot SS Rune Harp 03.png"
+    },
+    {
+      "id": "ss-savage-beastfly-01",
+      "picture": "/universes/hollow-knight/carte-silksong/02aeb91aeeee.webp",
+      "x": 3509,
+      "y": 2576,
+      "file": "Screenshot SS Savage Beastfly 01.png"
+    },
+    {
+      "id": "ss-savage-beastfly-02",
+      "picture": "/universes/hollow-knight/carte-silksong/71b78e97ad0a.webp",
+      "x": 3842,
+      "y": 2942,
+      "file": "Screenshot SS Savage Beastfly 02.png"
+    },
+    {
+      "id": "ss-seamstress-01",
+      "picture": "/universes/hollow-knight/carte-silksong/d89850a8139a.webp",
+      "x": 4036,
+      "y": 2909,
+      "file": "Screenshot SS Seamstress 01.png"
+    },
+    {
+      "id": "ss-second-sentinel-03",
+      "picture": "/universes/hollow-knight/carte-silksong/e433e6867e9e.webp",
+      "x": 2573,
+      "y": 794,
+      "file": "Screenshot SS Second Sentinel 03.png"
+    },
+    {
+      "id": "ss-second-sentinel-06",
+      "picture": "/universes/hollow-knight/carte-silksong/f82f4e8fde2d.webp",
+      "x": 2173,
+      "y": 735,
+      "file": "Screenshot SS Second Sentinel 06.png"
+    },
+    {
+      "id": "ss-seth-02",
+      "picture": "/universes/hollow-knight/carte-silksong/26e9a7f0d029.webp",
+      "x": 3863,
+      "y": 2221,
+      "file": "Screenshot SS Seth 02.png"
+    },
+    {
+      "id": "ss-seth-03",
+      "picture": "/universes/hollow-knight/carte-silksong/87faac7cbff7.webp",
+      "x": 1817,
+      "y": 2121,
+      "file": "Screenshot SS Seth 03.png"
+    },
+    {
+      "id": "ss-seth-04",
+      "picture": "/universes/hollow-knight/carte-silksong/ce158c506ca0.webp",
+      "x": 1623,
+      "y": 1612,
+      "file": "Screenshot SS Seth 04.png"
+    },
+    {
+      "id": "ss-seth-05",
+      "picture": "/universes/hollow-knight/carte-silksong/b3959bb23a63.webp",
+      "x": 4609,
+      "y": 954,
+      "file": "Screenshot SS Seth 05.png"
+    },
+    {
+      "id": "ss-shard-bundle-02",
+      "picture": "/universes/hollow-knight/carte-silksong/9121d2059986.webp",
+      "x": 3092,
+      "y": 3063,
+      "file": "Screenshot SS Shard Bundle 02.png"
+    },
+    {
+      "id": "ss-shard-bundle-03",
+      "picture": "/universes/hollow-knight/carte-silksong/093bbe288d17.webp",
+      "x": 2941,
+      "y": 2148,
+      "file": "Screenshot SS Shard Bundle 03.png"
+    },
+    {
+      "id": "ss-shard-bundle-04",
+      "picture": "/universes/hollow-knight/carte-silksong/20b4f6c8cf1d.webp",
+      "x": 3365,
+      "y": 2121,
+      "file": "Screenshot SS Shard Bundle 04.png"
+    },
+    {
+      "id": "ss-shard-bundle-05",
+      "picture": "/universes/hollow-knight/carte-silksong/62a55137fdbb.webp",
+      "x": 2757,
+      "y": 1612,
+      "file": "Screenshot SS Shard Bundle 05.png"
+    },
+    {
+      "id": "ss-shard-bundle-06",
+      "picture": "/universes/hollow-knight/carte-silksong/4a7a0a851885.webp",
+      "x": 2104,
+      "y": 1705,
+      "file": "Screenshot SS Shard Bundle 06.png"
+    },
+    {
+      "id": "ss-shard-bundle-08",
+      "picture": "/universes/hollow-knight/carte-silksong/cee1db524c83.webp",
+      "x": 3862,
+      "y": 1812,
+      "file": "Screenshot SS Shard Bundle 08.png"
+    },
+    {
+      "id": "ss-shard-bundle-09",
+      "picture": "/universes/hollow-knight/carte-silksong/a71682bb68f8.webp",
+      "x": 1285,
+      "y": 1089,
+      "file": "Screenshot SS Shard Bundle 09.png"
+    },
+    {
+      "id": "ss-shard-bundle-11",
+      "picture": "/universes/hollow-knight/carte-silksong/69f62f93c257.webp",
+      "x": 3525,
+      "y": 829,
+      "file": "Screenshot SS Shard Bundle 11.png"
+    },
+    {
+      "id": "ss-shard-bundle-12",
+      "picture": "/universes/hollow-knight/carte-silksong/d6e2425afaed.webp",
+      "x": 2100,
+      "y": 2006,
+      "file": "Screenshot SS Shard Bundle 12.png"
+    },
+    {
+      "id": "ss-shard-pendant-room",
+      "picture": "/universes/hollow-knight/carte-silksong/5692811de8a5.webp",
+      "x": 1719,
+      "y": 2700,
+      "file": "Screenshot SS Shard Pendant Room.png"
+    },
+    {
+      "id": "ss-shardillard-02",
+      "picture": "/universes/hollow-knight/carte-silksong/c9f2730cfea7.webp",
+      "x": 3945,
+      "y": 2041,
+      "file": "Screenshot SS Shardillard 02.png"
+    },
+    {
+      "id": "ss-shardillard-03",
+      "picture": "/universes/hollow-knight/carte-silksong/b092d4295c29.webp",
+      "x": 3008,
+      "y": 2772,
+      "file": "Screenshot SS Shardillard 03.png"
+    },
+    {
+      "id": "ss-shardillard-04",
+      "picture": "/universes/hollow-knight/carte-silksong/522c350f775d.webp",
+      "x": 1664,
+      "y": 2485,
+      "file": "Screenshot SS Shardillard 04.png"
+    },
+    {
+      "id": "ss-shardillard-05",
+      "picture": "/universes/hollow-knight/carte-silksong/c1c6143fd8cb.webp",
+      "x": 1992,
+      "y": 2597,
+      "file": "Screenshot SS Shardillard 05.png"
+    },
+    {
+      "id": "ss-shardillard-06",
+      "picture": "/universes/hollow-knight/carte-silksong/735c0ebf0231.webp",
+      "x": 4290,
+      "y": 2870,
+      "file": "Screenshot SS Shardillard 06.png"
+    },
+    {
+      "id": "ss-shellwood-01",
+      "picture": "/universes/hollow-knight/carte-silksong/fc97fd5032b2.webp",
+      "x": 1688,
+      "y": 2032,
+      "file": "Screenshot SS Shellwood 01.png"
+    },
+    {
+      "id": "ss-shellwood-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/1bf86d430d7a.webp",
+      "x": 1931,
+      "y": 2229,
+      "file": "Screenshot SS Shellwood Arena 1.png"
+    },
+    {
+      "id": "ss-sherma-01",
+      "picture": "/universes/hollow-knight/carte-silksong/f7d186044f9b.webp",
+      "x": 1473,
+      "y": 2811,
+      "file": "Screenshot SS Sherma 01.png"
+    },
+    {
+      "id": "ss-sherma-02",
+      "picture": "/universes/hollow-knight/carte-silksong/072778617490.webp",
+      "x": 1506,
+      "y": 2609,
+      "file": "Screenshot SS Sherma 02.png"
+    },
+    {
+      "id": "ss-sherma-03",
+      "picture": "/universes/hollow-knight/carte-silksong/11338535c41c.webp",
+      "x": 2338,
+      "y": 2335,
+      "file": "Screenshot SS Sherma 03.png"
+    },
+    {
+      "id": "ss-sherma-04",
+      "picture": "/universes/hollow-knight/carte-silksong/cc9c4e550a75.webp",
+      "x": 1010,
+      "y": 1733,
+      "file": "Screenshot SS Sherma 04.png"
+    },
+    {
+      "id": "ss-sherma-06",
+      "picture": "/universes/hollow-knight/carte-silksong/f0f23c0e4191.webp",
+      "x": 2217,
+      "y": 1146,
+      "file": "Screenshot SS Sherma 06.png"
+    },
+    {
+      "id": "ss-sherma-07",
+      "picture": "/universes/hollow-knight/carte-silksong/416a4027e038.webp",
+      "x": 3256,
+      "y": 914,
+      "file": "Screenshot SS Sherma 07.png"
+    },
+    {
+      "id": "ss-sherma-08",
+      "picture": "/universes/hollow-knight/carte-silksong/291657da7d36.webp",
+      "x": 2788,
+      "y": 1363,
+      "file": "Screenshot SS Sherma 08.png"
+    },
+    {
+      "id": "ss-silk-fly-01",
+      "picture": "/universes/hollow-knight/carte-silksong/d88cb7e9f165.webp",
+      "x": 2573,
+      "y": 794,
+      "file": "Screenshot SS Silk Fly 01.png"
+    },
+    {
+      "id": "ss-silkeater-01",
+      "picture": "/universes/hollow-knight/carte-silksong/9d7e13ef1aa6.webp",
+      "x": 3027,
+      "y": 1979,
+      "file": "Screenshot SS Silkeater 01.png"
+    },
+    {
+      "id": "ss-silkeater-02",
+      "picture": "/universes/hollow-knight/carte-silksong/01ed8f71639b.webp",
+      "x": 1316,
+      "y": 1934,
+      "file": "Screenshot SS Silkeater 02.png"
+    },
+    {
+      "id": "ss-silkeater-03",
+      "picture": "/universes/hollow-knight/carte-silksong/9a69a5dc87e0.webp",
+      "x": 2922,
+      "y": 3111,
+      "file": "Screenshot SS Silkeater 03.png"
+    },
+    {
+      "id": "ss-silkeater-05",
+      "picture": "/universes/hollow-knight/carte-silksong/c11fc2a1c14a.webp",
+      "x": 2637,
+      "y": 1323,
+      "file": "Screenshot SS Silkeater 05.png"
+    },
+    {
+      "id": "ss-silkeater-06",
+      "picture": "/universes/hollow-knight/carte-silksong/5bf7f1bc110c.webp",
+      "x": 2881,
+      "y": 1289,
+      "file": "Screenshot SS Silkeater 06.png"
+    },
+    {
+      "id": "ss-silkshot-01",
+      "picture": "/universes/hollow-knight/carte-silksong/3daf49b89758.webp",
+      "x": 2973,
+      "y": 2906,
+      "file": "Screenshot SS Silkshot 01.png"
+    },
+    {
+      "id": "ss-silkspeed-anklets-01",
+      "picture": "/universes/hollow-knight/carte-silksong/73905184e295.webp",
+      "x": 4814,
+      "y": 2963,
+      "file": "Screenshot SS Silkspeed Anklets 01.png"
+    },
+    {
+      "id": "ss-simple-key-02",
+      "picture": "/universes/hollow-knight/carte-silksong/a53beaa04dc3.webp",
+      "x": 3844,
+      "y": 1688,
+      "file": "Screenshot SS Simple Key 02.png"
+    },
+    {
+      "id": "ss-simple-key-04",
+      "picture": "/universes/hollow-knight/carte-silksong/31d8463869d4.webp",
+      "x": 1513,
+      "y": 1460,
+      "file": "Screenshot SS Simple Key 04.png"
+    },
+    {
+      "id": "ss-sinner-s-road-05",
+      "picture": "/universes/hollow-knight/carte-silksong/4752e474ce54.webp",
+      "x": 3660,
+      "y": 1868,
+      "file": "Screenshot SS Sinner's Road 05.png"
+    },
+    {
+      "id": "ss-sinner-s-road-13",
+      "picture": "/universes/hollow-knight/carte-silksong/f2f7e8e65cf4.webp",
+      "x": 3785,
+      "y": 1905,
+      "file": "Screenshot SS Sinner's Road 13.png"
+    },
+    {
+      "id": "ss-sinner-s-road-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/0634e9182581.webp",
+      "x": 3844,
+      "y": 1688,
+      "file": "Screenshot SS Sinner's Road Arena 1.png"
+    },
+    {
+      "id": "ss-sister-splinter-01",
+      "picture": "/universes/hollow-knight/carte-silksong/07593598b126.webp",
+      "x": 1797,
+      "y": 2052,
+      "file": "Screenshot SS Sister Splinter 01.png"
+    },
+    {
+      "id": "ss-skarr-scout-07",
+      "picture": "/universes/hollow-knight/carte-silksong/ec4652922299.webp",
+      "x": 3237,
+      "y": 2663,
+      "file": "Screenshot SS Skarr Scout 07.png"
+    },
+    {
+      "id": "ss-skarr-stalker-03",
+      "picture": "/universes/hollow-knight/carte-silksong/6dae8589950e.webp",
+      "x": 2919,
+      "y": 2712,
+      "file": "Screenshot SS Skarr Stalker 03.png"
+    },
+    {
+      "id": "ss-skarrlid-02",
+      "picture": "/universes/hollow-knight/carte-silksong/5f9d585e6149.webp",
+      "x": 3140,
+      "y": 2663,
+      "file": "Screenshot SS Skarrlid 02.png"
+    },
+    {
+      "id": "ss-skull-brute-02",
+      "picture": "/universes/hollow-knight/carte-silksong/289b33e1d338.webp",
+      "x": 2981,
+      "y": 775,
+      "file": "Screenshot SS Skull Brute 02.png"
+    },
+    {
+      "id": "ss-skull-brute-04",
+      "picture": "/universes/hollow-knight/carte-silksong/24edb458b326.webp",
+      "x": 2513,
+      "y": 2874,
+      "file": "Screenshot SS Skull Brute 04.png"
+    },
+    {
+      "id": "ss-skull-scuttler-02",
+      "picture": "/universes/hollow-knight/carte-silksong/6da081e6fcba.webp",
+      "x": 2962,
+      "y": 775,
+      "file": "Screenshot SS Skull Scuttler 02.png"
+    },
+    {
+      "id": "ss-skull-scuttler-03",
+      "picture": "/universes/hollow-knight/carte-silksong/e184e6702038.webp",
+      "x": 2875,
+      "y": 2779,
+      "file": "Screenshot SS Skull Scuttler 03.png"
+    },
+    {
+      "id": "ss-skull-tyrant-01",
+      "picture": "/universes/hollow-knight/carte-silksong/47e639cdae1f.webp",
+      "x": 2128,
+      "y": 2704,
+      "file": "Screenshot SS Skull Tyrant 01.png"
+    },
+    {
+      "id": "ss-skull-tyrant-02",
+      "picture": "/universes/hollow-knight/carte-silksong/70ce5be5af5a.webp",
+      "x": 1237,
+      "y": 2815,
+      "file": "Screenshot SS Skull Tyrant 02.png"
+    },
+    {
+      "id": "ss-smelt-shoveller-04",
+      "picture": "/universes/hollow-knight/carte-silksong/c72697f145e9.webp",
+      "x": 2468,
+      "y": 2822,
+      "file": "Screenshot SS Smelt Shoveller 04.png"
+    },
+    {
+      "id": "ss-snare-setter-01",
+      "picture": "/universes/hollow-knight/carte-silksong/6963922f9536.webp",
+      "x": 1429,
+      "y": 2974,
+      "file": "Screenshot SS Snare Setter 01.png"
+    },
+    {
+      "id": "ss-snitchfly-01",
+      "picture": "/universes/hollow-knight/carte-silksong/a1a8c3109874.webp",
+      "x": 3820,
+      "y": 2640,
+      "file": "Screenshot SS Snitchfly 01.png"
+    },
+    {
+      "id": "ss-snitchfly-02",
+      "picture": "/universes/hollow-knight/carte-silksong/cd44c03a6355.webp",
+      "x": 1384,
+      "y": 1260,
+      "file": "Screenshot SS Snitchfly 02.png"
+    },
+    {
+      "id": "ss-snitchfly-03",
+      "picture": "/universes/hollow-knight/carte-silksong/8b3dd0dcb672.webp",
+      "x": 2866,
+      "y": 1293,
+      "file": "Screenshot SS Snitchfly 03.png"
+    },
+    {
+      "id": "ss-snitchfly-04",
+      "picture": "/universes/hollow-knight/carte-silksong/386e4e62d644.webp",
+      "x": 4190,
+      "y": 1679,
+      "file": "Screenshot SS Snitchfly 04.png"
+    },
+    {
+      "id": "ss-snitchfly-05",
+      "picture": "/universes/hollow-knight/carte-silksong/9b1f701796e8.webp",
+      "x": 2402,
+      "y": 826,
+      "file": "Screenshot SS Snitchfly 05.png"
+    },
+    {
+      "id": "ss-spear-skarr-02",
+      "picture": "/universes/hollow-knight/carte-silksong/d24b713bd391.webp",
+      "x": 3775,
+      "y": 2731,
+      "file": "Screenshot SS Spear Skarr 02.png"
+    },
+    {
+      "id": "ss-spear-skarr-03",
+      "picture": "/universes/hollow-knight/carte-silksong/0a1f430eedeb.webp",
+      "x": 3232,
+      "y": 2663,
+      "file": "Screenshot SS Spear Skarr 03.png"
+    },
+    {
+      "id": "ss-spear-skarr-08",
+      "picture": "/universes/hollow-knight/carte-silksong/4dfd44492827.webp",
+      "x": 2245,
+      "y": 2664,
+      "file": "Screenshot SS Spear Skarr 08.png"
+    },
+    {
+      "id": "ss-spool-fragment-10",
+      "picture": "/universes/hollow-knight/carte-silksong/b3b5d24a42af.webp",
+      "x": 3030,
+      "y": 1718,
+      "file": "Screenshot SS Spool Fragment 10.png"
+    },
+    {
+      "id": "ss-spool-fragment-11",
+      "picture": "/universes/hollow-knight/carte-silksong/653f9278bd91.webp",
+      "x": 3605,
+      "y": 2989,
+      "file": "Screenshot SS Spool Fragment 11.png"
+    },
+    {
+      "id": "ss-spool-fragment-12",
+      "picture": "/universes/hollow-knight/carte-silksong/b43c5c5a1050.webp",
+      "x": 2291,
+      "y": 455,
+      "file": "Screenshot SS Spool Fragment 12.png"
+    },
+    {
+      "id": "ss-spool-fragment-13",
+      "picture": "/universes/hollow-knight/carte-silksong/8d7e2aebead9.webp",
+      "x": 2827,
+      "y": 770,
+      "file": "Screenshot SS Spool Fragment 13.png"
+    },
+    {
+      "id": "ss-steel-seer-zi-01",
+      "picture": "/universes/hollow-knight/carte-silksong/8b2c334c2aba.webp",
+      "x": 1402,
+      "y": 1934,
+      "file": "Screenshot SS Steel Seer Zi 01.png"
+    },
+    {
+      "id": "ss-stilkin-01",
+      "picture": "/universes/hollow-knight/carte-silksong/7b743828dd25.webp",
+      "x": 4084,
+      "y": 1059,
+      "file": "Screenshot SS Stilkin 01.png"
+    },
+    {
+      "id": "ss-stilkin-trapper-01",
+      "picture": "/universes/hollow-knight/carte-silksong/3278cca26a2a.webp",
+      "x": 4084,
+      "y": 1059,
+      "file": "Screenshot SS Stilkin Trapper 01.png"
+    },
+    {
+      "id": "ss-summoned-saviour-01",
+      "picture": "/universes/hollow-knight/carte-silksong/ddca1f30c9e3.webp",
+      "x": 291,
+      "y": 2875,
+      "file": "Screenshot SS Summoned Saviour 01.png"
+    },
+    {
+      "id": "ss-surgeon-01",
+      "picture": "/universes/hollow-knight/carte-silksong/9b00c79b85f4.webp",
+      "x": 2783,
+      "y": 1371,
+      "file": "Screenshot SS Surgeon 01.png"
+    },
+    {
+      "id": "ss-surgeon-02",
+      "picture": "/universes/hollow-knight/carte-silksong/b4fe94b80e24.webp",
+      "x": 2783,
+      "y": 1371,
+      "file": "Screenshot SS Surgeon 02.png"
+    },
+    {
+      "id": "ss-surgeon-s-key-01",
+      "picture": "/universes/hollow-knight/carte-silksong/86c1eeafe6d3.webp",
+      "x": 2794,
+      "y": 1329,
+      "file": "Screenshot SS Surgeon's Key 01.png"
+    },
+    {
+      "id": "ss-the-marrow-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/fd312991faf3.webp",
+      "x": 1527,
+      "y": 2786,
+      "file": "Screenshot SS The Marrow Arena 1.png"
+    },
+    {
+      "id": "ss-the-slab-11",
+      "picture": "/universes/hollow-knight/carte-silksong/3955e934855d.webp",
+      "x": 1322,
+      "y": 866,
+      "file": "Screenshot SS The Slab 11.png"
+    },
+    {
+      "id": "ss-the-slab-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/633c0da909b7.webp",
+      "x": 1596,
+      "y": 1025,
+      "file": "Screenshot SS The Slab Arena 1.png"
+    },
+    {
+      "id": "ss-the-slab-arena-2",
+      "picture": "/universes/hollow-knight/carte-silksong/3d9662472e39.webp",
+      "x": 1322,
+      "y": 866,
+      "file": "Screenshot SS The Slab Arena 2.png"
+    },
+    {
+      "id": "ss-the-unravelled-01",
+      "picture": "/universes/hollow-knight/carte-silksong/4f751b3b2aec.webp",
+      "x": 2300,
+      "y": 1472,
+      "file": "Screenshot SS The Unravelled 01.png"
+    },
+    {
+      "id": "ss-the-unravelled-02",
+      "picture": "/universes/hollow-knight/carte-silksong/e926bd637b8b.webp",
+      "x": 2279,
+      "y": 1519,
+      "file": "Screenshot SS The Unravelled 02.png"
+    },
+    {
+      "id": "ss-tipp-pill-01",
+      "picture": "/universes/hollow-knight/carte-silksong/54e549bc54ee.webp",
+      "x": 2247,
+      "y": 2300,
+      "file": "Screenshot SS Tipp & Pill 01.png"
+    },
+    {
+      "id": "ss-tipp-pill-04",
+      "picture": "/universes/hollow-knight/carte-silksong/05d91f4f1cde.webp",
+      "x": 2247,
+      "y": 2300,
+      "file": "Screenshot SS Tipp & Pill 04.png"
+    },
+    {
+      "id": "ss-trobbio-01",
+      "picture": "/universes/hollow-knight/carte-silksong/1e9c2d3b8dda.webp",
+      "x": 3085,
+      "y": 1209,
+      "file": "Screenshot SS Trobbio 01.png"
+    },
+    {
+      "id": "ss-twelfth-architect-01",
+      "picture": "/universes/hollow-knight/carte-silksong/406b8e97165c.webp",
+      "x": 2829,
+      "y": 1530,
+      "file": "Screenshot SS Twelfth Architect 01.png"
+    },
+    {
+      "id": "ss-underworks-06",
+      "picture": "/universes/hollow-knight/carte-silksong/ac80239b9af0.webp",
+      "x": 2579,
+      "y": 1697,
+      "file": "Screenshot SS Underworks 06.png"
+    },
+    {
+      "id": "ss-underworks-11",
+      "picture": "/universes/hollow-knight/carte-silksong/d6cb4506fa96.webp",
+      "x": 2829,
+      "y": 1530,
+      "file": "Screenshot SS Underworks 11.png"
+    },
+    {
+      "id": "ss-underworks-15",
+      "picture": "/universes/hollow-knight/carte-silksong/1d3ef299f2e7.webp",
+      "x": 2744,
+      "y": 1657,
+      "file": "Screenshot SS Underworks 15.png"
+    },
+    {
+      "id": "ss-underworks-arena-1",
+      "picture": "/universes/hollow-knight/carte-silksong/8afbc9ed4048.webp",
+      "x": 2115,
+      "y": 1578,
+      "file": "Screenshot SS Underworks Arena 1.png"
+    },
+    {
+      "id": "ss-underworks-arena-3",
+      "picture": "/universes/hollow-knight/carte-silksong/f47692e65641.webp",
+      "x": 2896,
+      "y": 1610,
+      "file": "Screenshot SS Underworks Arena 3.png"
+    },
+    {
+      "id": "ss-unnamed-skarr-01",
+      "picture": "/universes/hollow-knight/carte-silksong/48742c7ec5af.webp",
+      "x": 3777,
+      "y": 2732,
+      "file": "Screenshot SS Unnamed Skarr 01.png"
+    },
+    {
+      "id": "ss-vaultborn-02",
+      "picture": "/universes/hollow-knight/carte-silksong/4907e69e44a1.webp",
+      "x": 3058,
+      "y": 1139,
+      "file": "Screenshot SS Vaultborn 02.png"
+    },
+    {
+      "id": "ss-vaultborn-06",
+      "picture": "/universes/hollow-knight/carte-silksong/7435c2b7d879.webp",
+      "x": 3109,
+      "y": 933,
+      "file": "Screenshot SS Vaultborn 06.png"
+    },
+    {
+      "id": "ss-vespa-01",
+      "picture": "/universes/hollow-knight/carte-silksong/cd291838a2b2.webp",
+      "x": 847,
+      "y": 2853,
+      "file": "Screenshot SS Vespa 01.png"
+    },
+    {
+      "id": "ss-vicious-caranid-01",
+      "picture": "/universes/hollow-knight/carte-silksong/a5bdf0aa0a10.webp",
+      "x": 3093,
+      "y": 779,
+      "file": "Screenshot SS Vicious Caranid 01.png"
+    },
+    {
+      "id": "ss-vog-01",
+      "picture": "/universes/hollow-knight/carte-silksong/92276a5da21d.webp",
+      "x": 4080,
+      "y": 735,
+      "file": "Screenshot SS Vog 01.png"
+    },
+    {
+      "id": "ss-wardenfly-01",
+      "picture": "/universes/hollow-knight/carte-silksong/984b3be46520.webp",
+      "x": 3222,
+      "y": 2661,
+      "file": "Screenshot SS Wardenfly 01.png"
+    },
+    {
+      "id": "ss-wardenfly-02",
+      "picture": "/universes/hollow-knight/carte-silksong/9162246f2426.webp",
+      "x": 4130,
+      "y": 1569,
+      "file": "Screenshot SS Wardenfly 02.png"
+    },
+    {
+      "id": "ss-wardenfly-03",
+      "picture": "/universes/hollow-knight/carte-silksong/07b8d0c35fc6.webp",
+      "x": 2923,
+      "y": 2252,
+      "file": "Screenshot SS Wardenfly 03.png"
+    },
+    {
+      "id": "ss-wardenfly-07",
+      "picture": "/universes/hollow-knight/carte-silksong/6c707590e630.webp",
+      "x": 1322,
+      "y": 866,
+      "file": "Screenshot SS Wardenfly 07.png"
+    },
+    {
+      "id": "ss-warding-bell-room",
+      "picture": "/universes/hollow-knight/carte-silksong/afe763d5e8d2.webp",
+      "x": 3615,
+      "y": 2899,
+      "file": "Screenshot SS Warding Bell Room.png"
+    },
+    {
+      "id": "ss-weaver-effigy-01",
+      "picture": "/universes/hollow-knight/carte-silksong/e1b75c2b3f4c.webp",
+      "x": 1036,
+      "y": 2718,
+      "file": "Screenshot SS Weaver Effigy 01.png"
+    },
+    {
+      "id": "ss-weaver-effigy-02",
+      "picture": "/universes/hollow-knight/carte-silksong/9c33fb323018.webp",
+      "x": 2073,
+      "y": 2368,
+      "file": "Screenshot SS Weaver Effigy 02.png"
+    },
+    {
+      "id": "ss-weaver-effigy-03",
+      "picture": "/universes/hollow-knight/carte-silksong/769840e79c6f.webp",
+      "x": 1652,
+      "y": 1278,
+      "file": "Screenshot SS Weaver Effigy 03.png"
+    },
+    {
+      "id": "ss-whispering-vaults-01",
+      "picture": "/universes/hollow-knight/carte-silksong/c4750f72bb91.webp",
+      "x": 3109,
+      "y": 933,
+      "file": "Screenshot SS Whispering Vaults 01.png"
+    },
+    {
+      "id": "ss-white-key-01",
+      "picture": "/universes/hollow-knight/carte-silksong/bffd37a876a8.webp",
+      "x": 3339,
+      "y": 907,
+      "file": "Screenshot SS White Key 01.png"
+    },
+    {
+      "id": "ss-whiteward-08",
+      "picture": "/universes/hollow-knight/carte-silksong/7305e593a22a.webp",
+      "x": 2300,
+      "y": 1472,
+      "file": "Screenshot SS Whiteward 08.png"
+    },
+    {
+      "id": "ss-widow-01",
+      "picture": "/universes/hollow-knight/carte-silksong/6d657551102c.webp",
+      "x": 2301,
+      "y": 2222,
+      "file": "Screenshot SS Widow 01.png"
+    },
+    {
+      "id": "ss-winged-lifeseed-02",
+      "picture": "/universes/hollow-knight/carte-silksong/d14e3f6cd9ec.webp",
+      "x": 496,
+      "y": 2836,
+      "file": "Screenshot SS Winged Lifeseed 02.png"
+    },
+    {
+      "id": "ss-winged-pilgrim-01",
+      "picture": "/universes/hollow-knight/carte-silksong/3ecae7059163.webp",
+      "x": 1232,
+      "y": 2222,
+      "file": "Screenshot SS Winged Pilgrim 01.png"
+    },
+    {
+      "id": "ss-winged-pilgrim-02",
+      "picture": "/universes/hollow-knight/carte-silksong/20e43d362e37.webp",
+      "x": 4320,
+      "y": 2947,
+      "file": "Screenshot SS Winged Pilgrim 02.png"
+    },
+    {
+      "id": "ss-winged-pilgrim-05",
+      "picture": "/universes/hollow-knight/carte-silksong/c767ab1dee16.webp",
+      "x": 542,
+      "y": 2833,
+      "file": "Screenshot SS Winged Pilgrim 05.png"
+    },
+    {
+      "id": "ss-winged-pilgrim-08",
+      "picture": "/universes/hollow-knight/carte-silksong/a61bfbb7468c.webp",
+      "x": 4259,
+      "y": 2953,
+      "file": "Screenshot SS Winged Pilgrim 08.png"
+    },
+    {
+      "id": "ss-winged-pilgrim-09",
+      "picture": "/universes/hollow-knight/carte-silksong/42f6b957d3cc.webp",
+      "x": 1210,
+      "y": 2211,
+      "file": "Screenshot SS Winged Pilgrim 09.png"
+    },
+    {
+      "id": "ss-winged-pilgrim-10",
+      "picture": "/universes/hollow-knight/carte-silksong/7b83870e0e3c.webp",
+      "x": 2557,
+      "y": 2336,
+      "file": "Screenshot SS Winged Pilgrim 10.png"
+    },
+    {
+      "id": "ss-winged-pilgrim-bellbearer-02",
+      "picture": "/universes/hollow-knight/carte-silksong/1923c8ddb9e5.webp",
+      "x": 3367,
+      "y": 2179,
+      "file": "Screenshot SS Winged Pilgrim Bellbearer 02.png"
+    },
+    {
+      "id": "ss-winged-pilgrim-bellbearer-04",
+      "picture": "/universes/hollow-knight/carte-silksong/5b9e09fc757c.webp",
+      "x": 1238,
+      "y": 1921,
+      "file": "Screenshot SS Winged Pilgrim Bellbearer 04.png"
+    },
+    {
+      "id": "ss-wispfire-lantern-01",
+      "picture": "/universes/hollow-knight/carte-silksong/c97700e61a81.webp",
+      "x": 2243,
+      "y": 1887,
+      "file": "Screenshot SS Wispfire Lantern 01.png"
+    },
+    {
+      "id": "ss-wormways-04",
+      "picture": "/universes/hollow-knight/carte-silksong/2f2516608b03.webp",
+      "x": 613,
+      "y": 2448,
+      "file": "Screenshot SS Wormways 04.png"
+    },
+    {
+      "id": "ss-wormways-10",
+      "picture": "/universes/hollow-knight/carte-silksong/190434e76d6b.webp",
+      "x": 96,
+      "y": 2563,
+      "file": "Screenshot SS Wormways 10.png"
+    },
+    {
+      "id": "ss-wreath-of-purity-01",
+      "picture": "/universes/hollow-knight/carte-silksong/7b6a676491d5.webp",
+      "x": 4314,
+      "y": 890,
+      "file": "Screenshot SS Wreath of Purity 01.png"
+    }
+  ]
+}

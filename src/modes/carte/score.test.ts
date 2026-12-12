@@ -1,5 +1,42 @@
 import { describe, expect, it } from "vitest";
-import { carteShareLines, dailyPlaces, MAX_POINTS, ofName, roundPoints, ROUNDS, verdict } from "./score";
+import { carteShareLines, carteVariants, dailyPlaces, guessPoints, MAX_POINTS, ofName, ofNames, roundPoints, ROUNDS, verdict } from "./score";
+import type { CarteConfig } from "./types";
+
+const place = (id: string, x: number, y: number) => ({ id, picture: `/${id}.webp`, x, y });
+const config: CarteConfig = {
+  maps: [
+    { id: "a", name: "Hallownest", label: "Hollow Knight", src: "/a.webp", width: 1000, height: 500, places: [place("a1", 100, 100), place("a2", 900, 400)] },
+    { id: "b", name: "Pharloom", label: "Silksong", src: "/b.webp", width: 2000, height: 1000, places: [place("b1", 50, 50)] },
+  ],
+};
+
+describe("mode carte : plusieurs cartes", () => {
+  it("propose chaque carte seule, puis les deux mélangées", () => {
+    const variants = carteVariants(config);
+    expect(variants.map((v) => [v.id, v.label, v.places.length])).toEqual([
+      ["a", "Hollow Knight", 2],
+      ["b", "Silksong", 1],
+      ["mix", "Les deux", 3],
+    ]);
+    expect(variants[2].places.map((p) => p.map)).toEqual(["a", "a", "b"]);
+    expect(carteVariants({ maps: [config.maps[0]] }).map((v) => v.id)).toEqual(["a"]);
+  });
+
+  it("ne donne rien sur la mauvaise carte ou sans repère, sinon selon la distance sur la bonne carte", () => {
+    const [, , mix] = carteVariants(config);
+    const b1 = mix.places[2];
+    expect(guessPoints(b1, { map: "b", x: 50, y: 50 }, mix.maps)).toBe(MAX_POINTS);
+    expect(guessPoints(b1, { map: "a", x: 50, y: 50 }, mix.maps)).toBe(0);
+    expect(guessPoints(b1, null, mix.maps)).toBe(0);
+    // La distance compte par rapport à la largeur de la carte du lieu.
+    expect(guessPoints(b1, { map: "b", x: 250, y: 50 }, mix.maps)).toBe(roundPoints(200, 2000));
+  });
+
+  it("nomme une ou plusieurs cartes", () => {
+    expect(ofNames(["Hallownest"])).toBe("d’Hallownest");
+    expect(ofNames(["Hallownest", "Pharloom"])).toBe("d’Hallownest et de Pharloom");
+  });
+});
 
 describe("mode carte", () => {
   const W = 4000;
