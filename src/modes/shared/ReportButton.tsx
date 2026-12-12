@@ -2,10 +2,13 @@
 
 import { useState } from "react";
 
+/** À qui envoyer les erreurs signalées. */
+const DISCORD_CONTACT = "greg_5";
+
 /**
  * « Signaler une erreur » : copie un petit message qui dit précisément de quoi
- * on parle (univers, mode, personnage ou lieu), à envoyer à Greg avec ce qui
- * cloche. Pas de serveur ni de compte à créer.
+ * on parle (univers, mode, personnage ou lieu), à envoyer en message privé sur
+ * Discord avec ce qui cloche.
  */
 export function ReportButton({ context }: { context: string }) {
   const [state, setState] = useState<"idle" | "ok" | "error">("idle");
@@ -17,19 +20,27 @@ export function ReportButton({ context }: { context: string }) {
     } catch {
       setState("error");
     }
-    setTimeout(() => setState("idle"), 4000);
+    setTimeout(() => setState("idle"), 6000);
   }
+
+  const contact = <span className="font-semibold text-fg">{DISCORD_CONTACT}</span>;
 
   return (
     <p className="text-center text-xs text-muted" aria-live="polite">
       {state === "ok" ? (
-        "Copié ! Colle-le à Greg en expliquant ce qui ne va pas."
+        <>Copié ! Colle-le en message privé à {contact} sur Discord, en expliquant ce qui ne va pas.</>
       ) : state === "error" ? (
-        `Copie impossible : envoie à Greg « ${context} » et ce qui ne va pas.`
+        <>
+          Envoie en message privé à {contact} sur Discord : « {context} » et ce qui ne va pas.
+        </>
       ) : (
-        <button type="button" onClick={copy} className="underline-offset-4 hover:text-fg hover:underline">
-          Une info fausse ? Signaler une erreur
-        </button>
+        <>
+          Une info fausse ?{" "}
+          <button type="button" onClick={copy} className="underline underline-offset-4 hover:text-fg">
+            Signaler une erreur
+          </button>{" "}
+          en message privé à {contact} sur Discord.
+        </>
       )}
     </p>
   );

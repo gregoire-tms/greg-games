@@ -76,3 +76,151 @@ body {
     animation: none;
   }
 }
+
+/* ————— Thème Hollow Knight (voir src/themes/) ————— */
+
+.theme-hollow-knight {
+  --page: #05070d;
+  --card: rgb(13 18 31 / 0.84);
+  --card-2: rgb(22 30 48 / 0.92);
+  --line: #2b3850;
+  --fg: #eef1f7;
+  --muted: #9ba7be;
+  --correct: #3d9a76;
+  --partial: #c98f3a;
+  --wrong: #b84555;
+  /* Les utilitaires font-display / font-sans lisent ces variables. */
+  --font-bricolage: var(--font-hk-display);
+  --font-geist-sans: var(--font-hk-body);
+  font-family: var(--font-hk-body);
+  /* Le garamond a un petit œil : on l'aligne sur la taille du reste du site. */
+  font-size-adjust: 0.47;
+  font-feature-settings: "lnum";
+}
+
+.theme-hollow-knight .font-display {
+  font-size-adjust: none;
+  letter-spacing: 0.03em;
+}
+
+.theme-hollow-knight .universe-hero {
+  text-align: center;
+}
+
+.theme-hollow-knight .universe-title,
+.theme-hollow-knight .mode-title {
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-shadow: 0 0 28px color-mix(in oklab, var(--accent) 45%, transparent);
+}
+
+.theme-hollow-knight .border-line {
+  border-color: color-mix(in oklab, var(--line) 78%, var(--accent) 22%);
+}
+
+.theme-hollow-knight .universe-card {
+  background: linear-gradient(180deg, rgb(21 29 48 / 0.88), rgb(9 13 23 / 0.92));
+  box-shadow:
+    inset 0 0 0 1px rgb(169 196 232 / 0.05),
+    0 12px 32px -14px rgb(0 0 0 / 0.9);
+}
+
+.theme-hollow-knight .universe-card:hover {
+  box-shadow:
+    inset 0 0 0 1px rgb(169 196 232 / 0.14),
+    0 0 34px -8px color-mix(in oklab, var(--accent) 55%, transparent);
+}
+
+/* Les boutons pleins brillent doucement, en capitales gravées. */
+.theme-hollow-knight button.bg-accent,
+.theme-hollow-knight a.bg-accent {
+  font-family: var(--font-hk-display);
+  font-size-adjust: none;
+  letter-spacing: 0.05em;
+  box-shadow: 0 0 22px -6px color-mix(in oklab, var(--accent) 70%, transparent);
+}
+
+.hk-backdrop {
+  background:
+    radial-gradient(ellipse 90% 55% at 50% -10%, rgb(78 112 168 / 0.3), transparent 70%),
+    radial-gradient(ellipse 80% 45% at 50% 115%, rgb(38 58 98 / 0.4), transparent 70%),
+    linear-gradient(180deg, #080c17 0%, #05070d 45%, #04060b 100%);
+}
+
+.hk-fog {
+  position: absolute;
+  width: 75vmax;
+  height: 38vmax;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(125 155 205 / 0.22), transparent);
+  filter: blur(40px);
+  animation: hk-fog 46s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.hk-fog-a {
+  top: 30%;
+  left: -25vmax;
+}
+
+.hk-fog-b {
+  top: 62%;
+  right: -30vmax;
+  animation-duration: 60s;
+  animation-delay: -24s;
+}
+
+@keyframes hk-fog {
+  from {
+    transform: translateX(-8vmax);
+  }
+  to {
+    transform: translateX(10vmax);
+  }
+}
+
+.hk-mote {
+  position: absolute;
+  bottom: -12px;
+  border-radius: 9999px;
+  background: #e3ecff;
+  box-shadow: 0 0 7px 2px rgb(188 212 255 / 0.55);
+  opacity: 0;
+  animation-name: hk-rise;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes hk-rise {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.75;
+  }
+  80% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(var(--drift), -108vh, 0);
+    opacity: 0;
+  }
+}
+
+.hk-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 55%, rgb(0 0 0 / 0.7) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hk-fog {
+    animation: none;
+  }
+  .hk-mote {
+    display: none;
+  }
+}

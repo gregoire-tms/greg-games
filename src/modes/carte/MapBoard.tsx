@@ -27,6 +27,8 @@ interface Props {
   label: string;
   /** Affiché par-dessus la carte, en bas (ex. le bouton « Valider »). */
   children?: React.ReactNode;
+  /** Boutons de zoom (cachés quand la carte est en petit dans un coin). */
+  controls?: boolean;
 }
 
 /** Au plus près, un pixel de la carte fait 1,5 pixel à l'écran. */
@@ -44,9 +46,10 @@ function stop(frame: { current: number | null }) {
 /**
  * La carte, qu'on déplace (glisser), zoome (molette, pincement, boutons) et sur
  * laquelle on place un repère d'un clic. Une fois la réponse donnée, elle se
- * cadre sur le repère et la réponse.
+ * cadre sur le repère et la réponse. Elle remplit son parent, qui décide de sa
+ * taille.
  */
-export function MapBoard({ map, guess, answer, onPick, label, children }: Props) {
+export function MapBoard({ map, guess, answer, onPick, label, children, controls = true }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState<Size | null>(null);
   // null : cadrage automatique (toute la carte, ou repère + réponse).
@@ -236,7 +239,7 @@ export function MapBoard({ map, guess, answer, onPick, label, children }: Props)
       onPointerMove={onPointerMove}
       onPointerUp={onPointerUp}
       onPointerCancel={(e) => pointers.current.delete(e.pointerId)}
-      className={`relative h-[min(55vh,max(18rem,80vw))] max-h-[640px] touch-none overflow-hidden rounded-2xl border border-line bg-black select-none ${
+      className={`relative h-full w-full touch-none overflow-hidden rounded-2xl border border-line bg-black select-none ${
         onPick ? "cursor-crosshair" : "cursor-grab"
       }`}
     >
@@ -260,6 +263,7 @@ export function MapBoard({ map, guess, answer, onPick, label, children }: Props)
       {a && <Pin at={a} className="bg-correct" label="La bonne réponse" />}
       {g && <Pin at={g} className="bg-accent" label="Ton repère" />}
 
+      {controls && (
       <div className="absolute top-2 right-2 flex flex-col gap-1" onPointerDown={(e) => e.stopPropagation()}>
         <MapButton title="Zoomer" onClick={() => zoomButton(1.6)}>
           +
@@ -271,6 +275,7 @@ export function MapBoard({ map, guess, answer, onPick, label, children }: Props)
           ⤢
         </MapButton>
       </div>
+      )}
 
       {children && (
         <div className="absolute inset-x-0 bottom-3 flex justify-center px-3" onPointerDown={(e) => e.stopPropagation()}>

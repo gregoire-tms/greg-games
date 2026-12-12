@@ -1,6 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
+import { Suspense } from "react";
+import { AuthButton } from "@/components/AuthButton";
+import { MusicToggle } from "@/components/MusicToggle";
 import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
@@ -9,7 +12,7 @@ const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: [
 
 export const metadata: Metadata = {
   title: { default: "Greg Games", template: "%s · Greg Games" },
-  description: "Des mini-jeux quotidiens sur tes univers préférés : Hollow Knight, Clash Royale, Outer Wilds, Harry Potter…",
+  description: "Des mini-jeux quotidiens sur tes univers préférés, à commencer par Hollow Knight et Silksong.",
 };
 
 export const viewport: Viewport = {
@@ -21,10 +24,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="fr" className={`${geistSans.variable} ${geistMono.variable} ${bricolage.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col font-sans">
         <header className="border-b border-line/60">
-          <div className="mx-auto flex h-14 max-w-5xl items-center px-4">
+          <div className="mx-auto flex h-14 max-w-5xl items-center gap-3 px-4">
             <Link href="/" className="font-display text-lg font-bold tracking-tight text-fg">
               Greg<span className="text-accent">Games</span>
             </Link>
+            <div className="ml-auto flex items-center gap-2">
+              {/* Ces boutons lisent l'adresse de la page : pour une page inconnue, ils attendent le navigateur. */}
+              <Suspense fallback={null}>
+                <MusicToggle />
+                <AuthButton />
+              </Suspense>
+            </div>
           </div>
         </header>
 

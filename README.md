@@ -4,6 +4,8 @@ Des mini-jeux quotidiens sur des univers qu'on aime : Hollow Knight, Clash Royal
 
 Chaque univers propose plusieurs modes (Classique, Zoom, Citation, Carte, Quiz), avec un **défi du jour** identique pour tout le monde et un mode **illimité**.
 
+> Pour l'instant, seul **Hollow Knight** est ouvert : les autres univers restent dans le code (et dans les tests) mais sont affichés « Bientôt » et leurs pages renvoient une 404. Pour en rouvrir un, ajoute son `id` à `OPEN_UNIVERSES` dans `src/universes/index.ts`.
+
 ## Lancer le projet
 
 Il faut Node.js 22 ou plus.
@@ -30,7 +32,8 @@ src/
 ├── app/                      Pages (Next.js App Router)
 │   ├── page.tsx              Accueil : la liste des univers
 │   ├── [universe]/page.tsx   Page d'un univers : ses modes
-│   └── [universe]/[mode]/    Page d'un jeu
+│   ├── [universe]/[mode]/    Page d'un jeu
+│   └── api/auth/             Connexion avec Discord (le seul code serveur)
 ├── modes/
 │   ├── index.ts              Liste des modes (Classique, Zoom, Citation…)
 │   ├── shared/               Commun à tous les modes : défi du jour / illimité, hardcore, stats, partage, recherche
@@ -43,11 +46,29 @@ src/
 │   ├── index.ts              Registre des univers (nom, couleur, modes dispo)
 │   ├── hollow-knight/        Données de chaque univers
 │   └── clash-royale/
-└── lib/                      Défi du jour, sauvegarde locale…
+├── themes/                   Ambiance propre à un univers : polices, fond animé, ornements, musique
+├── components/               En-tête : bouton de musique, connexion
+└── lib/                      Défi du jour, sauvegarde locale, session…
 ```
 
 - **Défi du jour** : calculé à partir de la date (heure de Paris), sans serveur. Les réponses ne se répètent pas avant que tout le jeu de données soit passé.
 - **Sauvegarde** : la progression et les séries sont dans le navigateur du joueur (`localStorage`).
+- **Thème Hollow Knight** : polices Cinzel et EB Garamond, fond animé (brume, particules de lumière), couleurs et ornements propres (`src/themes/`). La musique d'ambiance est **originale**, générée en direct par le navigateur (Web Audio, `src/themes/hollow-knight/music.ts`) : rien ne vient de la bande originale du jeu. Elle est coupée par défaut ; le bouton est dans l'en-tête.
+
+## Connexion avec Discord
+
+Le bouton « Se connecter avec Discord » n'apparaît que si ces variables d'environnement sont définies (sur Vercel : *Settings → Environment Variables*, puis redéployer ; en local : `.env.local`, jamais commité) :
+
+| Variable                | Valeur                                                                                         |
+| ----------------------- | ---------------------------------------------------------------------------------------------- |
+| `DISCORD_CLIENT_ID`     | *Client ID* de l'application, sur [discord.com/developers/applications](https://discord.com/developers/applications) → OAuth2 |
+| `DISCORD_CLIENT_SECRET` | *Client Secret*, même page                                                                     |
+| `AUTH_SECRET`           | Une longue chaîne aléatoire (32 caractères minimum) qui signe les sessions : `openssl rand -base64 32` |
+| `AUTH_URL` (facultatif) | L'adresse du site (ex. `https://mon-site.vercel.app`), si elle diffère de celle de la requête     |
+
+Dans l'application Discord, onglet OAuth2 → *Redirects*, ajoute `https://<adresse du site>/api/auth/discord/callback` (et `http://localhost:3000/api/auth/discord/callback` pour le développement). Seul le scope `identify` est demandé (pseudo et avatar, pas l'e-mail).
+
+Pas de base de données : le profil Discord est gardé dans un cookie signé (`gg_session`, 30 jours, voir `src/lib/session.ts`). Pour des classements, il faudra ajouter une base où enregistrer les scores, avec l'identifiant Discord comme clé.
 
 ## D'où viennent les données
 
@@ -67,7 +88,7 @@ npm run wiki:hollow-knight -- --force  # retélécharge toutes les images
 
 **Mode hardcore** : le script range chaque personnage en « connu » ou « hardcore » (champ `hardcore` de `wiki.json`, avec la raison). Tous les boss et les PNJ marchands, voyageurs, de quête et maîtres du clou sont en mode normal ; les PNJ « divers », les pèlerins, les personnages génériques ou anonymes et ceux du mode Âme d'acier sont réservés au mode hardcore. Pour corriger un classement : `hardcore: false` (ou `true`) dans `overrides.ts`. Chaque mode a son propre défi du jour et ses propres stats.
 
-**Mode Carte** (Hallownest et Pharloom) : sur le wiki, beaucoup de pages montrent une capture d'écran d'un endroit et un extrait de la carte du jeu où il est entouré en rouge. Un second script prend la carte complète sans les cercles (Hallownest : reconstituée à partir des cartes entières ; Pharloom : la carte propre du wiki), retrouve chaque extrait sur la carte (corrélation d'images avec `sharp`, voir `scripts/lib/maplocate.ts`) et en déduit la position de chaque capture. On joue sur la carte de Hollow Knight, celle de Silksong, ou les deux mélangées (il faut alors aussi choisir la bonne carte). Chaque lieu a un temps limité (60 secondes, voir `ROUND_SECONDS` dans `src/modes/carte/score.ts`) : à la fin, le repère posé est validé tout seul.
+**Mode Carte** (Hallownest et Pharloom) : sur le wiki, beaucoup de pages montrent une capture d'écran d'un endroit et un extrait de la carte du jeu où il est entouré en rouge. Un second script prend la carte complète sans les cercles (Hallownest : reconstituée à partir des cartes entières ; Pharloom : la carte propre du wiki), retrouve chaque extrait sur la carte (corrélation d'images avec `sharp`, voir `scripts/lib/maplocate.ts`) et en déduit la position de chaque capture. On joue sur la carte de Hollow Knight, celle de Silksong, ou les deux mélangées (il faut alors aussi choisir la bonne carte). On choisit d'abord sa carte ; la capture s'affiche en grand, la carte en petit dans le coin, qui s'agrandit quand on passe dessus (ou qu'on la touche). Chaque lieu a un temps limité (15 secondes, voir `ROUND_SECONDS` dans `src/modes/carte/score.ts`) : à la fin, le repère posé est validé tout seul.
 
 ```bash
 npm run carte:hollow-knight               # les deux cartes : carte.json, carte-silksong.json + les images de public/universes/hollow-knight/
@@ -179,7 +200,9 @@ npm run wiki:clair-obscur -- --offline  # sans réseau, à partir du cache
 - [x] Outer Wilds : Description (lieux), Quiz
 - [x] Clair Obscur : Classique (Nevrons), Description (Pictos), Quiz
 - [ ] Plus de modes : Citation (Clair Obscur, Outer Wilds), Zoom (dès qu'on a des images)
-- [ ] Plus tard : comptes, classements, version anglaise
+- [x] Identité visuelle et musique d'ambiance pour Hollow Knight
+- [x] Connexion avec Discord
+- [ ] Plus tard : classements (base de données), version anglaise
 
 ## Droits
 

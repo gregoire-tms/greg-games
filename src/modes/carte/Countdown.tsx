@@ -77,7 +77,9 @@ export function Countdown({ deadline, seconds }: { deadline: number; seconds: nu
   const left = Math.max(0, deadline - clock);
   const ratio = Math.min(1, left / (seconds * 1000));
   const shown = Math.min(seconds, Math.ceil(left / 1000));
-  const tone = shown <= 10 ? "bg-wrong" : shown <= 20 ? "bg-partial" : "bg-accent";
+  // Orange passé le premier tiers du temps, rouge au dernier tiers.
+  const urgent = ratio <= 1 / 3;
+  const tone = urgent ? "bg-wrong" : ratio <= 2 / 3 ? "bg-partial" : "bg-accent";
   return (
     <div className="flex items-center gap-3 px-1" role="timer" aria-label="Temps restant">
       <div className="h-2.5 flex-1 overflow-hidden rounded-full border border-line bg-card">
@@ -86,7 +88,7 @@ export function Countdown({ deadline, seconds }: { deadline: number; seconds: nu
           style={{ transform: `scaleX(${ratio})` }}
         />
       </div>
-      <span className={`w-11 text-right text-sm font-semibold tabular-nums ${shown <= 10 ? "text-wrong" : "text-fg"}`}>{shown} s</span>
+      <span className={`w-11 text-right text-sm font-semibold tabular-nums ${urgent ? "text-wrong" : "text-fg"}`}>{shown} s</span>
     </div>
   );
 }

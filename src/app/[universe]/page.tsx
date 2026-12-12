@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import { PageSkeleton } from "@/components/PageSkeleton";
 import { PlayBadge } from "@/components/PlayBadge";
 import { getMode } from "@/modes";
+import { TitleOrnament, UniverseFrame } from "@/themes/UniverseFrame";
 import { getUniverse, isPlayable, UNIVERSES } from "@/universes";
 
 export async function generateStaticParams() {
@@ -32,14 +33,17 @@ async function UniverseContent({ params }: { params: PageProps<"/[universe]">["p
   if (!universe || !isPlayable(universe)) notFound();
 
   return (
-    <div style={{ "--accent": universe.accent } as React.CSSProperties} className="accent-glow flex-1">
+    <UniverseFrame universeId={universe.id} accent={universe.accent}>
       <div className="mx-auto w-full max-w-5xl px-4 py-10 sm:py-14">
         <Link href="/" className="text-sm text-muted hover:text-fg">
           ← Tous les univers
         </Link>
-        <p className="mt-8 text-xs font-medium tracking-wide text-muted uppercase">{universe.kind}</p>
-        <h1 className="mt-2 font-display text-4xl font-bold tracking-tight text-fg sm:text-5xl">{universe.name}</h1>
-        <p className="mt-3 text-lg text-muted">{universe.tagline}</p>
+        <div className="universe-hero">
+          <p className="mt-8 text-xs font-medium tracking-wide text-muted uppercase">{universe.kind}</p>
+          <h1 className="universe-title mt-2 font-display text-4xl font-bold tracking-tight text-fg sm:text-5xl">{universe.name}</h1>
+          <TitleOrnament universeId={universe.id} className="mx-auto mt-3" />
+          <p className="mt-3 text-lg text-muted">{universe.tagline}</p>
+        </div>
 
         <ul className="mt-10 grid gap-4 sm:grid-cols-2">
           {universe.planned.map((id) => {
@@ -64,7 +68,7 @@ async function UniverseContent({ params }: { params: PageProps<"/[universe]">["p
                 {live ? (
                   <Link
                     href={`/${universe.id}/${id}`}
-                    className="block h-full rounded-2xl border border-line bg-card p-5 transition hover:-translate-y-0.5 hover:border-accent/60"
+                    className="universe-card block h-full rounded-2xl border border-line bg-card p-5 transition hover:-translate-y-0.5 hover:border-accent/60"
                   >
                     {inner}
                   </Link>
@@ -76,6 +80,6 @@ async function UniverseContent({ params }: { params: PageProps<"/[universe]">["p
           })}
         </ul>
       </div>
-    </div>
+    </UniverseFrame>
   );
 }

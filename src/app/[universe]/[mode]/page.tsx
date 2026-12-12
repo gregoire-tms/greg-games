@@ -9,19 +9,20 @@ import { CitationGame } from "@/modes/citation/CitationGame";
 import { QuizGame } from "@/modes/quiz/QuizGame";
 import { ClassicGame } from "@/modes/classic/ClassicGame";
 import { ZoomGame } from "@/modes/zoom/ZoomGame";
-import { getUniverse, UNIVERSES } from "@/universes";
+import { TitleOrnament, UniverseFrame } from "@/themes/UniverseFrame";
+import { getUniverse, isPlayable, UNIVERSES } from "@/universes";
 
 type Params = PageProps<"/[universe]/[mode]">["params"];
 
 export async function generateStaticParams() {
-  return UNIVERSES.flatMap((u) => (Object.keys(u.modes) as ModeId[]).map((mode) => ({ universe: u.id, mode })));
+  return UNIVERSES.filter(isPlayable).flatMap((u) => (Object.keys(u.modes) as ModeId[]).map((mode) => ({ universe: u.id, mode })));
 }
 
 async function resolve(params: Params) {
   const { universe: universeId, mode: modeId } = await params;
   const universe = getUniverse(universeId);
   const mode = getMode(modeId);
-  if (!universe || !mode || !universe.modes[mode.id]) return null;
+  if (!universe || !isPlayable(universe) || !mode || !universe.modes[mode.id]) return null;
   return { universe, mode };
 }
 
@@ -68,14 +69,16 @@ async function ModeContent({ params }: { params: Params }) {
   if (!game) notFound();
 
   return (
-    <div style={{ "--accent": universe.accent } as React.CSSProperties} className="accent-glow flex-1">
+    <UniverseFrame universeId={universe.id} accent={universe.accent}>
       <div className="mx-auto w-full max-w-4xl px-4 py-8 sm:py-12">
         <Link href={`/${universe.id}`} className="text-sm text-muted hover:text-fg">
           ← {universe.name}
         </Link>
-        <h1 className="mt-6 mb-8 text-center font-display text-3xl font-bold tracking-tight text-fg sm:text-4xl">
+        <h1 className="mode-title mt-6 text-center font-display text-3xl font-bold tracking-tight text-fg sm:text-4xl">
           {universe.name} <span className="text-accent">· {mode.name}</span>
         </h1>
+        <TitleOrnament universeId={universe.id} className="mx-auto mt-2 block" />
+        <div className="mt-8" />
         {game}
         {universe.sources && (
           <p className="mt-10 text-center text-xs text-muted">
@@ -93,6 +96,6 @@ async function ModeContent({ params }: { params: Params }) {
           </p>
         )}
       </div>
-    </div>
+    </UniverseFrame>
   );
 }

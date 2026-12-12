@@ -17,7 +17,7 @@ function UniverseCard({ universe }: { universe: Universe }) {
         <p className="mt-1.5 text-sm text-muted">{universe.tagline}</p>
         <ul className="mt-auto flex flex-wrap gap-1.5 pt-5">
           {universe.planned.map((id) => {
-            const live = universe.modes[id];
+            const live = playable && universe.modes[id];
             return (
               <li
                 key={id}

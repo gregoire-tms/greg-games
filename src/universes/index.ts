@@ -169,6 +169,13 @@ export function getUniverse(id: string): Universe | undefined {
   return UNIVERSES.find((u) => u.id === id);
 }
 
+/**
+ * Les univers ouverts aux joueurs. Les autres restent dans le code (données,
+ * modes, tests) mais leurs pages sont inaccessibles : on travaille d'abord sur
+ * Hollow Knight. Pour en rouvrir un, ajoute son id ici.
+ */
+export const OPEN_UNIVERSES: ReadonlySet<string> = new Set(["hollow-knight"]);
+
 export function isPlayable(universe: Universe): boolean {
-  return Object.keys(universe.modes).length > 0;
+  return OPEN_UNIVERSES.has(universe.id) && Object.keys(universe.modes).length > 0;
 }

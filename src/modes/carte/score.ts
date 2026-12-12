@@ -10,7 +10,7 @@ import type { CarteConfig, CarteMap, CartePlace } from "./types";
 export const ROUNDS = 5;
 export const MAX_POINTS = 5000;
 /** Temps pour placer son repère sur chaque lieu. */
-export const ROUND_SECONDS = 60;
+export const ROUND_SECONDS = 15;
 
 /** Distance en dessous de laquelle c'est le maximum de points (en part de la largeur de la carte). */
 const PERFECT = 0.01;
